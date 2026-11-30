@@ -149,7 +149,7 @@ json
 2. 打开设置
 3. 导航到 **Tab** 部分
 
-![alt text](https://download.codebuddy.cn/web/docs/af0e54f92708bef8d26b3d66b4310b3fe33a1bd1/docs/static/ide-settings-tab.DIExMfnu.png)
+![alt text](https://download.codebuddy.cn/web/docs/afdc8e89c64fc151a1fbac75d51a62bc8924c98e/docs/static/ide-settings-tab.DIExMfnu.png)
 
 Tab 设置页面提供：
 

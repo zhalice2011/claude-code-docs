@@ -647,8 +647,8 @@
     "desktop.md": {
       "original_url": "https://code.claude.com/docs/en/desktop",
       "original_md_url": "https://code.claude.com/docs/en/desktop.md",
-      "hash": "f6d4e8c74628f6c465af402431a7a56a6a09daaf0ed0c1a5ab055208d2ef1fb0",
-      "last_updated": "2026-11-29T19:42:46.208388",
+      "hash": "9ce0ce1f6ce678af884121489dc216656d3239bb4f9cbbc780183b6627899aae",
+      "last_updated": "2026-11-30T12:39:00.669052",
       "source": "claude-code"
     },
     "desktop-ios-simulator.md": {
@@ -675,8 +675,8 @@
     "desktop-scheduled-tasks.md": {
       "original_url": "https://code.claude.com/docs/en/desktop-scheduled-tasks",
       "original_md_url": "https://code.claude.com/docs/en/desktop-scheduled-tasks.md",
-      "hash": "3226336bee0d7cbeaadccb4e3dc15f246035b2e3c8c37ba0bd674c0a4d842b85",
-      "last_updated": "2026-11-29T01:46:17.996914",
+      "hash": "e1f442a2fdc43492cfd527608ce543fe67f2503270e3fde7124cea72f6279f62",
+      "last_updated": "2026-11-30T12:39:02.814769",
       "source": "claude-code"
     },
     "desktop-wsl.md": {
@@ -1396,8 +1396,8 @@
     "settings-reference.md": {
       "original_url": "https://code.claude.com/docs/en/settings-reference",
       "original_md_url": "https://code.claude.com/docs/en/settings-reference.md",
-      "hash": "577acd39fb1acabfb5628f1077eefba95960c2d532607dade5bbd03e13c1e728",
-      "last_updated": "2026-11-29T01:47:14.796355",
+      "hash": "ef5992b8d7599048b8a46737180a3095a21dcf5da87ec208ece72b536fc596ca",
+      "last_updated": "2026-11-30T12:39:58.513622",
       "source": "claude-code"
     },
     "setup.md": {
@@ -1543,7 +1543,7 @@
   },
   "fetch_metadata": {
     "source_name": "claude-code",
-    "last_fetch_completed": "2026-11-30T02:21:26.565995",
+    "last_fetch_completed": "2026-11-30T12:40:09.355595",
     "sitemap_url": "https://code.claude.com/docs/sitemap.xml",
     "base_url": "https://code.claude.com",
     "pages_discovered": 220,
@@ -1553,7 +1553,7 @@
     "total_files": 220,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-11-30T02:21:26.566024",
+  "last_updated": "2026-11-30T12:40:09.355624",
   "base_url": "https://raw.githubusercontent.com/zhalice2011/claude-code-docs/main/docs/",
   "github_repository": "zhalice2011/claude-code-docs",
   "github_ref": "main",

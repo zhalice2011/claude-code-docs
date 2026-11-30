@@ -497,6 +497,14 @@ json
 ```
 ### PostToolUse 输入
 
+Bash 和 PowerShell 的 `tool_response` 包含 `stdout`、`stderr` 和执行元数据（例如 `exitCode`、`signal`、输出字节数）。空输出流为 `""`，命令应从 `tool_input.command` 获取。
+
+使用 PTY 终端执行时，操作系统会将两条输出流合并，合并后的终端输出位于 `stdout`，`stderr` 为 `""`。
+
+输出超过内存预览上限并落盘时，Bash 的 `stdout` 包含本次结果的摘要和完整输出路径，`stderr` 为 `""`，不会把完整文件读入 hook。后台启动或前台转后台时，仅提供回执生成时已收集的两条输出流；后续输出通过 TaskOutput 获取。
+
+`updatedToolOutput` 替换将要发送给模型的整段结果，不会改写命令产生的文件或已经推送的终端输出。
+
 json
 ```
 {

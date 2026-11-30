@@ -69,6 +69,10 @@ CodeBuddy 还会发现当前工作目录下子树中嵌套的 CODEBUDDY.md。这
 
 ## 使用 `/memory` 管理记忆
 
+Auto Memory 是保存在本机的自动记忆，与仓库中的 `CODEBUDDY.md` 指令文件不同。 默认目录为 `~/.codebuddy/projects/<压缩后的 Git 主仓库根路径>/memory/`：同一仓库的主工作目录、 Git worktree 和仓库子目录共享同一份自动记忆；非 Git 目录仍按当前工作目录区分。 从裸仓库创建的 worktree 使用共享 Git 数据目录作为标识。`CODEBUDDY_CONFIG_DIR` 或产品定制目录 仍决定本机数据的存储根目录，已有的 `memories/<项目标识>/` 旧结构继续兼容。
+
+会话历史和项目配置仍按原工作目录隔离，WorkBuddy 宿主保留原有记忆目录规则。 旧版已写到各 worktree 专属目录的记忆不会自动搬移或合并， 原文件保持不变；新会话默认读取、写入主仓库的自动记忆目录。
+
 在会话中使用 `/memory` 斜杠命令，打开记忆管理面板。在该面板中你可以：
 
 - 打开 Auto Memory 目录
