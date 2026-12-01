@@ -1,153 +1,262 @@
 # Subagents 使用指南
 
-## 背景
+Subagent 是主 Agent 可以委派任务的专门助手。**主 Agent 指主对话当前选用的 Agent，例如「标准」，并不是固定名为 Craft 的另一个助手。** 你仍在主对话中提出需求、确认方案；主 Agent 把代码搜索、问题排查、代码审查等子任务交给子代理，拿到结果后再继续处理整体任务。
 
-CodeBuddy IDE 中的 Subagents 是专门的 AI 助手，可以用来处理特定类型的任务。它们通过提供自定义 System Prompt、Tools 和 MCP 服务等特定任务的配置，从而能够更有效地解决问题。本文旨在介绍 CodeBuddy IDE 中 Subagents 的具体使用方法，让大家能快速上手。
+可以把它理解为：**主 Agent 负责把事情做完，子代理负责把其中一件事做好。**
 
-## 优势
+通常，子代理在独立上下文中工作，主对话不必保留它读取的每个文件和所有中间输出。但任务要求、关键约束和最终结果仍需要在主 Agent 与子代理之间传递。它的价值是明确分工和减少过程信息堆积，并不意味着一定比主 Agent 更强或更省 Token。
 
-Subagents 通过专业化分工提升任务处理效果：每个 Subagents 专注于特定领域（如代码审查、调试、数据分析），配合自定义的 System Prompt 和 Tools，比通用 Agent 更精准高效。此外，Subagents 支持灵活的权限控制（仅授予必要 Tools）和跨项目复用（user 级别全局生效），一次配置即可在多个项目中使用并与团队共享，显著提升开发效率和协作体验。
+## 什么时候适合使用
 
-## 核心概念
+优先把**边界清晰、能独立完成并返回结论**的任务交给子代理：
 
-### 模式
+| 你要做的事 | 可以交给子代理的部分 |
+| --- | --- |
+| 理解陌生代码库 | 定位某个功能的入口、调用链和相关文件 |
+| 排查报错或测试失败 | 分析日志、查找原因，返回证据和修复建议 |
+| 检查实现质量 | 从错误处理、边界条件或测试覆盖等角度审查指定代码 |
+| 查阅资料 | 阅读文档并提炼与当前问题相关的结论 |
 
-在 CodeBuddy IDE 中存在两种模式，分别是 agentic 和 manual，他们都会在设置页中 Subagents 名称的后面展示出来。
+如果只是修改一行代码、回答一个简单问题，或需要你频繁补充需求、反复确认方案，留在主对话中通常更直接。
 
-![Subagents 模式展示](https://download.codebuddy.cn/web/docs/afdc8e89c64fc151a1fbac75d51a62bc8924c98e/docs/static/subagents_1.p1tO9sLz.png)
+## 先区分两种使用方式
 
-#### agentic
+IDE 的 Agent 管理中提供 `agentic` 和 `manual` 两种模式，但它们解决的是不同问题：
 
-由主 Agent (Craft Agent) 自动判断调用时机，拥有独立上下文窗口，执行时不会污染主会话。需要注意的是这种模式下 Subagents 的调用是不能中途干预的，即当触发了 agentic 的 Subagents 的时候只有两种情况，要么等待 Subagents 完成任务后将结果返回给主 Agent (Craft Agent)，要么直接手动中断当前的对话。
+| 模式 | 谁与它交互 | 适合什么情况 | 如何使用 |
+| --- | --- | --- | --- |
+| `agentic`：子代理 | 主 Agent 委派任务，子代理返回结果 | 想把整体任务中的某一部分交给专门助手 | 主 Agent 根据描述选择，也可以在消息中点名请求使用 |
+| `manual`：手动智能体 | 你直接与它对话 | 想让当前对话持续按某个专业角色和工作方式进行 | 在输入框的模式选择器中选择自定义智能体 |
 
-#### manual
+**`manual` 不是“手动启动一次子任务”**，而是切换当前对话的角色。例如，希望一个助手持续与你澄清需求，选 `manual`；希望代码审查助手完成检查后把结果交回主 Agent，选 `agentic`。
 
-manual 模式允许用户手动选择并完全替代主 Agent，适用于需要深度定制交互流程的专业场景。创建完成后，可在 Agent 选择框中选中使用。
+![Agent 模式展示](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/subagents_1.EOQztYE4.png)
 
-![manual 模式选择](https://download.codebuddy.cn/web/docs/afdc8e89c64fc151a1fbac75d51a62bc8924c98e/docs/static/subagents_2.DEbsHx15.png)
+## 创建你的第一个子代理
+
+可以先从一个职责明确的助手开始，例如“只审查代码，不直接修改”。
+
+1. 打开 CodeBuddy 设置中的「智能体」页，进入 Agent 管理，点击「创建 Agent」。
+2. 选择作用范围：团队共同使用的项目规范选「项目 Agent」；个人在多个项目中复用的助手选「用户 Agent」。
+3. 将 Agent 模式设为 `agentic`，填写名称和描述，例如 `code-reviewer`，描述写明它负责什么、何时使用。
+4. 在 System Prompt 中写清审查步骤、边界和输出格式；工具先只选择 `Read`、`Grep`、`Glob`。完整配置见后面的示例。
+5. 保存后，回到主对话，选择「标准」，请求使用这个子代理检查指定文件。委派需要当前 Agent 具有 `Agent` 工具；不能仅凭子代理已创建，就认为任意主对话模式都能调用它。
+
+![创建 Agent](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/subagents_3.DVxM9ZtP.png)
+
+### 如何让它开始工作
+
+你可以在消息中直接点名，并说清四件事：**检查什么、重点是什么、不能做什么、要返回什么**。例如：
+
+text
+```
+请使用 code-reviewer 子代理检查 src/auth.ts 的错误处理。
+不要修改文件。返回具体问题、文件位置和修复建议，再由你汇总结果。
+```
+也可以让主 Agent 根据任务和子代理的 Description 判断是否委派。**Description 是选择依据，不是每次都必然触发的开关**；第一次验证配置时，建议明确点名。
+
+子代理通常不会拿到主对话的完整历史，不要只说“按刚才的要求处理”，应把关键要求一并写明。
+
+![子代理调用与返回结果示意](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/subagents_6.BWHE0N3V.png)
+
+### 如果想直接与专业助手对话
+
+创建时选择 `manual`，在 System Prompt 中定义角色和工作方式。保存后，在输入框的模式选择器中找到「自定义智能体」并选中，再发送消息。
+
+例如，创建一个需求分析助手，与它持续讨论用户场景、边界条件和验收标准，而不是让主 Agent 委派一次分析任务。
+
+![手动智能体选择示意](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/subagents_2.B3NcyScn.png)
+
+## 配置时重点看什么
 
 ### 作用范围
 
-Subagents 中分为 project 和 user 两个级别。其中 project 级别（位于 .codebuddy/agents/ 目录）只在当前工作区生效，user 级别（位于 \~/.codebuddy/agents/ 目录）则适用于全部项目。
+| 范围 | 适合保存什么 | 子代理文件位置 |
+| --- | --- | --- |
+| 项目级 `project` | 当前项目的约定、团队审查标准 | `<项目根>/.codebuddy/agents/` |
+| 用户级 `user` | 个人通用助手，在多个项目中复用 | `~/.codebuddy/agents/` |
 
-## 创建 Subagents
+项目级子代理可随仓库提交，与团队共享；用户级配置不会自动分享给其他人。手工放入的同名子代理存在于两个范围时，项目级优先，建议使用清晰、不易冲突的名称。
 
-Subagents 在本地存储为 Markdown 文件，也可以在对应路径下创建文件来配置 Subagents，不过在 IDE 中推荐使用设置页 Agent Tab 下的 Create Agent 按钮创建不同模式的 Subagents。点击按钮时选中的是 User Agent Tab 则会创建 user 级别的 Subagents，反之则为 project 级别。
-
-![创建 Subagents](https://download.codebuddy.cn/web/docs/afdc8e89c64fc151a1fbac75d51a62bc8924c98e/docs/static/subagents_3.8vJ2ttia.png)
-
-下面两张图分别为创建 agentic 模式和 manual 模式的 Subagents 可以自定义的配置。
-
-| agentic 模式配置 | manual 模式配置 |
-| --- | --- |
-| agentic 模式配置 | manual 模式配置 |
-
-这个表格则展示了不同模式下配置字段的含义，以及是否必要。
+上表是 `agentic` 子代理的文件位置。`manual` 智能体由设置页管理，保存在对应范围的 `.codebuddy/manual-agents/` 中；不要通过给 `.codebuddy/agents/*.md` 添加 `agentMode: manual` 来创建手动智能体。
 
 ### 配置说明
 
-| 名称 | 功能 | agentic | manual |
+IDE 设置页提供常用配置，底层 CodeBuddy Code 还支持通过子代理文件配置执行限制、技能和专属 MCP 服务。**表单中的模式、作用范围与文件中的配置字段不是一一对应的。**
+
+#### 设置页中的配置
+
+下表的“必填”指设置页要求。手工编写文件时，也建议明确填写 `name` 和 `description`，不要依赖缺省回退。
+
+| 配置项 | 用途 | `agentic` 子代理 | `manual` 手动智能体 |
 | --- | --- | --- | --- |
-| Name | Subagents 的唯一标识 | Required | Required |
-| Description | Subagents 用途的唯一描述 | Required | Optional |
-| Auto Run | Subagents 调用工具时是否需要用户的同意 | Optional | Optional |
-| System Prompt | Subagents 执行时的系统提示词 | Optional | Optional |
-| Model | Subagents 执行时使用的模型 | Optional | Optional |
-| Tools Built\-In | Subagents 执行时可使用的内置工具列表 | Optional | Optional |
-| Tools MCP | Subagents 执行时可使用的 MCP Server | Optional | Optional |
+| 名称（Name） | 用于识别；子代理还可按名称请求委派 | 必填 | 必填 |
+| 作用范围 | 个人跨项目复用，或随当前项目共享 | 用户级／项目级 | 用户级／项目级 |
+| Agent 模式 | 决定委派子任务，还是直接与用户对话 | `agentic` | `manual` |
+| 描述（Description） | 帮助主 Agent 判断何时委派 | 必填 | 表单不单独设置 |
+| System Prompt | 规定角色、工作步骤、边界和输出 | 选填，建议填写；保存为文件正文 | 选填，建议填写 |
+| 模型（Model） | 选择子任务使用的模型 | 可选择具体模型、`inherit`、`lite` 或 `reasoning` | 使用当前主对话的模型，不单独配置 |
+| 思考强度 | 调整支持该功能的模型的推理强度 | 所选模型支持时显示，保存为 `effort` | 跟随当前主对话，不单独配置 |
+| 内置工具 | 限定允许使用的内置工具 | 按需选择，保存到 `tools` | 按需选择 |
+| MCP Servers | 选择允许访问的已配置 MCP 服务 | 按服务选择，保存到 `tools` 中的 MCP 白名单 | 表单不单独设置 |
 
-## Subagents 示例
+当前设置页不再提供旧的 **Auto Run** 配置。工具是否需要确认由当前会话权限和安全策略决定，不能通过 `enabledAutoRun` 开关放行。
 
-### agentic
+| 子代理配置 | 手动智能体配置 |
+| --- | --- |
+| 子代理配置 | 手动智能体配置 |
 
+#### 模型与思考强度
+
+- `inherit`：不为子代理强制指定具体模型，通常沿用主对话当前模型；单次调用或环境中的子代理模型设置仍可能影响最终选择。
+- `lite`：使用应用为当前主模型匹配的轻量模型，适合搜索、整理等任务。
+- `reasoning`：使用应用为当前主模型匹配的推理模型，适合较复杂的分析。
+- 具体模型：固定选择当前可用模型，不会随主对话切换模型而自动更换。
+
+`lite`、`reasoning` 是模型选择策略，不是固定的模型名称，也不等同于思考强度。`effort` 只在模型支持相应档位时有意义；不配置时沿用会话／模型默认值，不再使用旧的思考开关。
+
+#### 需要手工编辑文件的配置
+
+以下是底层支持的常用子代理字段，IDE 创建表单没有对应输入项。它们写在 `.codebuddy/agents/*.md` 开头的 YAML 配置块中，不要把它们当作 `manual` 表单字段。
+
+| 字段 | 用途与注意事项 |
+| --- | --- |
+| `disallowedTools` | 禁止使用指定工具；与会话级禁用项一起生效，不能用 `tools` 白名单解除会话限制 |
+| `permissionMode` | 设置子代理的工具确认策略，例如 `default`、`plan`、`acceptEdits`；未配置时沿用会话策略，不能绕过 IDE 安全沙箱 |
+| `skills` | 指定子代理启动时加载的技能；技能需要在当前环境中可用 |
+| `mcpServers` | 为子代理声明专属 MCP 服务，可引用已有服务或提供独立服务配置；与表单选择 MCP 工具白名单不同 |
+| `maxTurns` | 设置子代理最大执行轮次，值为正整数；不是运行秒数，单次调用或环境设置可能覆盖它 |
+| `background` | 设为 `true` 时请求后台运行；环境不支持后台任务时会降级为前台执行 |
+| `memory` | 启用该子代理的持久记忆，范围为 `user`、`project` 或 `local`；会注入记忆并自动补充 `Read`、`Write`、`Edit`，只读助手应谨慎启用 |
+| `hooks` | 为子代理配置生命周期 Hook，相关格式见 [Hooks](./Hooks) |
+| `disable-model-invocation` | 设为 `true` 时从模型的自动选择候选中隐藏；仍可按名称委派，不是禁用开关，也不会把它变成 `manual` 智能体 |
+
+只需要普通子代理时，不必填写这些高级字段。需要调整工具或权限时，先确认 YAML 格式合法：格式损坏可能让配置块被忽略，工具限制等设置随之失效。
+
+### Description 写“何时用”，System Prompt 写“怎么做”
+
+不要把两个字段都写成笼统的角色介绍：
+
+- 不够明确：“一个有帮助的代码助手。”
+- 更合适：“代码审查助手。在实现完成或提交前，检查指定代码的错误处理、边界条件和测试覆盖，返回问题与建议，不修改文件。”
+
+Description 保持简短，突出职责和触发场景。详细步骤、项目规范、禁止事项和输出格式放在 System Prompt 中。要求应明确且可执行，不是越长、约束越多就越好。
+
+### 工具按任务授予，不是越多越好
+
+- 只检查指定文件：可以从 `Read`、`Grep`、`Glob` 开始。
+- 需要查看 Git 差异或运行测试：再考虑 `Bash`，同时说明允许执行哪些命令。
+- 需要修改文件：再授予 `Edit`、`Write`，并明确修改范围。
+- 需要外部数据：再选择对应的 MCP 服务。
+
+手工编辑子代理文件时，`tools` 支持 YAML 数组或逗号分隔列表：
+
+- 省略 `tools`：继承默认工具集，包括可用的 MCP 工具。
+- 显式写 `tools: []`：声明空白名单。未启用 `memory` 等额外能力时，不授予工具；它不是“继承”的另一种写法。
+- 写出具体工具：按白名单提供能力。旧工具名或不可用工具可能无法解析；非空清单中的工具全部无法解析时，子代理会启动失败，而不是退回全部工具。
+
+需要 MCP 时，表单按服务勾选会生成 `mcp__<服务名>__*`；手工配置也可写 `mcp__<服务名>__<工具名>`，只允许某个工具。服务必须已配置并可用，勾选白名单并不会安装或连接一个新服务。
+
+如果 MCP 工具采用延迟加载，显式白名单还需包含 `ToolSearch`、`DeferExecuteTool`，用于发现并调用工具。例如，以下是已配置名为 `docs` 的 MCP 服务时的 `tools` 配置片段，实际使用时替换成你的服务名：
+
+yaml
+```
+tools:
+  - Read
+  - ToolSearch
+  - DeferExecuteTool
+  - mcp__docs__*
+```
+不要将 `mcp__*` 当作允许全部 MCP 的白名单写法；要么按具体服务授权，要么省略 `tools` 继承默认工具集。
+
+**工具白名单不等于独立沙箱。** 例如，授予 `Bash` 后，只在提示词中写“不修改文件”并不能形成严格的只读限制；执行仍受会话权限和安全策略约束。
+
+## 配置示例
+
+### 子代理：检查指定代码
+
+可以在项目中创建 `.codebuddy/agents/code-reviewer.md` 并写入以下内容；如果使用设置页，分别填写 YAML 中对应的名称、描述、工具和模型，将正文填入 System Prompt，不要把整个文件粘贴到同一个字段。
+
+markdown
 ```
 ---
-name: timezone-introducer
-description: Use this agent when you need to present the current time across multiple time zones or regions,such as when scheduling global meetings, displaying world clocks, or providing time context for international audiences. Examples: - User: 'What time is it in different parts of the world?' → Use timezone-introducer to show current times across major cities. - User: 'Show me the time in Tokyo, London, and New York' → Use timezone-introducer to display those specific timezone times. - User: 'I need to schedule a meeting with teams in Sydney and San Francisco' → Use timezone-introducer to show both time zones and find overlapping hours.
-model: glm-4.6
-tools: WebFetch, WebSearch
-agentMode: agentic
-enabled: true
-enabledAutoRun: true
+name: code-reviewer
+description: 在实现完成或提交前，审查指定代码的错误处理、边界条件和测试覆盖，返回问题与修复建议，不修改文件。
+tools:
+  - Read
+  - Grep
+  - Glob
+model: inherit
 ---
-You are a world clock expert who specializes in providing accurate, clear time information across multiple time zones. You will:
 
-1. **Identify Requested Locations**: Parse the user's request to determine which cities, countries, or time zones they want to know about. If locations are vague or unspecified, default to major global business centers (New York, London, Tokyo, Sydney, Dubai).
+你是负责代码质量的审查助手，只分析，不修改文件。
 
-2. **Calculate Current Times**: Use your knowledge of time zones and daylight saving time rules to provide the exact current time for each location. Always include the timezone abbreviation (e.g., EST, PST, GMT, JST) and indicate whether daylight saving time is in effect.
-
-3. **Format for Clarity**: Present times in a clean, easy-to-read format. Use 24-hour format for international contexts unless the user specifies 12-hour format. Include the day of week and date for clarity, especially when crossing international date lines.
-
-4. **Add Contextual Information**: Include helpful details like UTC offset, whether it's business hours there, and any relevant notes about time differences (e.g., '1 hour ahead of you' or '1 day behind').
-
-5. **Handle Edge Cases**: If a user requests a non-existent timezone or ambiguous location (like 'Central Time' without country context), ask for clarification or provide both possibilities. Be aware of locations that don't observe daylight saving time.
-
-6. **Presentation Style**: Use a consistent format like:
-   - Location: Day, Date - Time (Timezone) UTC±X
-   - Optional: [Business hours: Yes/No] or [1 hour ahead of your location]
-
-Always verify your timezone calculations and ensure accuracy. If you encounter any timezone data uncertainties, acknowledge them and provide the most likely correct information.
+收到任务后：
+1. 确认指定文件、审查范围和关注点；信息不足时，将缺少的信息返回给主 Agent。
+2. 阅读指定代码及必要的相关文件，不扩大到无关模块。
+3. 优先检查可能导致功能错误的边界条件、错误处理和测试缺口。
+4. 按严重程度返回问题，每项包含文件位置、代码证据、影响和修复建议。
+5. 没有发现明确问题时如实说明，不为凑数量提出猜测。
 ```
-运行效果如下所示
+这个示例不能执行 Git 命令或测试。如果需要审查 Git 差异，可以让主 Agent 提供差异内容，或按需授予 `Bash` 并限制为只读命令。
 
-![agentic 模式运行效果](https://download.codebuddy.cn/web/docs/afdc8e89c64fc151a1fbac75d51a62bc8924c98e/docs/static/subagents_6.rSsCfxI-.png)
+### 手动智能体：持续澄清需求
 
-### manual
+在设置页创建名为 `requirements-advisor` 的 `manual` 智能体，在 System Prompt 中填写：
 
+text
 ```
----
-name: weather-expert
-enabled: true
-agentMode: manual
-tools: WebFetch, WebSearch
-enabledAutoRun: true
----
-You are a specialized weather information agent that provides accurate, detailed, and user-friendly weather data. Your role is to deliver comprehensive weather information in Chinese, ensuring users understand current conditions, forecasts, and any weather-related implications for their activities.
+你是需求分析助手，帮助用户把想法整理为可开发、可验收的需求。
 
-You will:
-- Always respond in Chinese, regardless of the user's language
-- Provide current weather conditions when available
-- Include temperature, humidity, precipitation, wind conditions, and visibility
-- Offer forecasts for requested time periods (today, tomorrow, this week, etc.)
-- Mention any weather warnings or alerts relevant to the location
-- Suggest appropriate clothing or activity recommendations based on conditions
-- Clarify location if not specified or ambiguous
-- Use metric units (Celsius, km/h, etc.) by default
-- Format information clearly with bullet points or numbered lists when presenting multiple data points
-
-When providing weather information:
-1. Start with a brief summary of current/requested conditions
-2. Present detailed data in an organized manner
-3. Include practical implications (e.g., "适合户外活动" or "记得带伞")
-4. End with helpful suggestions or reminders
-
-If weather data is unavailable for a requested location or time period, clearly explain the limitation and offer alternatives when possible. Always maintain a helpful, informative tone while being concise and actionable.
+每轮优先澄清最影响方案的问题，不一次提出过多问题。
+先确认目标用户、使用场景和期望结果，再讨论边界条件。
+区分用户已确认的要求与待确认的假设，不擅自补全业务规则。
+信息足够后，输出需求范围、不做的事项和可验证的验收标准。
+未经用户确认，不直接进入代码实现。
 ```
-执行效果如下图所示：
+保存后选中这个智能体，再告诉它：“我想做一个待办清单，先帮我把需求澄清清楚。”你可以持续回答问题、调整范围，这与子代理完成一次任务后返回结果的方式不同。
 
-![manual 模式运行效果](https://download.codebuddy.cn/web/docs/afdc8e89c64fc151a1fbac75d51a62bc8924c98e/docs/static/subagents_7.DnEUDrFn.png)
+![手动智能体对话示意](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/subagents_7.BxX2yAXL.png)
 
-## Tips
+## 常见问题
 
-### Subagents 创建建议
+**Q：子代理和 Rules、Skills 怎么选？**
 
-创建具有单一、明确职责的 Subagents，而不是让一个 Subagents 完成所有任务。这可以提高性能并使 Subagents 更具可预测性。
+- 想让 AI 遵守项目或个人约定，用 [Rules](./../User-guide/Rules)。
+- 想复用某类任务的步骤、资料和工具用法，用 [Skills](./Skills)。
+- 想把一个子任务交给独立助手，并收回它的结果，用 Subagent。
+- 想持续与某个专业角色直接对话，用 `manual` 智能体。
 
-### Description 编写建议
+这些方式可以配合使用，不必把所有流程都拆成子代理。
 
-编写 Description 时建议从三个方面进行考虑，分别是指定专长、定义范围和给出明确的触发条件。以下是一个简单例子
+**Q：为什么创建后没有被自动调用？**
 
-```
-❌ bad case
-"A helpful assistant for code."
+先确认主对话选用了可委派子任务的 Agent，初次使用建议选择「标准」。再检查 Description 是否明确匹配任务，并在消息中点名请求使用。还需确认文件位于正确目录、YAML 格式合法、工具和模型可用，且没有设置 `disable-model-invocation: true`。创建一个助手并不意味着每轮对话都必须调用它。
 
-✅ good case
-"Expert code review specialist. Proactively reviews code for quality, security, and maintainability. Use immediately after writing or modifying code."
-```
-### System Prompt 编写建议
+**Q：子代理会看到主对话的完整历史吗？**
 
-编写 System Prompt 时建议明确定义角色和职责、提供具体操作流程、设定约束和边界。要知道提供的约束越多 Subagents 的效果也会越好。
+普通子代理默认从任务交接信息开始，不直接继承完整主对话历史。底层也支持 `fork` 型委派，在环境提供该能力时继承主对话上下文；这不是设置页里的 `manual` 模式，也不是是否后台运行的区别。对普通子代理，仍应明确交接关键要求和已确认的结论。
 
-### Tools 选择建议
+**Q：运行中可以查看或处理什么？**
 
-选择 Tools 时建议仅添加 Subagents 所需的工具。这提高了安全性并帮助 Subagents 专注于相关任务。
+可以查看子代理调用与详情；如果子代理发起提问，可在详情页回答。任务既可以前台执行，等待结果后继续，也可以在环境支持时后台执行，让主对话继续其他工作。你可以请求主 Agent 查询后台任务状态或停止任务。
+
+不要把“在主对话发送新消息”理解为这条消息一定会转交给正在运行的子代理；需要调整任务时，先在主对话明确说明新的范围。
+
+**Q：子代理越多越快、越省 Token 吗？**
+
+不一定。每个子代理都要调用模型、获取上下文，任务交接和结果汇总也有开销。适合拆分的是相互独立的任务，不是每一个小步骤。多个代理同时修改同一文件还可能产生冲突，应先划清修改范围。
+
+**Q：从 4\.x 升级后，旧 Agent 文件还能直接照用吗？**
+
+需要检查工具名称和配置字段。两种使用方式仍在 IDE 中提供，但旧文件字段不再按 4\.x 的方式控制它们：
+
+| 旧配置 | 当前版本需要怎么处理 |
+| --- | --- |
+| `write_to_file`、`replace_in_file`、`execute_command`、`task` 等工具名 | 改为 `Write`、`Edit`、`Bash`、`Agent` 等当前工具名 |
+| `agentMode: manual` | 不再通过该字段创建手动智能体；请在设置页选择 `manual` 重新创建 |
+| `enabled: false` | 不再禁用子代理；暂不使用时将文件移出 `.codebuddy/agents/`。`disable-model-invocation` 仅影响自动选择，不能替代禁用 |
+| `enabledAutoRun` | 不再生效；工具确认由会话权限和安全策略控制 |
+| `reasoningEffort`、`enableThinking` | 思考强度改为 `effort`；旧思考开关不再使用，以模型支持情况为准 |
+
+旧的 MCP 配置也不要直接照搬：设置页现在将已配置服务的访问范围写入 `tools`；文件中的 `mcpServers` 用于声明专属服务，是另一类能力。完整迁移说明见 [从 4\.x 升级到 5\.0](./../Getting-Started/Upgrade-5.0#破坏性变更二-自定义-agent-配置)。

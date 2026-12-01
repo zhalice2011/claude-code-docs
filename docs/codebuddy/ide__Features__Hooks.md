@@ -288,6 +288,28 @@ json
   }
 }
 ```
+**替换工具输出（`updatedToolOutput`）**:
+
+返回 `updatedToolOutput` 可以替换**发送给模型的**工具输出，典型用途是用外部工具（如 rtk）压缩大体积输出以节省上下文。
+
+json
+```
+{
+  "continue": true,
+  "hookSpecificOutput": {
+    "hookEventName": "PostToolUse",
+    "updatedToolOutput": "compressed: 3 tests passed, 0 failed"
+  }
+}
+```
+**说明**:
+
+- 对所有工具生效，包括 MCP 工具
+- 只影响发送给模型的内容，**不影响 UI 上展示的工具执行结果**
+- 支持字符串、对象和数组：对象与对象数组会被序列化为 JSON；内容块数组（每项的 `type` 为 `text` / `image` / `image_url` / `resource`）会按结构化内容原样下发，其中 `image` 条目会转换为 `image_url` 格式；其余带 `type` 字段的业务对象数组按 JSON 序列化
+- 显式返回 `null` 或空字符串表示清空输出，此时模型会收到一条「工具执行成功但无输出」的占位说明
+- 与 `additionalContext` 同时返回时，`additionalContext` 会附加在**替换后**的内容上（内容块数组场景下作为独立的 `text` 内容块追加）
+- 替换内容同样受输出长度上限约束，超长会被截断（内容块数组超限时降级为截断后的 JSON 文本）
 
 ---
 
@@ -1181,9 +1203,10 @@ json
 
 ### 1\. 脚本开发
 
-- ✅ **错误处理**: 脚本配置异常处理，减少阻塞主流程
-- ✅ **快速执行**: Hook 应快速完成，减少耗时操作
-- ✅ **幂等性**: Hook 可能被多次调用，多次执行结果一致
+- ✅ **使用绝对路径**: 将 Hook 脚本放在固定目录，使用绝对路径引用
+- ✅ **错误处理**: 确保脚本有完善的异常处理，避免阻塞主流程
+- ✅ **快速执行**: Hook 应快速完成，避免耗时操作
+- ✅ **幂等性**: Hook 可能被多次调用，确保多次执行结果一致
 - ✅ **日志记录**: 使用 `sys.stderr` 输出调试信息，不要污染 stdout
 
 ### 2\. 安全性
@@ -1481,6 +1504,39 @@ def check_with_external_service(command):
 - 同一会话中多次请求不会重复触发
 - 如果仍有问题，查看日志中的会话 ID 是否变化
 
+### Q7: 从 4\.x 升级
+
+Hooks 仍用于在任务关键节点执行自定义检查，不需要重新配置整套流程。升级时重点检查工具名和脚本使用的字段；现有配置与脚本**不会自动改写**。
+
+1. **检查 `matcher` 中的工具名**。4\.x 兼容部分旧工具名，5\.0 按实际工具名匹配，不再通过旧名称别名命中：
+
+| 旧名称或写法 | 5\.0 名称 |
+| --- | --- |
+| `read_file` | `Read` |
+| `write_to_file` | `Write` |
+| `replace_in_file` | `Edit` |
+| `execute_command` | `Bash` |
+| `search_content` | `Grep` |
+| `list_dir` / `list_files` / `search_file` | `Glob` |
+| `web_fetch` | `WebFetch` |
+| `web_search` | `WebSearch` |
+| `use_skill` | `Skill` |
+| `task` / `Task` | `Agent` |
+
+已使用 `Write`、`Edit`、`Bash` 等名称的配置无需再次改名。需要兼容新旧版本时，可写成 `Write|write_to_file`。原来匹配 `delete_file` 的检查，若删除操作改由 `Bash` 执行，应匹配 `Bash` 并在脚本中检查 `command`，而不是把所有 Bash 调用都当作删除操作。
+2. **检查脚本读取的工具名与参数**。4\.x 的 `tool_name` 已可能是 `Write`、`Edit` 等规范名称；以实际收到的 Hook JSON 为准。5\.0 的文件工具参数使用以下字段：
+
+| 旧参数 | 5\.0 参数 |
+| --- | --- |
+| `filePath` | `file_path` |
+| `old_str` | `old_string` |
+| `new_str` | `new_string` |
+
+修改工具参数的 `PreToolUse` Hook 请返回 `hookSpecificOutput.updatedInput`。4\.x 兼容的 `modifiedInput` 在当前 5\.0 实现中不会改写工具参数。
+3. **检查脚本输出**。需要结构化控制时，stdout 应只输出一个完整 JSON 对象，调试日志优先写入独立日志文件，不要在 JSON 前后混入日志。`Stop` / `SubagentStop` 要求 AI 继续执行时，请输出原因并以退出码 `2` 结束。
+
+配置仍按事件合并，不要依赖项目级配置覆盖用户级 Hook。已有的 `Notification`、`SubagentStop`、`SessionStart` 等事件名称无需改名。
+
 ---
 
 ## 附录
@@ -1537,6 +1593,9 @@ interface HookOutput {
 
     // SessionStart/UserPromptSubmit/PostToolUse 专用
     additionalContext?: string;      // 额外上下文
+
+    // PostToolUse 专用
+    updatedToolOutput?: unknown;     // 替换发送给模型的工具输出
   };
 }
 ```

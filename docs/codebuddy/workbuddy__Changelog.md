@@ -4,7 +4,6 @@
 
 - 新增「发现」入口插件引导气泡，「\+」菜单以更新标识提示插件能力
 - 优化命令执行授权，选择「单次允许」后不再重复弹出相同确认
-- 优化 Windows 安装完成页，不再展示开机自启动选项，首次启动仍默认开启
 - 修复大体积 Markdown 文件预览不渲染并导致主窗口无响应的问题
 - 修复连接器授权后任务被误判为已取消、无法继续执行的问题
 - 修复会话中引用腾讯文档、资料库或 ima 文档时列表为空或无法读取正文的问题
@@ -26,7 +25,6 @@
 ## 5\.12\.0 版本发布 🚀（2026\-11\-23）\[灰度中]
 
 - 新增插件市场，将连接器、技能、专家统一整合为「插件」概念，支持在会话「\+」号中统一管理插件的安装、开关与授权
-- 新增快速问答模式，支持在项目与会话中独立切换，快速问答与自主工作模式的模型设置相互隔离不干扰
 - 新增资料库外观皮肤切换，可在设置中自由切换主题并即时生效
 - 新增支持查询冷归档中的云端任务和历史会话
 - 新增海外版 PC 端支持通过邮箱验证注销个人账号
@@ -1671,7 +1669,7 @@
 
 安装 Skill 前自动进行安全扫描，检测潜在的恶意脚本和风险行为，保障你的数据安全。
 
-![alt text](https://download.codebuddy.cn/web/docs/afdc8e89c64fc151a1fbac75d51a62bc8924c98e/docs/static/Clipboard_Screenshot_1774893494.Dz_C4lR-.png)
+![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/Clipboard_Screenshot_1774893494.Dz_C4lR-.png)
 
 - 🆕 产物区整体交互与展示优化
 - 🆕 新增产物回传开关，可控制是否回传产物到云端
@@ -1691,7 +1689,7 @@
 
 支持 MCP 标准 OAuth 授权认证流程，连接第三方服务更安全便捷。
 
-![alt text](https://download.codebuddy.cn/web/docs/afdc8e89c64fc151a1fbac75d51a62bc8924c98e/docs/static/expert-center-473.CgggC1ig.png)
+![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/expert-center-473.CgggC1ig.png)
 
 - 🆕 插件收入技能页面，连接器独立为菜单项，结构更清晰
 - 🆕 任务支持置顶/取消置顶
@@ -1727,7 +1725,7 @@
 
 专家中心新增排行榜功能，展示热门专家排行，帮助你快速发现最受欢迎的领域专家。
 
-![alt text](https://download.codebuddy.cn/web/docs/afdc8e89c64fc151a1fbac75d51a62bc8924c98e/docs/static/zhuanjia.BtS4ODCf.png)
+![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/zhuanjia.BtS4ODCf.png)
 
 - 🆕 对话窗口内支持通过选择器快速切换专家
 - 🆕 本地任务支持归档
@@ -1747,7 +1745,7 @@
 
 支持在设置页通过可视化界面配置自定义模型（API Key、端点、参数等），无需手动编辑 JSON 文件。
 
-![alt text](https://download.codebuddy.cn/web/docs/afdc8e89c64fc151a1fbac75d51a62bc8924c98e/docs/static/custom-model.C4ubf5Jp.png)
+![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/custom-model.C4ubf5Jp.png)
 
 - 🆕 产物支持分享链接并提供在线预览渲染
 - 🆕 自动化支持单次执行任务
