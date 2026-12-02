@@ -13,13 +13,13 @@
 
 你可以从列表中选择所需的指令，然后根据提示输入相关参数。
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/image.C9MejaBb.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/image.C9MejaBb.png)
 
 注意：
 
 - 仅在对话输入框为空时才会出现并可选择。
 - 每条消息只能包含一个 `/command`，不可组合多个。
-- 创建自定义指令创建的是项目级别的指令。（可兼容 CodeBuddy Code 的用户级别的指令，\~/.codebuddy/commands/, IDE 后续版本会增加创建用户级别自定义指令的入口。）
+- 创建自定义指令创建的是项目级别的指令。（可兼容 WorkBuddy Code CLI 的用户级别的指令，\~/.codebuddy/commands/, IDE 后续版本会增加创建用户级别自定义指令的入口。）
 
 ## 内置斜杠指令详解
 
@@ -30,7 +30,7 @@
 适用场景：
 
 - 创建新项目时快速搭建项目骨架
-- 为已有项目添加 CodeBuddy 配置
+- 为已有项目添加 WorkBuddy Code 配置
 - 标准化项目文档和配置管理
 
 使用示例：
@@ -97,7 +97,7 @@
 ```
 ### /explain \- 解释代码工作原理
 
-功能描述：深入分析代码逻辑，让 CodeBuddy 用通俗易懂的语言解释代码的工作原理和设计思路。
+功能描述：深入分析代码逻辑，让 WorkBuddy Code 用通俗易懂的语言解释代码的工作原理和设计思路。
 
 适用场景：
 
@@ -198,7 +198,7 @@
 ```
 ## 自定义斜杠指令
 
-除了内置的斜杠指令外，CodeBuddy 还支持创建自定义斜杠指令。你可以根据自己的工作流需求，将常用的提示词、工作流程或特定任务封装成可复用的自定义命令。
+除了内置的斜杠指令外，WorkBuddy Code 还支持创建自定义斜杠指令。你可以根据自己的工作流需求，将常用的提示词、工作流程或特定任务封装成可复用的自定义命令。
 
 ### 创建自定义指令
 

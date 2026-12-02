@@ -2,19 +2,19 @@
 
 检查点让你可以把 AI 的某一轮改动连同之后的对话一起撤回，回到那一轮提问之前的状态重新来过。适合应对误操作、实验性改动失败或需求变更。
 
-AI 每轮产生文件改动时，CodeBuddy 都会自动记录检查点，无需手动保存。检查点在重新打开窗口或切换会话后仍然保留。
+AI 每轮产生文件改动时，WorkBuddy Code 都会自动记录检查点，无需手动保存。检查点在重新打开窗口或切换会话后仍然保留。
 
 ## 回退到检查点
 
 1. 在对话中找到产生过文件改动的那条提问，点击提问气泡上的 **回退改动** 按钮；也可以在输入框上方的文件变更面板中，从「检查点」下拉中选择某一轮并点击「回退」。
 
-![回退入口](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/revert1.Dbi4jr_Q.png)
+![回退入口](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/revert1.Dbi4jr_Q.png)
 2. 确认弹窗会列出将要恢复或删除的文件，以及每个文件的 `+N / -N` 行数变化（相对该检查点的累计行数，即回退会撤销或恢复的行数，不是该轮新增的行数）。点击文件可以查看「检查点前 ↔ 当前」的完整差异。
 
-![回退确认](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/revert2.CKqGJdGt.png)
+![回退确认](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/revert2.CKqGJdGt.png)
 3. 确认后，文件恢复到该轮提问之前的状态，该轮及之后的对话会从当前会话中移除。之后可以在输入框中重新描述需求，继续任务。
 
-![回退完成](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/revert3.BmbCX3J7.png)
+![回退完成](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/revert3.BmbCX3J7.png)
 
 注意：
 
@@ -32,7 +32,7 @@ AI 每轮产生文件改动时，CodeBuddy 都会自动记录检查点，无需�
 想修改之前的某条提问重新执行时，可以直接编辑它：
 
 1. 悬停在已发送的提问上点击编辑；或在输入框为空时按 `↑`，选中最近的提问后按 `Enter` 进入编辑。
-2. 修改内容后发送。CodeBuddy 会先回退该轮的文件改动和之后的对话，再按新的内容重新执行。
+2. 修改内容后发送。WorkBuddy Code 会先回退该轮的文件改动和之后的对话，再按新的内容重新执行。
 
 取消确认时不会产生任何改动。
 

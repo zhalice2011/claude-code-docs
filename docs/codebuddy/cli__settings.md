@@ -1,15 +1,15 @@
 # 设置配置
 
-CodeBuddy Code 使用分层配置系统，让您能够在不同级别进行个性化定制，从个人偏好到团队标准，再到项目特定需求。
+WorkBuddy Code CLI 使用分层配置系统，让您能够在不同级别进行个性化定制，从个人偏好到团队标准，再到项目特定需求。
 
 ## 配置文件
 
-`settings.json` 文件是配置 CodeBuddy Code 的官方机制，支持分层设置：
+`settings.json` 文件是配置 WorkBuddy Code CLI 的官方机制，支持分层设置：
 
 - **用户设置** 定义在 `~/.codebuddy/settings.json`，应用于所有项目
 - **项目设置** 保存在项目目录中：
 	- `.codebuddy/settings.json` 用于检入源代码控制并与团队共享的设置
-	- `.codebuddy/settings.local.json` 用于不检入的设置，适合个人偏好和实验。CodeBuddy Code 会自动配置 git 忽略此文件
+	- `.codebuddy/settings.local.json` 用于不检入的设置，适合个人偏好和实验。WorkBuddy Code CLI 会自动配置 git 忽略此文件
 
 ### 完整配置示例
 
@@ -62,7 +62,7 @@ json
 
 | 配置键 | 描述 | 示例 |
 | --- | --- | --- |
-| `language` | 首选响应语言，设置后 CodeBuddy Code 将使用指定语言进行回复。留空则自动根据用户输入判断语言 | `"简体中文"` |
+| `language` | 首选响应语言，设置后 WorkBuddy Code CLI 将使用指定语言进行回复。留空则自动根据用户输入判断语言 | `"简体中文"` |
 | `apiKeyHelper` | 自定义脚本，在 `/bin/sh` 中执行，生成认证值。此值将作为模型请求的 `X-Api-Key` 和 `Authorization: Bearer` 头发送 | `/bin/generate_temp_api_key.sh` |
 | `textToImageModel` | 文生图功能使用的模型 ID | `"your-image-model"` |
 | `imageToImageModel` | 图生图功能使用的模型 ID | `"your-edit-model"` |
@@ -75,7 +75,7 @@ json
 | `hooks` | 配置在工具执行前后运行的自定义命令。见 [hooks 文档](./hooks) | `{"PreToolUse": {"Bash": "echo 'Running command...'"}}` |
 | `disableAllHooks` | 禁用所有 [hooks](./hooks) | `true` |
 | `allowUntrustedFrontmatterHooks` | 是否允许执行来自**非 product 内置**来源的 agent/skill 的 frontmatter `hooks` 字段（包括用户本地 `.codebuddy/agents|skills/*.md` 和插件市场）。默认 `false`，防止不可信的 md 文件静默启动 shell 命令；只有 product 内置 agent/skill 不受影响。 | `true` |
-| `model` | 覆盖 CodeBuddy Code 使用的默认模型。直接编辑 settings.json 后**已开启的会话不生效**（需重启进程或执行 `/clear`（新建会话）后才应用新值）；通过 `/model` 或 `/config set model` 切换则立即生效 | `"gpt-5"` |
+| `model` | 覆盖 WorkBuddy Code CLI 使用的默认模型。直接编辑 settings.json 后**已开启的会话不生效**（需重启进程或执行 `/clear`（新建会话）后才应用新值）；通过 `/model` 或 `/config set model` 切换则立即生效 | `"gpt-5"` |
 | `outputStyle` | 输出风格。直接编辑 settings.json 后**已开启的会话不生效**（需重启进程或执行 `/clear`（新建会话）后才应用新值）；通过样式面板（`/output-style`）或 `/config set outputStyle` 切换则立即生效 | `"concise"` |
 | `subagents` | 按内置子代理名称指定模型。格式为 `{"agents": {"<子代理名>": {"model": "..."}}}`；`model` 支持模型 ID、名称、别名、`lite` / `reasoning` 或 `inherit` / `default`。各子代理互不影响，支持用户全局和项目两种范围，可在 `/agents` 中编辑。优先级：`CODEBUDDY_CODE_SUBAGENT_MODEL` \> 本次 Agent 工具调用的 `model` 入参 \> 项目设置 \> 用户全局设置 \> 内置声明 \> 主模型。详见 [子代理文档](./sub-agents) | `{"agents": {"Explore": {"model": "lite"}, "Plan": {"model": "reasoning"}}}` |
 | `variantModels` | 将通用场景变体映射到模型，键为 `lite` 或 `reasoning`，值为模型 ID 或别名。该映射影响所有使用相应变体的逻辑，可通过 `/model:lite` / `/model:reasoning` 编辑。优先级：对应的变体环境变量 \> 项目设置 \> 用户全局设置 \> 主模型的 `relatedModels` \> 适用的产品内置默认 \> 主模型 | `{"lite": "<fast-model-id>", "reasoning": "<reasoning-model-id>"}` |
@@ -113,9 +113,9 @@ json
 | --- | --- | --- |
 | `allow` | [权限规则](./iam#配置权限)数组,允许工具使用。**注意:** Bash 规则使用前缀匹配,不是正则表达式 | `[ "Bash(git diff:*)" ]` |
 | `ask` | [权限规则](./iam#配置权限)数组,在工具使用时询问确认 | `[ "Bash(git push:*)" ]` |
-| `deny` | [权限规则](./iam#配置权限)数组,拒绝工具使用。用于排除 CodeBuddy Code 访问敏感文件。**注意:** Bash 模式是前缀匹配,可以被绕过(参见 [Bash 权限限制](./iam#工具特定的权限规则)) | `[ "WebFetch", "Bash(curl:*)", "Read(./.env)", "Read(./secrets/**)" ]` |
-| `additionalDirectories` | CodeBuddy 可以访问的额外[工作目录](./iam#工作目录) | `[ "../docs/" ]` |
-| `defaultMode` | 打开 CodeBuddy Code 时的默认[权限模式](./permission-modes)。常用值：`default`、`acceptEdits`、`auto`、`dontAsk`、`plan`、`bypassPermissions` | `"acceptEdits"` |
+| `deny` | [权限规则](./iam#配置权限)数组,拒绝工具使用。用于排除 WorkBuddy Code CLI 访问敏感文件。**注意:** Bash 模式是前缀匹配,可以被绕过(参见 [Bash 权限限制](./iam#工具特定的权限规则)) | `[ "WebFetch", "Bash(curl:*)", "Read(./.env)", "Read(./secrets/**)" ]` |
+| `additionalDirectories` | WorkBuddy Code 可以访问的额外[工作目录](./iam#工作目录) | `[ "../docs/" ]` |
+| `defaultMode` | 打开 WorkBuddy Code CLI 时的默认[权限模式](./permission-modes)。常用值：`default`、`acceptEdits`、`auto`、`dontAsk`、`plan`、`bypassPermissions` | `"acceptEdits"` |
 | `disableBypassPermissionsMode` | 设置为 `"disable"` 以防止激活 `bypassPermissions` 模式。这会禁用 `-y` 和 `--dangerously-skip-permissions`，同时阻止 `CODEBUDDY_IS_SANDBOX` 打开 full pass | `"disable"` |
 | `disableAutoMode` | 设置为 `"disable"` 以防止激活 `auto` 模式。禁用后，`--permission-mode auto` 和 `defaultMode: "auto"` 都会回退到 `default` | `"disable"` |
 | `subagentPermissionMode` | 覆盖 subagent/团队成员的默认权限模式。设置后所有 subagent 使用此模式，而非继承主 session 的模式。Agent 工具的 `mode` 参数优先级更高；但主会话若处于 `auto` / `dontAsk`，子代理仍会受父会话权限上限约束 | `"bypassPermissions"` |
@@ -242,11 +242,11 @@ json
 ```
 ### 记忆功能配置
 
-记忆功能允许 CodeBuddy Code 在会话之间保持持久化记忆，自动管理项目上下文和学习历史。
+记忆功能允许 WorkBuddy Code CLI 在会话之间保持持久化记忆，自动管理项目上下文和学习历史。
 
 | 配置键 | 描述 | 示例 |
 | --- | --- | --- |
-| `autoMemoryEnabled` | 是否启用 Auto Memory 功能（默认：`true`）。Auto Memory 允许 CodeBuddy 自动管理跨会话的持久化记忆，存储在 `~/.codebuddy/memories/` 目录 | `true` |
+| `autoMemoryEnabled` | 是否启用 Auto Memory 功能（默认：`true`）。Auto Memory 允许 WorkBuddy Code 自动管理跨会话的持久化记忆，存储在 `~/.codebuddy/memories/` 目录 | `true` |
 | `typedMemory` | 是否启用 Typed Memory 模式（默认：`true`）。启用后使用 4 种记忆类型（user/feedback/project/reference）\+ YAML frontmatter 格式管理记忆 | `true` |
 | `relevanceSelection` | 是否启用记忆相关性选择（默认：`true`）。启用后根据用户查询自动选择最多 5 个相关记忆注入上下文 | `true` |
 | `memoryExtraction` | 是否启用后台记忆提取（默认：`false`）。启用后在对话结束时自动从对话中提取值得记住的信息 | `true` |
@@ -294,8 +294,8 @@ json
 | `allowUnsandboxedCommands` | 允许通过 `dangerouslyDisableSandbox` 参数在沙箱外运行命令。设置为 `false` 时，完全禁用 |  |
 | `network.allowUnixSockets` | 沙箱中可访问的 Unix 套接字路径（用于 SSH 代理等） | `["~/.ssh/agent-socket"]` |
 | `network.allowLocalBinding` | 允许绑定到 localhost 端口(仅限 macOS)。默认: false | `true` |
-| `network.httpProxyPort` | 如果您希望使用自己的代理,使用的 HTTP 代理端口。如果未指定,CodeBuddy 将运行自己的代理 | `8080` |
-| `network.socksProxyPort` | 如果您希望使用自己的代理,使用的 SOCKS5 代理端口。如果未指定,CodeBuddy 将运行自己的代理 | `8081` |
+| `network.httpProxyPort` | 如果您希望使用自己的代理,使用的 HTTP 代理端口。如果未指定,WorkBuddy Code 将运行自己的代理 | `8080` |
+| `network.socksProxyPort` | 如果您希望使用自己的代理,使用的 SOCKS5 代理端口。如果未指定,WorkBuddy Code 将运行自己的代理 | `8081` |
 | `enableWeakerNestedSandbox` | 为无特权的 Docker 环境启用较弱的沙箱(仅限 Linux)。**降低安全性。** 默认:false | `true` |
 
 **配置示例：**
@@ -328,7 +328,7 @@ json
 - Edit allow 规则允许文件写入（除默认值外，如当前工作目录）
 - Edit deny 规则阻止允许路径内的写入
 
-> **注意**：沙箱默认将 CodeBuddy 配置文件（`settings.json`、`settings.local.json`）加入写保护列表，防止沙箱内的命令或工具篡改配置。详见 [Bash 沙箱 \- 配置文件保护](./bash-sandboxing#配置文件保护)。
+> **注意**：沙箱默认将 WorkBuddy Code 配置文件（`settings.json`、`settings.local.json`）加入写保护列表，防止沙箱内的命令或工具篡改配置。详见 [Bash 沙箱 \- 配置文件保护](./bash-sandboxing#配置文件保护)。
 
 **网络访问**通过 WebFetch 权限控制：
 
@@ -356,16 +356,16 @@ json
 
 ### 配置系统要点
 
-- **内存文件 （CODEBUDDY.md)**：包含 CodeBuddy 在启动时加载的指令和上下文
+- **内存文件 （CODEBUDDY.md)**：包含 WorkBuddy Code 在启动时加载的指令和上下文
 - **设置文件 （JSON)**：配置权限、环境变量和工具行为
 - **斜杠命令**：可在会话期间使用 `/command-name` 调用的自定义命令
-- **MCP 服务器**：使用额外工具和集成扩展 CodeBuddy Code
+- **MCP 服务器**：使用额外工具和集成扩展 WorkBuddy Code CLI
 - **优先级**：更高级别的配置覆盖更低级别的配置
 - **继承**：设置被合并，更具体的设置添加或覆盖更广泛的设置
 
 ### 排除敏感文件
 
-为防止 CodeBuddy Code 访问包含敏感信息的文件（如 API 密钥、秘密、环境文件），在 `.codebuddy/settings.json` 文件中使用 `permissions.deny` 设置：
+为防止 WorkBuddy Code CLI 访问包含敏感信息的文件（如 API 密钥、秘密、环境文件），在 `.codebuddy/settings.json` 文件中使用 `permissions.deny` 设置：
 
 json
 ```
@@ -381,7 +381,7 @@ json
   }
 }
 ```
-匹配这些模式的文件将对 CodeBuddy Code 完全不可见，防止任何敏感数据的意外泄露。
+匹配这些模式的文件将对 WorkBuddy Code CLI 完全不可见，防止任何敏感数据的意外泄露。
 
 ## Gateway 配置
 
@@ -430,7 +430,7 @@ curl -X POST http://127.0.0.1:7890/api/v1/runs \
 
 ## 子代理配置
 
-CodeBuddy Code 支持为内置子代理独立选择模型，也支持通过 Markdown 文件创建自定义子代理。
+WorkBuddy Code CLI 支持为内置子代理独立选择模型，也支持通过 Markdown 文件创建自定义子代理。
 
 内置子代理与场景模型可以在用户级或项目级 `settings.json` 中组合配置：
 
@@ -463,7 +463,7 @@ json
 
 ## 插件配置
 
-CodeBuddy Code 支持插件系统，允许您使用自定义命令、代理、hooks 和 MCP 服务器扩展功能。插件通过市场分发，可在用户和项目级别配置。
+WorkBuddy Code CLI 支持插件系统，允许您使用自定义命令、代理、hooks 和 MCP 服务器扩展功能。插件通过市场分发，可在用户和项目级别配置。
 
 ### 插件设置
 
@@ -561,7 +561,7 @@ json
 
 ## 环境变量
 
-CodeBuddy Code 支持通过环境变量来控制其行为。所有环境变量也可以在 [`settings.json`](#可用设置) 的 `env` 字段中配置，这样可以自动为每个会话应用，或为整个团队推出配置。
+WorkBuddy Code CLI 支持通过环境变量来控制其行为。所有环境变量也可以在 [`settings.json`](#可用设置) 的 `env` 字段中配置，这样可以自动为每个会话应用，或为整个团队推出配置。
 
 完整的环境变量参考文档请参见 [**环境变量参考**](./env-vars)。
 
@@ -719,9 +719,9 @@ codebuddy cleanup --days 7
 # 只预览，不删除
 codebuddy cleanup --days 7 --dry-run
 ```
-## CodeBuddy 可用的工具
+## WorkBuddy Code 可用的工具
 
-CodeBuddy Code 可以访问一组强大的工具，帮助它理解和修改您的代码库：
+WorkBuddy Code CLI 可以访问一组强大的工具，帮助它理解和修改您的代码库：
 
 | 工具 | 描述 | 需要权限 |
 | --- | --- | --- |
@@ -753,9 +753,9 @@ CodeBuddy Code 可以访问一组强大的工具，帮助它理解和修改您�
 
 ### 使用 hooks 扩展工具
 
-您可以使用 [CodeBuddy Code hooks](./hooks) 在任何工具执行前后运行自定义命令。
+您可以使用 [WorkBuddy Code CLI hooks](./hooks) 在任何工具执行前后运行自定义命令。
 
-例如，您可以在 CodeBuddy 修改 Python 文件后自动运行 Python 格式化程序，或通过阻止对某些路径的 Write 操作来防止修改生产配置文件。
+例如，您可以在 WorkBuddy Code 修改 Python 文件后自动运行 Python 格式化程序，或通过阻止对某些路径的 Write 操作来防止修改生产配置文件。
 
 ## 常见配置场景
 
@@ -841,10 +841,10 @@ json
 ```
 ## 另见
 
-- [身份和访问管理](./iam#配置权限) \- 了解 CodeBuddy Code 的权限系统
+- [身份和访问管理](./iam#配置权限) \- 了解 WorkBuddy Code CLI 的权限系统
 - [Bash 沙箱](./bash-sandboxing) \- 了解沙箱隔离功能
 - [故障排除](./troubleshooting) \- 常见配置问题的解决方案
 
 ---
 
-*合适的配置让 CodeBuddy Code 更懂您的需求 ⚙️*
+*合适的配置让 WorkBuddy Code CLI 更懂您的需求 ⚙️*

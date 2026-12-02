@@ -241,6 +241,7 @@ Match the message you see to a section below.
 | `API Error: 400 orphaned tool_result in conversation history` | [Request errors](#tool-use-or-thinking-block-mismatch) |
 | `API Error: 400 duplicate tool_use ID in conversation history` | [Request errors](#tool-use-or-thinking-block-mismatch) |
 | `Invalid data in redacted_thinking block` | [Request errors](#invalid-data-in-redacted-thinking-block) |
+| `If other sessions work and this one keeps failing, start a new session` | [Retry unchanged, then without earlier thinking](https://code.claude.com/docs/en/llm-gateway-protocol.md#retry-unchanged-then-without-earlier-thinking), on the LLM gateway protocol page |
 | `[Unsupported tool content removed]` | [Request errors](#unsupported-tool-content-removed) |
 | `role 'system' must precede an 'assistant' message` | [Request errors](#role-system-must-precede-an-assistant-message) |
 | `Invalid encrypted_content in search_result block` / `Invalid encrypted_index in text block` / `Failed to decrypt web search result content` | [Request errors](#invalid-encrypted-content-in-search-result-block) |
@@ -461,7 +462,9 @@ Match the message you see to a section below.
 | `The sandbox could not create <dir>, a folder it must protect from the command, because the temp disk is full` | Free space on the temp disk or repair it, then have Claude run the command again. |
 | `Your disk quota is full on the filesystem with Claude Code's temp directory <dir> (EDQUOT)` / `The filesystem with Claude Code's temp directory <dir>, or your disk quota on it, is full (ENOSPC)` | [Tool errors](#disk-quota-or-temp-filesystem-is-full) |
 | `Command output was lost: the temp filesystem at <dir> is full` / `is out of inodes` | [Tool errors](#disk-quota-or-temp-filesystem-is-full) |
-| `File is not valid UTF-8. It may use a legacy encoding such as Windows-1252, Shift-JIS or GBK, or be binary` | [Tool errors](#file-is-not-valid-utf-8) |
+| `File is not valid UTF-8` | [Tool errors](#file-is-not-valid-utf-8) |
+| `File has NUL bytes in its first 8 KB` / `File is UTF-16 big-endian (it starts FE FF), which these tools cannot write` | Ask Claude to make the change with a shell command that keeps the file's encoding. |
+| `File starts with the UTF-16LE byte-order mark (FF FE) but has an odd number of bytes` | Ask Claude to fix the file's length with a shell command. |
 | `git is not installed on this Mac. To install it, run xcode-select --install, then try again.` | [Tool errors](#git-is-not-installed-on-this-mac) |
 | `Refusing to apply edits to <path>: a hook is configured for file edits in this session` | [Tool errors](#a-hook-is-configured-for-file-edits) |
 | `no longer leads where it did` / `Could not confirm that working directory "<cwd>" is the directory that this command was permission-checked in` | Ask Claude to try again. |
@@ -815,7 +818,9 @@ In four cases, Claude Code handles the failure without showing this notice right
 
 * Earlier in the response, Claude Code either retries the failure or ends the turn with a different error. See [Automatic retries](#automatic-retries).
 * When a server error, dropped connection, or stall happens after Claude has finished the response, Claude Code keeps the complete response and ends the turn normally. Before v2.1.222, Claude Code showed this notice when the connection dropped or stalled after the response finished, and reported the turn as an error.
-* In a [non-interactive session](https://code.claude.com/docs/en/headless.md), such as a `-p` run, an [Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview.md) run, or a [cloud session](https://code.claude.com/docs/en/claude-code-on-the-web.md), you don't have to send `continue` yourself when the cut-off response is in the main conversation and contains text but no tool calls: Claude Code keeps the partial output and prompts Claude to continue from where it stopped, up to three times in a row. You see this notice for such a response only once Claude Code has used up those continuations. Before v2.1.246, Claude Code ended a non-interactive turn with this notice on the first cut-off.
+* In a [non-interactive session](https://code.claude.com/docs/en/headless.md), when a cut-off response in the main conversation contains text but no tool calls, the turn continues from the partial output. You see this notice for such a response only once Claude Code has used up those continuations.
+
+  Non-interactive sessions include `-p` runs, [Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview.md) runs, and [cloud sessions](https://code.claude.com/docs/en/claude-code-on-the-web.md). Before v2.1.246, Claude Code ended a non-interactive turn with this notice on the first cut-off.
 * In a [subagent](https://code.claude.com/docs/en/sub-agents.md#api-errors-in-subagents), whether the session is interactive or not: when its cut-off response contains text but no tool calls, Claude Code prompts the subagent to continue. The notice becomes the subagent's last message only once those continuations are used up. Before v2.1.257, a subagent showed this notice on the first cut-off.
 
 **What to do:**
@@ -3668,7 +3673,6 @@ Claude Code also refuses to start for a global flag it doesn't yet recognize as 
 **What to do:**
 
 * Remove the flag from before the verb and pass [Remote Control's own options](https://code.claude.com/docs/en/remote-control.md#start-a-remote-control-session) after it; `claude remote-control --help` lists them
-* When the refused flag is `--permission-mode`, run `claude remote-control --permission-mode <mode>` to set the permission mode for the sessions Remote Control starts
 
 Before v2.1.248, `claude remote-control` didn't accept its own flags when a global flag came first, and the command failed with an `unknown option` error.
 
@@ -5377,10 +5381,12 @@ git is not installed on this Mac. To install it, run xcode-select --install, the
 
 ### File is not valid UTF-8
 
-Claude used the Edit or NotebookEdit tool on a file whose bytes don't decode as UTF-8, and Claude Code refused the change. Nothing was written, so the file is as it was. Those tools save the whole file back as UTF-8, which would have turned every byte they couldn't decode into the replacement character `U+FFFD`. The message appears in the tool result:
+Claude used the Edit, Write, or NotebookEdit tool on a file whose bytes don't decode as UTF-8. Claude Code refused the change. Nothing was written, so the file is as it was.
+
+The message appears in the tool result:
 
 ```text wrap theme={null}
-File is not valid UTF-8. It may use a legacy encoding such as Windows-1252, Shift-JIS or GBK, or be binary. This tool saves the whole file as UTF-8, which would replace every byte it cannot decode with U+FFFD. Nothing was written. Make the change with a shell command that reads and writes the file in its own encoding, or ask the user whether to convert the file to UTF-8 first.
+File is not valid UTF-8: it uses a legacy encoding such as Windows-1252, Shift-JIS or GBK, or it is binary. These tools write UTF-8 (or UTF-16LE behind its byte-order mark) and never convert a file's encoding on their own, so nothing was written. If the file is text, make the change with a shell command that reads and writes it in its own encoding (iconv, or PowerShell Get-Content/Set-Content -Encoding), or ask the user whether to convert it to UTF-8 first. To replace the whole file with new UTF-8 text anyway, delete it first, then Write it.
 ```
 
 A file that is meant to be UTF-8 gets this message too when it contains even one invalid byte sequence, because the check covers the file's bytes as a whole.
@@ -5390,7 +5396,7 @@ A file that is meant to be UTF-8 gets this message too when it contains even one
 * To keep the file in its current encoding, let Claude make the change with a shell command that reads and writes the file in that encoding, as the message tells it to
 * To keep editing the file with the Edit tool, convert it to UTF-8, or fix the invalid bytes in a file that is meant to be UTF-8, then ask Claude to make the edit again
 
-Before v2.1.296, Edit and NotebookEdit applied such an edit and saved every byte they couldn't decode as `U+FFFD`. On those versions, update Claude Code.
+Before v2.1.299, Write could replace such a file and save it as UTF-8. Before v2.1.296, Edit and NotebookEdit applied such an edit and saved every byte they couldn't decode as the replacement character `U+FFFD`. On those versions, update Claude Code.
 
 ### Refusing to apply edits: a hook is configured for file edits in this session
 

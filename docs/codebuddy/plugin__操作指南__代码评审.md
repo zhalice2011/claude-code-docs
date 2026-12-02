@@ -17,7 +17,7 @@ AI 辅助自评审功能，旨在提高 IDE 下的代码自我审查的效率和
 > 如果在编辑区进行了划词圈选操作，触发评审功能后会将划词圈选部分的代码作为评审范围。如果未进行划词圈选，触发评审功能后会将整个工程文件的代码作为评审范围。
 
 - 圈选代码区域后，将鼠标悬浮在所选代码区域上会出现功能面板，可以选择**代码评审**触发CR 自动评审功能。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/5be93c6657b911f09c7652540044a08e.png)
-- 圈选代码区域后，也可以右键选择 **腾讯云代码助手 CodeBuddy** \> **代码评审**来触发评审功能。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/d1d2930657bb11f0b3f05254001c06ec.png)
+- 圈选代码区域后，也可以右键选择 **腾讯云代码助手 WorkBuddy Code** \> **代码评审**来触发评审功能。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/d1d2930657bb11f0b3f05254001c06ec.png)
 - 圈选代码区域后，也可以单击代码操作的**小灯泡**来触发评审功能**。**![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/b50a090410fb11f0a9cd5254007c27c5.png)
 - 对于方法级评审，可以直接单击方法上方的**代码评审**来触发评审功能。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/596f1b6d57bc11f0ba94525400454e06.png)
 
@@ -26,7 +26,7 @@ AI 辅助自评审功能，旨在提高 IDE 下的代码自我审查的效率和
 代码助手支持将文件或文件夹作为评审范围，支持在功能面板的对话输入框或文件树中进行评审触发。
 
 - 在对话输入框中，直接输入 `/cr`，然后单击 `@ Add` 按钮，选择 `File & Folders`；或者输入 `/`，选择 `cr`，接着选择文件或文件夹即可。选择时支持输入搜索。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/f9318f1e57be11f0ba94525400454e06.png)
-- 在文件树中，鼠标单击文件或文件夹右键选择**腾讯云代码助手 CodeBuddy** \> **代码评审**。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/5329bc4457bf11f095485254005ef0f7.png)
+- 在文件树中，鼠标单击文件或文件夹右键选择**腾讯云代码助手 WorkBuddy Code** \> **代码评审**。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/5329bc4457bf11f095485254005ef0f7.png)
 
 #### 评审变更
 

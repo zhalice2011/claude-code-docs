@@ -1,6 +1,6 @@
 # 团队模式
 
-> **适用版本**：CodeBuddy IDE 5\.0 及以上
+> **适用版本**：WorkBuddy Code IDE 5\.0 及以上
 
 团队模式让多个 AI 成员组成团队协作完成任务：每个成员有自己的职责与独立上下文，可以并行推进互不依赖的工作，有先后依赖的仍按顺序处理，由团队负责人协调分工、汇总成果。
 
@@ -31,14 +31,14 @@
 
 团队以插件的形式提供，每个团队预先定义了成员、职责与协作方式。安装入口在设置的「团队」页：
 
-1. 打开 CodeBuddy 设置，切换到「团队」页。这里列出已安装的团队，可用上方搜索框查找。
+1. 打开 WorkBuddy Code 设置，切换到「团队」页。这里列出已安装的团队，可用上方搜索框查找。
 2. 点击右上角「团队市场」进入市场页，确认顶部分类为「团队」。选中来源标签，查看该来源下的团队，也可以用搜索框查找。
 3. 在想要使用的团队卡片上点击 `+` 安装。团队固定安装到用户级，不提供项目或本地作用域选择；**安装不会自动启用团队，也不会切换当前会话**。
 4. 安装完成后，市场卡片显示对勾。点击「我的已安装」可回到设置的「团队」页，查看和使用已安装的团队。
 
-![设置中的「团队」页](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/team-settings.B6kqzyJt.png)
+![设置中的「团队」页](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/team-settings.B6kqzyJt.png)
 
-![团队市场（已安装的团队显示对勾）](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/team-market.DlR9IHww.png)
+![团队市场（已安装的团队显示对勾）](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/team-market.DlR9IHww.png)
 
 没有所需来源时，点击市场来源标签行末尾的 `+` 添加团队来源。一个来源可以包含多支团队，添加一次即可，格式见 [声明团队](./Team-Declaration#添加为团队市场源)。来源旁的 `···` 菜单可「刷新」；自行添加的来源还可「删除」。第三方市场自动更新默认关闭，可在设置中开启。
 
@@ -52,7 +52,7 @@
 - 模式下拉只显示已安装的团队；安装后会更新列表，无需手动刷新。还没有打开会话时，先打开或新建会话再选择。
 - 也可以在设置的「团队」页点击已安装团队的「使用」，**新建一个启用该团队的会话**，不会切换原会话，也不会重复安装。
 
-![在模式下拉中选择已安装的团队](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/team-mode-select.Dv1xxiP-.png)
+![在模式下拉中选择已安装的团队](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/team-mode-select.Dv1xxiP-.png)
 
 ### 3\. 查看团队进展
 

@@ -12,5 +12,5 @@
 
 ## 「腾讯统一身份」相关域名
 
-- 自 2025 年 12 月 16 日起，腾讯云代码助手 CodeBuddy 旗舰版将使用「腾讯统一身份」进行企业身份管理；
+- 自 2025 年 12 月 16 日起，腾讯云代码助手 WorkBuddy Code 旗舰版将使用「腾讯统一身份」进行企业身份管理；
 - 企业成员需使用「腾讯统一身份」完成登录认证，相关域名详见 [腾讯统一身份：防火墙配置](https://identity.tencent.com/docs/guides/SystemConfig/firewallConfig/)。

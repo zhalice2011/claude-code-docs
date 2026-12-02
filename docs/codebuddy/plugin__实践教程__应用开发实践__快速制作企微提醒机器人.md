@@ -27,7 +27,7 @@
 1. 在编程工具里搜索或单击页面上**立即安装**，跳转到插件详情页进行安装，本次教程以 JetBrains 为例进行安装。
 
 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100032954869/1420ac5d719711ef825d525400bdab9d.png)
-2. 打开 JetBrains 软件，例如我使用的是 IntelliJ IDEA，在设置里找到插件，然后搜索腾讯云代码助手或 Tencent Cloud CodeBuddy 然后进行安装，安装完成后，需要重启。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/8c0f637d147f11f0a9cd5254007c27c5.png)
+2. 打开 JetBrains 软件，例如我使用的是 IntelliJ IDEA，在设置里找到插件，然后搜索腾讯云代码助手或 Tencent Cloud WorkBuddy Code 然后进行安装，安装完成后，需要重启。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/8c0f637d147f11f0a9cd5254007c27c5.png)
 
 ### 登录和使用
 

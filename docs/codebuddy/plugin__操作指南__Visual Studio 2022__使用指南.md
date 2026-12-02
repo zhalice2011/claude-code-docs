@@ -11,7 +11,7 @@
 
 ## 技术对话
 
-插件提供了多种语言和为各种框架提供了建议，在 Visual Studio 上全面支持 C\#、C\+\+、TypeScript、ASP.Net 等方面的回答。 登录后，可以通过**工具** \> \*\*CodeBuddy \*\* \> **打开对话**进行技术对话。
+插件提供了多种语言和为各种框架提供了建议，在 Visual Studio 上全面支持 C\#、C\+\+、TypeScript、ASP.Net 等方面的回答。 登录后，可以通过**工具** \> \*\*WorkBuddy Code \*\* \> **打开对话**进行技术对话。
 
 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/974536db115011f0ae09525400bf7822.png)
 

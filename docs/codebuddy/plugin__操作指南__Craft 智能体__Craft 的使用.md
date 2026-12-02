@@ -40,12 +40,12 @@
 		- VS Code![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/6b418e5e588411f0857a525400e889b2.png)
 		- JetBrains IDEs![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/85c918e3588411f0857a525400e889b2.png)
 		- 微信开发者工具 IDE![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/8caddeeb743a11f084fc525400bf7822.png)**@File \& Folders**：选择文件或文件夹作为对话上下文信息。 **@Diff**：添加文件变更作为对话上下文信息。 **@Docs**：选择添加知识库作为对话上下文信息，包括官方知识库和自定义知识库。 **@Terminal**：添加终端最后执行的命令作为对话上下文信息。
-- 或者在**资源管理器**的文件树中，右键单击文件或文件夹选择**腾讯云代码助手 CodeBuddy** \> **添加到对话。**
+- 或者在**资源管理器**的文件树中，右键单击文件或文件夹选择**腾讯云代码助手 WorkBuddy Code** \> **添加到对话。**
 
 	- VS Code![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/17c21cd1588611f0ba94525400454e06.png)
 	- JetBrains IDEs![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/4633156e588611f095485254005ef0f7.png)
 	- 微信开发者工具 IDE![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/0bbefdef743b11f0b9a25254007c27c5.png)
-- 或者在编辑区中，圈选代码后右键选择**腾讯云代码助手 CodeBuddy** \> **添加到对话**，或 **CodeBuddy** \> **添加到对话**。
+- 或者在编辑区中，圈选代码后右键选择**腾讯云代码助手 WorkBuddy Code** \> **添加到对话**，或 **WorkBuddy Code** \> **添加到对话**。
 
 	- VS Code![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/b1dcdd56588611f0ba94525400454e06.png)
 	- JetBrains IDEs![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/fc977edc588611f0b3f05254001c06ec.png)

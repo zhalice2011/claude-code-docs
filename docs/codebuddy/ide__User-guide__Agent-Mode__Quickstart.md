@@ -2,9 +2,9 @@
 
 ## 产品概述
 
-### 什么是 CodeBuddy Agents
+### 什么是 WorkBuddy Code Agents
 
-CodeBuddy Agents 是 CodeBuddy IDE 中的 Agents 模式，面向智能体开发场景设计。您可以直接在 IDE 中与智能体协作，把需求拆分为多个任务并行推进，并在同一界面中查看产物、全部文件、代码变更和预览结果。
+WorkBuddy Code Agents 是 WorkBuddy Code IDE 中的 Agents 模式，面向智能体开发场景设计。您可以直接在 IDE 中与智能体协作，把需求拆分为多个任务并行推进，并在同一界面中查看产物、全部文件、代码变更和预览结果。
 
 ### 核心优势
 
@@ -32,19 +32,19 @@ CodeBuddy Agents 是 CodeBuddy IDE 中的 Agents 模式，面向智能体开发�
 
 ## 环境要求
 
-- **IDE**：已安装并打开 CodeBuddy IDE。
+- **IDE**：已安装并打开 WorkBuddy Code IDE。
 - **项目**：已在 IDE 中打开需要协作的本地项目。
 - **网络**：需要网络连接以调用 AI 模型服务。
-- **账号**：已注册并登录 CodeBuddy 账号。
+- **账号**：已注册并登录 WorkBuddy Code 账号。
 
-## 在 CodeBuddy IDE 中进入智能体模式
+## 在 WorkBuddy Code IDE 中进入智能体模式
 
-1. 打开 CodeBuddy IDE，并进入您要协作的项目。
+1. 打开 WorkBuddy Code IDE，并进入您要协作的项目。
 2. 如果当前已经打开项目，可以通过右上角的 **打开 Agents** 入口直接进入智能体模式。
 3. 也可以在 IDE 首页点击工作模式卡片底部的 **开始工作** 按钮进入智能体模式。
 4. 如果您尚未登录，系统会显示登录引导页面。点击登录按钮完成登录。
 
-![进入智能体模式的两个入口](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/open-agents-entry.BF7-YO-p.png)
+![进入智能体模式的两个入口](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/open-agents-entry.BF7-YO-p.png)
 
 ## 发起您的第一个任务
 
@@ -56,7 +56,7 @@ CodeBuddy Agents 是 CodeBuddy IDE 中的 Agents 模式，面向智能体开发�
 6. 智能体会自动使用您当前 IDE 打开的项目和分支作为工作上下文，无需额外配置。
 7. 您可以继续新建其他任务，让多个智能体任务并行推进，并在侧边栏中随时切换查看。
 
-![新建任务页面示例](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/new-task-page.BbKreyp0.png)
+![新建任务页面示例](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/new-task-page.BbKreyp0.png)
 
 ---
 

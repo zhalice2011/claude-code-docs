@@ -1,8 +1,8 @@
-# CodeBuddy Code HTTP API Beta
+# WorkBuddy Code CLI HTTP API Beta
 
 > **Beta**: 此 API 处于 Beta 阶段，接口可能会有调整。欢迎反馈意见。
 
-CodeBuddy Code 提供两套公开接口，面向开发者构建 Agent 应用：
+WorkBuddy Code CLI 提供两套公开接口，面向开发者构建 Agent 应用：
 
 - **REST API** (`/api/v1/*`) — 无状态 HTTP 请求/响应，适合 Webhook 接入、管理操作、简单查询
 - **ACP** (`/api/v1/acp`) — 有状态流式协议（JSON\-RPC over SSE），适合构建完整 Agent 客户端应用

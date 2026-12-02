@@ -1,8 +1,8 @@
-腾讯云代码助手 CodeBuddy 支持您自定义项目级规则（Rules），通过给大模型提供上下文，从而规范模型的行为。
+腾讯云代码助手 WorkBuddy Code 支持您自定义项目级规则（Rules），通过给大模型提供上下文，从而规范模型的行为。
 
 ## 创建 Rules
 
-CodeBuddy 默认已经启用 Rules 功能，无需手动开启，允许您自定义项目级别的 Rules。当您首次启动项目时，CodeBuddy 会自动在项目根目录下创建 **.codebuddy/rules** 目录，您可以在该目录下创建 Rules 文件，例如：
+WorkBuddy Code 默认已经启用 Rules 功能，无需手动开启，允许您自定义项目级别的 Rules。当您首次启动项目时，WorkBuddy Code 会自动在项目根目录下创建 **.codebuddy/rules** 目录，您可以在该目录下创建 Rules 文件，例如：
 
 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/89b992138fa311f087025254001c06ec.png)
 

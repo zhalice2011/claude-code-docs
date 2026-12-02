@@ -1,5 +1,27 @@
 # WorkBuddy 更新日志
 
+## 5\.12\.2 版本发布 🚀（2026\-12\-01）\[灰度中]
+
+# WorkBuddy 更新日志
+
+## 5\.12\.2 版本发布 🚀（2026\-11\-30）\[灰度中]
+
+- 修复 Windows 升级后偶发界面持续白屏的问题
+- 修复长时间使用后内存占用过高并导致界面持续卡顿的问题
+- 修复单条消息发送多张图片或上下文较长时提示服务异常或请求参数无效的问题，支持单张图片处理失败后单独重试
+- 修复上一轮任务结束后继续发消息偶发报错无法续聊，以及部分异常被误提示为服务拒绝的问题
+- 修复会话历史存在异常记录时发送消息失败、界面持续停留在思考中或无法继续对话的问题
+- 修复网络异常导致可选模型丢失、发送消息提示请求参数无效的问题，临时回退模型不再覆盖原选模型
+- 修复切换账号或重新登录后，会话中无法向上滚动查看更早历史消息的问题
+- 修复 Windows 映射网络盘或共享目录下新建会话失败、历史会话无法恢复与续聊的问题
+- 修复 Windows 系统临时目录不可用或受限时无法发起对话的问题
+- 修复部分本地工具子进程异常退出后未及时清理，长时间运行后占用系统资源的问题
+- 修复助理「自动截断上下文时间」设置不生效的问题，空闲超过设定时长后在桌面端和企业微信发送消息时将自动重置上下文
+- 修复重新打开企业微信合作机器人会话后，看不到在企业微信端新增对话记录的问题
+- 修复同一工作空间下发布网页应用时误关联小程序目标，以及删除应用后本地记录未同步清理的问题
+- 修复部分 MCP 应用嵌套预览加载失败、预览后产物栏空白及界面语言切换未实时同步的问题
+- 修复设置面板及搜索结果中「助理」名称异常显示为「\*\*」的问题
+
 ## 5\.12\.1 版本发布 🚀（2026\-11\-27）\[灰度中]
 
 - 新增「发现」入口插件引导气泡，「\+」菜单以更新标识提示插件能力
@@ -284,7 +306,7 @@
 - 新增插件查看与卸载、技能搜索与安装，管理会话可用能力更方便
 - 右侧面板新标签页可直接查看和打开对话产物
 - 本地 Markdown 支持查找替换，Markdown 和 HTML 预览支持缩放，HTML 产物支持页面查找
-- 支持从 WorkBuddy 在 CodeBuddy 中打开工作空间
+- 支持从 WorkBuddy 在 WorkBuddy Code 中打开工作空间
 - 开发者可分享已公开发布的专家、应用、技能等资产，用户打开分享链接即可查看详情
 - 优化对话前的技能推荐，常用技能和连接器更容易发现
 - 优化专家与技能页面，展示开发者信息，专家列表加载更快
@@ -1669,7 +1691,7 @@
 
 安装 Skill 前自动进行安全扫描，检测潜在的恶意脚本和风险行为，保障你的数据安全。
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/Clipboard_Screenshot_1774893494.Dz_C4lR-.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/Clipboard_Screenshot_1774893494.Dz_C4lR-.png)
 
 - 🆕 产物区整体交互与展示优化
 - 🆕 新增产物回传开关，可控制是否回传产物到云端
@@ -1689,7 +1711,7 @@
 
 支持 MCP 标准 OAuth 授权认证流程，连接第三方服务更安全便捷。
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/expert-center-473.CgggC1ig.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/expert-center-473.CgggC1ig.png)
 
 - 🆕 插件收入技能页面，连接器独立为菜单项，结构更清晰
 - 🆕 任务支持置顶/取消置顶
@@ -1725,7 +1747,7 @@
 
 专家中心新增排行榜功能，展示热门专家排行，帮助你快速发现最受欢迎的领域专家。
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/zhuanjia.BtS4ODCf.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/zhuanjia.BtS4ODCf.png)
 
 - 🆕 对话窗口内支持通过选择器快速切换专家
 - 🆕 本地任务支持归档
@@ -1745,7 +1767,7 @@
 
 支持在设置页通过可视化界面配置自定义模型（API Key、端点、参数等），无需手动编辑 JSON 文件。
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/custom-model.C4ubf5Jp.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/custom-model.C4ubf5Jp.png)
 
 - 🆕 产物支持分享链接并提供在线预览渲染
 - 🆕 自动化支持单次执行任务

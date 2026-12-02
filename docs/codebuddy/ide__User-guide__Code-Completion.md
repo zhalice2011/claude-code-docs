@@ -1,12 +1,12 @@
 # 代码补全
 
-CodeBuddy IDE 在您编写代码时提供智能代码补全，帮助您更快、更高效地编写代码。
+WorkBuddy Code IDE 在您编写代码时提供智能代码补全，帮助您更快、更高效地编写代码。
 
 ## 关于代码补全
 
-CodeBuddy 在您编码时提供内联补全。基于当前代码内容和项目上下文分析，提供多行代码补全，帮助您更高效地完成代码编写。
+WorkBuddy Code 在您编码时提供内联补全。基于当前代码内容和项目上下文分析，提供多行代码补全，帮助您更高效地完成代码编写。
 
-CodeBuddy 支持众多编程语言和各种框架，包括 Python、JavaScript、TypeScript、Java、C/C\+\+、Go、Ruby 等。
+WorkBuddy Code 支持众多编程语言和各种框架，包括 Python、JavaScript、TypeScript、Java、C/C\+\+、Go、Ruby 等。
 
 ## 触发代码补全
 
@@ -19,7 +19,7 @@ CodeBuddy 支持众多编程语言和各种框架，包括 Python、JavaScript�
 - 输入括号或其他分隔符
 - 将光标移动到行尾
 
-CodeBuddy 会分析您的上下文并生成适当的补全。
+WorkBuddy Code 会分析您的上下文并生成适当的补全。
 
 ### 手动触发
 
@@ -85,7 +85,7 @@ CodeBuddy 会分析您的上下文并生成适当的补全。
 NES 默认启用。要切换它：
 
 1. 打开命令面板 (`Cmd/Ctrl + Shift + P`)
-2. 搜索 "CodeBuddy: Quick Settings"
+2. 搜索 "WorkBuddy Code: Quick Settings"
 3. 切换 "Next Edit Suggestions"
 
 或在设置中配置：
@@ -105,7 +105,7 @@ NES 默认启用。要切换它：
 或使用快速设置：
 
 1. 打开命令面板 (`Cmd/Ctrl + Shift + P`)
-2. 搜索 "CodeBuddy: Quick Settings"
+2. 搜索 "WorkBuddy Code: Quick Settings"
 3. 切换 "Auto Completions"
 
 ### 为特定语言启用/禁用
@@ -145,11 +145,11 @@ json
 
 您也可以通过 IDE 设置面板配置代码补全：
 
-1. 点击侧边栏或状态栏中的 CodeBuddy 图标
+1. 点击侧边栏或状态栏中的 WorkBuddy Code 图标
 2. 打开设置
 3. 导航到 **Tab** 部分
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/ide-settings-tab.DIExMfnu.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/ide-settings-tab.DIExMfnu.png)
 
 Tab 设置页面提供：
 

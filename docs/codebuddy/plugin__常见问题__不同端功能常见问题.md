@@ -83,11 +83,11 @@
 
 #### 背景
 
-对于需要使用 AnyDev 云研发的用户，需要在云研发环境中安装 CodeBuddy 插件，否则将不能正常使用 CodeBuddy 插件，例如：
+对于需要使用 AnyDev 云研发的用户，需要在云研发环境中安装 WorkBuddy Code 插件，否则将不能正常使用 WorkBuddy Code 插件，例如：
 
 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/0e6ececf78b711f08255525400e889b2.png)
 
-CodeBuddy 分析工程扫描工作区目录时，扫描的是本地目录，而非远端机器目录，导致分析失败。
+WorkBuddy Code 分析工程扫描工作区目录时，扫描的是本地目录，而非远端机器目录，导致分析失败。
 
 #### 远端插件安装
 
@@ -100,7 +100,7 @@ CodeBuddy 分析工程扫描工作区目录时，扫描的是本地目录，而�
 - **方式一**：安装有 **JetBrains Gateway****Step1**：在开通的个人云服务器 CVM 或 开发容器的云研发环境中，选择对应的 IDE 进行连接。路径：**云研发** \> **选择开通的云研发环境** \> **单击选择对应的 IDE 连接**，会自动拉起 Gateway 在远程服务器中部署和连接 IDE 后端。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/9989d1f378dc11f09cab525400bf7822.png)**Step2**：插件同步到远端或远端路径下直接安装。
 
 	- 连接 IDE 后端后，在 IDE 后端中直接安装。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/6da996fc78de11f0960452540044a08e.png)注意：在云研发中，这里插件的安装需要安装在 Client 端中。
-	- 使用本地 VSCode 进入 AnyDev 云研发环境，在扩展页的云研发环境栏中，单击下图中的**下载**按钮，在弹出的插件菜单选项中选择 **Tencent Cloud CodeBuddy** 插件，即可将本地插件同步到云研发环境中。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/fff811e878df11f0960452540044a08e.png)
+	- 使用本地 VSCode 进入 AnyDev 云研发环境，在扩展页的云研发环境栏中，单击下图中的**下载**按钮，在弹出的插件菜单选项中选择 **Tencent Cloud WorkBuddy Code** 插件，即可将本地插件同步到云研发环境中。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/fff811e878df11f0960452540044a08e.png)
 - **方式二：** 本地 VS Code 通过 SSH 连接方式 **Step1**：在本地 VS Code 中，新建远程使用 SSH 命令进行连接。命令格式：`ssh hello@microsoft.com -p port`，其中 hello 为远程服务器的用户名，microsoft.com 为远程服务器的域名，port 为端口号。您也可以在 iOA 中直接获取 SSH 连接命令。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/85d7ba7178e211f08c4552540099c741.png)**Step2：** 插件同步到远端或远端路径下直接安装，同**方式一**。
 
 ## VS Code 插件问题
@@ -129,7 +129,7 @@ CodeBuddy 分析工程扫描工作区目录时，扫描的是本地目录，而�
 - 解决办法：
 
 	1. 顶部搜索框输入 `>show out`，并选择**显示输出通道**。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/c02be9a45d3611f0ba94525400454e06.png)
-	2. 然后选择输出通道为 **CodeBuddy**。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/bfc8d4035d3611f094cd52540099c741.png)
+	2. 然后选择输出通道为 **WorkBuddy Code**。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/bfc8d4035d3611f094cd52540099c741.png)
 	3. 复制下图中相对位置的链接并在浏览器打开，进行扫码登录。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/d038be5d5d3611f0ba94525400454e06.png)
 
 ### MCP Server 安装问题

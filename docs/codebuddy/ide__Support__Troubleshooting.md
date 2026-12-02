@@ -4,13 +4,13 @@
 
 #### Q: 如何查看本地日志？
 
-MAC：打开 CodeBuddy IDE，点击顶部帮助 \-\-\-\> 打开日志文件夹，找到对应的日志 （.zip） 包
+MAC：打开 WorkBuddy Code IDE，点击顶部帮助 \-\-\-\> 打开日志文件夹，找到对应的日志 （.zip） 包
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/%E6%9F%A5%E8%AF%A2%E6%97%A5%E5%BF%97.946D9IBc.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/%E6%9F%A5%E8%AF%A2%E6%97%A5%E5%BF%97.946D9IBc.png)
 
 Windows：
 
-- 打开 CodeBuddy IDE，点击顶部帮助 \-\-\-\> 打开日志文件夹，找到对应的日志 （.zip） 包
+- 打开 WorkBuddy Code IDE，点击顶部帮助 \-\-\-\> 打开日志文件夹，找到对应的日志 （.zip） 包
 - 手动查询路径：`C:\Users\<你的用户名>\AppData\Roaming\CodeBuddy\logs`（将\<你的用户名\>替换为 Windows 系统用户名）
 
 通过「帮助 → 打开日志文件夹」打包的日志，已包含任务执行与安全沙箱的相关日志，反馈问题时直接提供该日志包即可。
@@ -25,11 +25,11 @@ Windows：
 
 退出当前账号，通过 `手机号` 重新登录到旗舰版账号
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/%E9%80%80%E5%87%BA%E7%99%BB%E5%BD%95.cvlSimDS.png)![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/%E6%89%8B%E6%9C%BA%E5%8F%B7%E7%99%BB%E5%BD%95.C-rd4__z.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/%E9%80%80%E5%87%BA%E7%99%BB%E5%BD%95.cvlSimDS.png)![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/%E6%89%8B%E6%9C%BA%E5%8F%B7%E7%99%BB%E5%BD%95.C-rd4__z.png)
 
-#### Q: 使用自定义模型后CodeBuddy账户仍有Credits消耗
+#### Q: 使用自定义模型后WorkBuddy Code账户仍有Credits消耗
 
-在使用联网搜索时，Codebuddy默认选择内置的最低价模型对搜索结果进行汇总，这一过程对Credits有少量消耗。
+在使用联网搜索时，WorkBuddy Code默认选择内置的最低价模型对搜索结果进行汇总，这一过程对Credits有少量消耗。
 
 ## 远程开发（ SSH 常见问题）
 
@@ -39,28 +39,28 @@ Windows：
 
 需测试下本地IDE是否正常登录, 如果是远程服务器上的请求问题,要确认远程服务器的外网是否可访问, 如使用`ping+网址`来判断
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/%E7%99%BB%E5%BD%95%E6%8A%A5%E9%94%99.DOnLrBSE.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/%E7%99%BB%E5%BD%95%E6%8A%A5%E9%94%99.DOnLrBSE.png)
 
 如果无法登录，排查如下：
 
-1. 打开 CodeBuddy IDE 设置 `Ctrl/Cmd+,`
+1. 打开 WorkBuddy Code IDE 设置 `Ctrl/Cmd+,`
 2. 搜索 codebuddy.remote.SSH.enableDynamicForwarding
 3. 取消勾选这个选项(设置为 false)
 4. 重新连接 SSH
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E7%BD%AE.CzJmv-n4.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E7%BD%AE.CzJmv-n4.png)
 
 **打开容器报错**
 
-原因是 Codebuddy 上使用的 Vscode 的 `Remotessh` 和 `dev-container` 插件, 报错是 Vscode 的插件报错。 使用 Codebuddy IDE 不需要额外安装 Vscode 官方的 `Remotessh` 和 `dev-container` 插件, IDE 内置了这两个插件，需要卸载掉 Vscode 的插件使用内置插件连接即可。
+原因是 WorkBuddy Code 上使用的 Vscode 的 `Remotessh` 和 `dev-container` 插件, 报错是 Vscode 的插件报错。 使用 WorkBuddy Code IDE 不需要额外安装 Vscode 官方的 `Remotessh` 和 `dev-container` 插件, IDE 内置了这两个插件，需要卸载掉 Vscode 的插件使用内置插件连接即可。
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/%E5%AE%B9%E5%99%A8%E6%8A%A5%E9%94%99.BmKlx2zC.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/%E5%AE%B9%E5%99%A8%E6%8A%A5%E9%94%99.BmKlx2zC.png)
 
 ## 网络检查
 
-#### Q: 腾讯云上的机器，没开公网可以使用 CodeBuddy 吗？
+#### Q: 腾讯云上的机器，没开公网可以使用 WorkBuddy Code 吗？
 
-可以，CodeBuddy 主域名已支持腾讯云国内站资源内网访问。
+可以，WorkBuddy Code 主域名已支持腾讯云国内站资源内网访问。
 
 只需在「首选项 → 设置」中将 `Codingcopilot: Endpoint` 地址配置为 `copilot.internal.tencentbuddy.com` 即可，无需开通外网。
 
@@ -185,9 +185,9 @@ Windows：
 
 卸载插件，查询一下 `Vscode 1.100.0` 对应的插件版本，安装指定版本插件
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/%E6%8F%92%E4%BB%B6%E5%AE%89%E8%A3%851.Dkpa-rJS.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/%E6%8F%92%E4%BB%B6%E5%AE%89%E8%A3%851.Dkpa-rJS.png)
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/%E6%8F%92%E4%BB%B6%E5%AE%89%E8%A3%852.BIFBycWN.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/%E6%8F%92%E4%BB%B6%E5%AE%89%E8%A3%852.BIFBycWN.png)
 
 #### Q: Python 没有语法高亮, 无法跳转定义
 
@@ -198,13 +198,13 @@ Windows：
 
 `basedpyright.analysis.typeCheckingMode`
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/%E9%AB%98%E4%BA%AE1.ETnHlYnN.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/%E9%AB%98%E4%BA%AE1.ETnHlYnN.png)
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/%E9%AB%98%E4%BA%AE2.DW-twDrY.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/%E9%AB%98%E4%BA%AE2.DW-twDrY.png)
 
 #### Q: C/C\+\+ 无法跳转/高亮
 
-1. `C/C++` 微软官方的插件在 CodeBuddy IDE 上会有限制, Codebuddy IDE 建议安装 `clangd` 作为 `c/c++`的 `lsp` (语法高亮和跳转) , 建议安装 `clangd` 插件进行代码跳转和高亮
+1. `C/C++` 微软官方的插件在 WorkBuddy Code IDE 上会有限制, WorkBuddy Code IDE 建议安装 `clangd` 作为 `c/c++`的 `lsp` (语法高亮和跳转) , 建议安装 `clangd` 插件进行代码跳转和高亮
 
 > 注意: 同时要卸载掉  `C/C++` 插件, 否则会有冲突
 
@@ -218,13 +218,13 @@ Windows：
 
 #### Q: 无法打开终端
 
-操作方法如下：点击顶部CodeBuddy IDE ，查看首选项，选择设置。
+操作方法如下：点击顶部WorkBuddy Code IDE ，查看首选项，选择设置。
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/%E6%89%93%E5%BC%80%E7%BB%88%E7%AB%AF%E8%AE%BE%E7%BD%AE.BvVwhlVf.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/%E6%89%93%E5%BC%80%E7%BB%88%E7%AB%AF%E8%AE%BE%E7%BD%AE.BvVwhlVf.png)
 
 在设置中所搜 `Shell`，开启 `Terminal › Integrated › Shell Integration: Decorations` 为 `Enabled`
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/shell%E8%AE%BE%E7%BD%AE.DhhTzeYh.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/shell%E8%AE%BE%E7%BD%AE.DhhTzeYh.png)
 
 #### Q: 终端无法复用
 
@@ -234,13 +234,13 @@ Windows：
 
 - 对 `zsh` 没有诉求的用户，可以考虑更换 `bash` 主题
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/bash%E4%B8%BB%E9%A2%981.DaI8nv5X.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/bash%E4%B8%BB%E9%A2%981.DaI8nv5X.png)
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/bash%E4%B8%BB%E9%A2%982.B47AyiC5.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/bash%E4%B8%BB%E9%A2%982.B47AyiC5.png)
 
 - 对 `zsh` 有诉求的用户，可以排查下 `~/.zshrc` 有没有配置类似的主题
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/zshrc%E4%B8%BB%E9%A2%98%20.BtPnwX4D.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/zshrc%E4%B8%BB%E9%A2%98%20.BtPnwX4D.png)
 
 ## 安全中心与命令执行
 
@@ -281,7 +281,7 @@ Windows：
 
 将配置文件内名称有空格的位置删除
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/MCP%E9%93%BE%E6%8E%A5.m-20yMV4.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/MCP%E9%93%BE%E6%8E%A5.m-20yMV4.png)
 
 #### Q: 服务器一直连接失败？
 
@@ -320,7 +320,7 @@ Windows：
 
 #### Q: 命令里的 `!` 命令没有执行？
 
-这是 CodeBuddy Code 的能力，需在命令的 `allowed-tools` 中放行对应的 `Bash` 命令，否则不执行。
+这是 WorkBuddy Code CLI 的能力，需在命令的 `allowed-tools` 中放行对应的 `Bash` 命令，否则不执行。
 
 #### Q: 对话中的执行过程默认折叠，如何展开？
 
@@ -459,7 +459,7 @@ Windows：
 
 配置 `Rules` 切换语言，示例如下图：
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/%E8%AF%AD%E8%A8%80rules%E7%A4%BA%E4%BE%8B.BIxMtln_.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/%E8%AF%AD%E8%A8%80rules%E7%A4%BA%E4%BE%8B.BIxMtln_.png)
 
 也可以直接告诉 AI「以后都用中文回答我，记到全局记忆里」，见 [记忆](./../User-guide/Memory)。
 
@@ -483,11 +483,11 @@ Agent `tools` 中已移除的旧工具会被忽略，不会自动补上替代工
 
 #### Q: 升级后规则全部生效了？
 
-规则的启停状态不会迁移，升级后默认全部启用。需要关闭的规则请在规则页重新关闭，或在 frontmatter 中写 `enabled: false`。见 [从 4\.x 升级到 5\.0](./../Getting-Started/Upgrade-5.0#升级后-已有内容如何继续用)。
+规则的启停状态不会迁移，升级后默认全部启用。需要关闭的规则请在规则页重新关闭，或在 frontmatter 中写 `enabled: false`。见 [从 4\.x 版本升级到 5\.0 版本](./../Getting-Started/Upgrade-5.0#升级后-已有内容如何继续用)。
 
 #### Q: 升级后原来停用的技能又能用了？
 
-技能启停改由 `skillOverrides` 管理，旧的 `disabledSkillsByPath` 与 frontmatter 的 `disable: true` 不再生效。请在设置「技能」页重新关闭。见 [从 4\.x 升级到 5\.0](./../Getting-Started/Upgrade-5.0#破坏性变更三-skill-加载与启停)。
+技能启停改由 `skillOverrides` 管理，旧的 `disabledSkillsByPath` 与 frontmatter 的 `disable: true` 不再生效。请在设置「技能」页重新关闭。见 [从 4\.x 版本升级到 5\.0 版本](./../Getting-Started/Upgrade-5.0)。
 
 #### Q: Skill 提示格式错误或不见了？
 
@@ -507,7 +507,7 @@ Agent `tools` 中已移除的旧工具会被忽略，不会自动补上替代工
 
 #### Q: 4\.x 的历史对话、记忆去哪了？
 
-历史对话会自动导入到历史列表；项目记忆需要在设置「记忆」页按提示迁移。使用 Remote\-SSH 或 IDE 插件时，请在对应项目的工作区中迁移。详见 [升级到 5\.0](./../Getting-Started/Upgrade-5.0)。
+历史对话会自动导入到历史列表；项目记忆需要在设置「记忆」页按提示迁移。使用 Remote\-SSH 或 IDE 插件时，请在对应项目的工作区中迁移。详见 [从 4\.x 版本升级到 5\.0 版本](./../Getting-Started/Upgrade-5.0)。
 
 #### Q: `/summarize` 之后上下文还是很长？
 

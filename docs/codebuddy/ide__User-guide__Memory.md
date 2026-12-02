@@ -8,7 +8,7 @@
 
 ## 项目记忆与全局记忆
 
-CodeBuddy IDE 的普通记忆按生效范围分为两类：
+WorkBuddy Code IDE 的普通记忆按生效范围分为两类：
 
 | 类型 | 生效范围 | 适合记住什么 | 是否随仓库共享 |
 | --- | --- | --- | --- |
@@ -53,7 +53,7 @@ IDE 在请求前检查记忆开关与内容变化，再为对话提供启用范�
 - 全局记忆使用扩展共享数据目录，**不是 `~/.codebuddy/.memories/`**。新建条目通常是 `.mdc` 文件，也兼容历史 `.md` 文件；条目更新时间写在各自文件中，`.memory-global-config.json` 保存全局开关等配置。
 - 项目记忆与整理知识的根目录可受 `CODEBUDDY_CONFIG_DIR` 影响。查看实际位置时，以对应分区的「打开记忆文件夹」为准。
 
-这些是当前操作系统用户／IDE 宿主环境的本地数据，不按 CodeBuddy 登录账号单独隔离，也不会自动跨设备同步。Remote\-SSH 等远程环境使用对应宿主的数据目录，不要将远端记忆与本机记忆视为同一份。
+这些是当前操作系统用户／IDE 宿主环境的本地数据，不按 WorkBuddy Code 登录账号单独隔离，也不会自动跨设备同步。Remote\-SSH 等远程环境使用对应宿主的数据目录，不要将远端记忆与本机记忆视为同一份。
 
 > 「本地保存」不等于「内容永不发送给模型」：被选入上下文的记忆会随请求交给模型处理。
 
@@ -73,7 +73,7 @@ text
 ```
 AI 的默认策略是先查找已有条目，再决定创建或更新，但这并不保证没有重复。以工具的保存结果和「记忆」页的记录为准，不要把一次普通回答视为已经保存成功。
 
-![创建记忆](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/demo.BjY4IQWl.png)
+![创建记忆](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/demo.BjY4IQWl.png)
 
 ### 更新记忆
 
@@ -85,7 +85,7 @@ text
 ```
 AI 会定位并读取原条目后更新；当你纠正了相关记忆，或当前证据证明它过时且允许维护时，也可以修正已有记录，而不是再创建一条矛盾的记忆。
 
-![更新记忆](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/demo2.C0wOWSLo.png)
+![更新记忆](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/demo2.C0wOWSLo.png)
 
 ### 删除记忆
 
@@ -95,7 +95,7 @@ text
 ```
 也可以在「记忆」页删除单条或当前分区的全部记忆。删除只针对选定记录，不等于清除历史聊天或其他范围的记忆。
 
-![删除记忆](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/demo3.BEi-NnpD.png)
+![删除记忆](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/demo3.BEi-NnpD.png)
 
 新增、修改、删除和开关变化，会在下一次请求准备记忆上下文时同步。未变化的快照不会反复发送；恢复会话或压缩上下文后，可能重新提供最新记忆。已经发送过的消息内容不会因此被抹去。
 
@@ -109,7 +109,7 @@ text
 
 开关控制自动提供上下文与专用记忆工具，不等于删除磁盘文件，也不阻止普通文件工具在用户要求下读取这些文件。已有消息中的记忆内容不会因关开关而消失。
 
-![记忆管理](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/memory.ECKdtBFO.png)
+![记忆管理](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/memory.ECKdtBFO.png)
 
 ## 记忆整理（Dreaming）
 

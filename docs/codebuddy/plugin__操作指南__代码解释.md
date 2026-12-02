@@ -18,8 +18,8 @@
 
 > 如果不圈选代码块，则默认对整个代码编辑区中的代码进行解释。
 - **方式二**：在方法或函数上方的操作条中，选择**解释代码**即可。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/3a97ffa1609011f0b30d5254007c27c5.png)
-- **方式三**：圈选代码后，在编辑区域中直接右键选择 **腾讯云代码助手 CodeBuddy** \> **解释代码**，即可获得代码解释。或者根据右侧提示的快捷键进行快速触发。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/a0b8b1c4608c11f0a64452540099c741.png)
-- **方式四**：在圈选代码块后会出现一个类似小灯泡的小图标，单击后出现一个功能对话框，选择 **CodeBuddy：解释代码**。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/be6dbeeb110011f08c275254001c06ec.png)
+- **方式三**：圈选代码后，在编辑区域中直接右键选择 **腾讯云代码助手 WorkBuddy Code** \> **解释代码**，即可获得代码解释。或者根据右侧提示的快捷键进行快速触发。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/a0b8b1c4608c11f0a64452540099c741.png)
+- **方式四**：在圈选代码块后会出现一个类似小灯泡的小图标，单击后出现一个功能对话框，选择 **WorkBuddy Code：解释代码**。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/be6dbeeb110011f08c275254001c06ec.png)
 - **方式五**：在圈选代码块后，将鼠标光标悬浮在所选代码，会弹出一个工具条，选择**解释代码**即可。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/0f3a98f3608d11f092fe525400bf7822.png)
 
 ## JetBrains IDE
@@ -38,7 +38,7 @@ JetBrains IDE 的操作和 VSCode 的类似，如下：
 
 > **说明：** 如果不圈选代码块，则默认对整个代码编辑区中的代码进行解释。
 - **方式二**：在每个方法或函数的上方操作条中，单击选择**解释代码。**![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/97fc2841609011f0b30d5254007c27c5.png)
-- **方式三**：在圈选代码块后，右键选择 **CodeBuddy \> 解释代码**，即可获得代码解释。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/bf96617d609011f0bac1525400454e06.png)
+- **方式三**：在圈选代码块后，右键选择 **WorkBuddy Code \> 解释代码**，即可获得代码解释。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/bf96617d609011f0bac1525400454e06.png)
 
 ## 微信开发者工具 IDE
 
@@ -56,6 +56,6 @@ JetBrains IDE 的操作和 VSCode 的类似，如下：
 
 > 如果不圈选代码块，则默认对整个代码编辑区中的代码进行解释。
 - **方式二**：在方法或函数前的快捷方式中，选择 **Explain code** 即可。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/0415fd60743511f09f3d52540099c741.png)
-- **方式三**：圈选代码后，在编辑区域中直接右键选择 **Tencent Cloud** **CodeBuddy** **\>** **Explain Code**，即可获得代码解释。或者根据右侧提示的快捷键进行快速触发。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/58bb8b2a743511f09f3d52540099c741.png)
+- **方式三**：圈选代码后，在编辑区域中直接右键选择 **Tencent Cloud** **WorkBuddy Code** **\>** **Explain Code**，即可获得代码解释。或者根据右侧提示的快捷键进行快速触发。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/58bb8b2a743511f09f3d52540099c741.png)
 - **方式四**：在圈选代码块后，将鼠标悬浮在所选代码，在弹出菜单中选择 **Explain code** 即可。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/aebd8764743511f09e39525400454e06.png)
-- **方式五**：在圈选代码块后会出现一个类似小灯泡的小图标，单击后在弹出菜单中选择 **CodeBuddy：Explain code** 进行触发。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/e9ae4522743511f0b9a25254007c27c5.png)
+- **方式五**：在圈选代码块后会出现一个类似小灯泡的小图标，单击后在弹出菜单中选择 **WorkBuddy Code：Explain code** 进行触发。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/e9ae4522743511f0b9a25254007c27c5.png)

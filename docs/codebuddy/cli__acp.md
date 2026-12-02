@@ -2,13 +2,13 @@
 
 > ACP (Agent Client Protocol) 是 Zed 编辑器推出的一种通用智能体协议，使智能体的核心功能（服务端）和用户界面（客户端）解耦，允许用户自由选择不同的智能体服务端和客户端进行搭配使用。
 
-CodeBuddy Code 原生支持 ACP 协议，可以作为智能体服务端与支持 ACP 的编辑器无缝集成。
+WorkBuddy Code CLI 原生支持 ACP 协议，可以作为智能体服务端与支持 ACP 的编辑器无缝集成。
 
 ## 快速开始
 
 ### 启动 ACP 模式
 
-使用 `--acp` 参数启动 CodeBuddy Code 的 ACP 服务器：
+使用 `--acp` 参数启动 WorkBuddy Code CLI 的 ACP 服务器：
 
 bash
 ```
@@ -32,11 +32,11 @@ json
   }
 }
 ```
-随后即可在 Zed 侧边栏创建 CodeBuddy Code Thread，开始使用。
+随后即可在 Zed 侧边栏创建 WorkBuddy Code CLI Thread，开始使用。
 
 ### 配置说明
 
-- **command**：指定 CodeBuddy Code 的命令路径（确保 `codebuddy` 在 PATH 中可用）
+- **command**：指定 WorkBuddy Code CLI 的命令路径（确保 `codebuddy` 在 PATH 中可用）
 - **args**：使用 `["--acp"]` 启用 ACP 协议模式
 - **env**：可选的环境变量配置，例如：
 
@@ -75,7 +75,7 @@ json
 
 ### 认证信息扩展
 
-CodeBuddy Code 在 `authenticate` 响应的 `_meta` 字段中返回用户信息：
+WorkBuddy Code CLI 在 `authenticate` 响应的 `_meta` 字段中返回用户信息：
 
 json
 ```
@@ -98,11 +98,11 @@ ACP 协议支持客户端代理部分工具操作，提升性能和安全性：
 - **文件操作代理**：基于客户端的 `fs.readTextFile` 和 `fs.writeTextFile` 能力
 - **终端操作代理**：基于客户端的 `terminal` 能力
 
-当客户端声明支持这些能力时，CodeBuddy Code 会自动将相关工具调用代理给客户端执行。
+当客户端声明支持这些能力时，WorkBuddy Code CLI 会自动将相关工具调用代理给客户端执行。
 
 ### 命令列表推送
 
-CodeBuddy Code 会在创建新会话时自动向客户端推送可用的 Slash 命令列表（`available_commands_update`），让客户端能够：
+WorkBuddy Code CLI 会在创建新会话时自动向客户端推送可用的 Slash 命令列表（`available_commands_update`），让客户端能够：
 
 - 提供命令自动补全功能
 - 显示命令提示和帮助信息
@@ -112,7 +112,7 @@ CodeBuddy Code 会在创建新会话时自动向客户端推送可用的 Slash �
 
 ### 上下文窗口档位配置
 
-CodeBuddy Code 通过 `getConfigOptions` / `setSessionConfigOption` 的 `context_window` 配置项支持会话级上下文预算档位选择（如 200K / 1M）：
+WorkBuddy Code CLI 通过 `getConfigOptions` / `setSessionConfigOption` 的 `context_window` 配置项支持会话级上下文预算档位选择（如 200K / 1M）：
 
 - **下发条件**：仅当当前模型配置了多档上下文预算（`contextWindow.supportedLengths` 不少于 2 档）时，`getConfigOptions` 才返回该配置项；单档或无配置的模型不会出现选择器。
 - **档位校验**：`setSessionConfigOption('context_window', value)` 只接受当前模型已声明的档位，非法值会被拒绝。
@@ -122,7 +122,7 @@ CodeBuddy Code 通过 `getConfigOptions` / `setSessionConfigOption` 的 `context
 
 ### Agent Teams 协议扩展
 
-CodeBuddy Code 通过 `session_info_update` 的 `_meta` 字段扩展 ACP 协议，支持 Agent Teams 多智能体协作的实时状态推送。
+WorkBuddy Code CLI 通过 `session_info_update` 的 `_meta` 字段扩展 ACP 协议，支持 Agent Teams 多智能体协作的实时状态推送。
 
 #### Team 状态事件
 
@@ -191,7 +191,7 @@ json
 
 ## 其他编辑器支持
 
-ACP 是开放协议，理论上任何支持 ACP 的编辑器都可以集成 CodeBuddy Code。配置方式与 Zed 类似：
+ACP 是开放协议，理论上任何支持 ACP 的编辑器都可以集成 WorkBuddy Code CLI。配置方式与 Zed 类似：
 
 json
 ```
@@ -265,7 +265,7 @@ const enabled = option?.type === 'boolean' && option.currentValue === true;
 ```
 只认本连接的 `acpConnectionId`。调用方缺 id fail\-closed；会话无 owner 时允许已识别连接认领；其他 owner 一律拒绝。
 
-### 4\. CodeBuddy 方言：`session/set_multitask`（兼容）
+### 4\. WorkBuddy Code 方言：`session/set_multitask`（兼容）
 
 旧客户端仍可经 `extMethod` 使用。新客户端走上一节的标准写入。方言保留 toggle 和结构化 `{ ok, on, already, agentName, message }`。
 
@@ -375,7 +375,7 @@ json
 
 ### 连接失败
 
-**问题**: Zed 无法连接到 CodeBuddy
+**问题**: Zed 无法连接到 WorkBuddy Code
 
 **解决方法**:
 
@@ -400,7 +400,7 @@ codebuddy --acp
 **解决方法**:
 
 1. 检查工作目录权限
-2. 查看 CodeBuddy 日志
+2. 查看 WorkBuddy Code 日志
 
 ## 相关链接
 
@@ -411,4 +411,4 @@ codebuddy --acp
 
 ---
 
-*通过 ACP 协议，让 CodeBuddy Code 融入您喜爱的编辑器 🚀*
+*通过 ACP 协议，让 WorkBuddy Code CLI 融入您喜爱的编辑器 🚀*

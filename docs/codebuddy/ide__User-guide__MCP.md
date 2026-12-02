@@ -1,6 +1,6 @@
 # MCP
 
-> **适用版本**：CodeBuddy IDE 5\.0 及以上。本文介绍 IDE 中的 MCP 管理与配置，不将独立 CodeBuddy Code CLI 的配置规则视为 IDE 的规则。
+> **适用版本**：WorkBuddy Code IDE 5\.0 及以上。本文介绍 IDE 中的 MCP 管理与配置，不将独立 WorkBuddy Code CLI 的配置规则视为 IDE 的规则。
 
 ## 介绍
 
@@ -14,7 +14,7 @@ MCP（Model Context Protocol，模型上下文协议）是一个开放协议，�
 | 接入自己的 MCP 服务器 | 在用户级 `~/.codebuddy/mcp.json` 中自定义配置 |
 | 使用插件或团队提供的外部工具 | 安装并启用对应插件，或在对话中使用相应团队／智能体 |
 
-> CodeBuddy IDE 还提供 CloudBase、Supabase 等预置集成，见 [配置集成](./config-integration)。集成连接与自行填写 MCP 配置是不同的接入方式。
+> WorkBuddy Code IDE 还提供 CloudBase、Supabase 等预置集成，见 [配置集成](./config-integration)。集成连接与自行填写 MCP 配置是不同的接入方式。
 
 **使用前建议确认来源与安全**：MCP 服务器可能读取文件、执行本地程序或向外部服务传输数据。本地进程不等于数据只留在本机；连接成功也不代表服务器可信。
 
@@ -22,12 +22,12 @@ MCP（Model Context Protocol，模型上下文协议）是一个开放协议，�
 
 ### 在设置中统一管理
 
-1. 在对话面板右上角点击齿轮按钮（提示为「CodeBuddy 设置」），打开**聊天设置**。
+1. 在对话面板右上角点击齿轮按钮（提示为「WorkBuddy Code 设置」），打开**聊天设置**。
 2. 选择「MCP」页，在「我的 MCP」中查看服务器、连接状态和工具；当前账号与产品开放市场时，还会显示「MCP 市场」。
 
 这里是聊天面板的设置页，不是 IDE 的统一设置中心。
 
-![MCP 管理](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/mcp1.P02BDPgc.png)
+![MCP 管理](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/mcp1.P02BDPgc.png)
 
 ### 在输入框中快速连接
 

@@ -1,4 +1,4 @@
-# CodeBuddy Code 安装指南
+# WorkBuddy Code CLI 安装指南
 
 ## 安装方式
 
@@ -77,7 +77,7 @@ codebuddy --version
 
 #### 从 npm 版本迁移
 
-如果你已经通过 npm 安装了 CodeBuddy Code，可以使用以下命令迁移到原生二进制版本：
+如果你已经通过 npm 安装了 WorkBuddy Code CLI，可以使用以下命令迁移到原生二进制版本：
 
 bash
 ```
@@ -118,7 +118,7 @@ powershell
 ```
 ## 📁 配置目录
 
-CodeBuddy Code 默认将配置文件存储在以下目录:
+WorkBuddy Code CLI 默认将配置文件存储在以下目录:
 
 | 平台 | 默认配置目录 |
 | --- | --- |
@@ -143,15 +143,15 @@ export CODEBUDDY_CONFIG_DIR="$HOME/.my-codebuddy-config"
 ```
 这在以下场景中非常有用:
 
-- 多个 CodeBuddy 实例需要独立配置
+- 多个 WorkBuddy Code 实例需要独立配置
 - 企业环境中需要统一管理配置位置
-- 与其他使用 CodeBuddy 引擎的应用（如 WorkBuddy）共存时避免配置冲突
+- 与其他使用 WorkBuddy Code 引擎的应用（如 WorkBuddy）共存时避免配置冲突
 
 ## 🔄 更新
 
 ### 自动更新
 
-CodeBuddy Code 默认会自动保持最新状态，以确保你拥有最新的功能和安全修复。
+WorkBuddy Code CLI 默认会自动保持最新状态，以确保你拥有最新的功能和安全修复。
 
 #### 关闭自动更新
 
@@ -195,7 +195,7 @@ bash
 ```
 echo $PATH
 ```
-2. 将 CodeBuddy 安装路径添加到 `PATH`（参考上方[验证安装](#验证安装)部分）
+2. 将 WorkBuddy Code 安装路径添加到 `PATH`（参考上方[验证安装](#验证安装)部分）
 3. 重启终端或重新加载配置文件：
 
 bash

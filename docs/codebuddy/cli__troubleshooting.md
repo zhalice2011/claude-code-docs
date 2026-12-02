@@ -8,7 +8,7 @@
 
 ### Node.js 版本要求
 
-CodeBuddy Code 需要 Node.js v18\.20 或更高版本。
+WorkBuddy Code CLI 需要 Node.js v18\.20 或更高版本。
 
 bash
 ```
@@ -20,7 +20,7 @@ node -v          # 检查版本
 
 #### Git Bash 依赖
 
-Windows 平台推荐安装 Git Bash。缺失时 CodeBuddy Code 会启动时打印一次性提示并自动降级到 PowerShell 执行 shell 命令，`/enter-worktree`、`/leave-worktree` 等 Git Bash 特有功能将不可用。
+Windows 平台推荐安装 Git Bash。缺失时 WorkBuddy Code CLI 会启动时打印一次性提示并自动降级到 PowerShell 执行 shell 命令，`/enter-worktree`、`/leave-worktree` 等 Git Bash 特有功能将不可用。
 
 - 下载：[https://git\-scm.com/downloads/win](https://git-scm.com/downloads/win)
 - 安装时勾选 "Git Bash" 组件
@@ -57,7 +57,7 @@ npm config get prefix    # 查找安装路径
 
 ### 搜索工具 (Ripgrep)
 
-CodeBuddy 自动处理 ripgrep 依赖，无需手动安装。如需最佳性能：
+WorkBuddy Code 自动处理 ripgrep 依赖，无需手动安装。如需最佳性能：
 
 bash
 ```
@@ -77,7 +77,7 @@ sudo apt install ripgrep
 
 ### 额度共享
 
-CLI、CodeBuddy IDE 和 CodeBuddy Plugin 共享同一账号的资源配额。
+CLI、WorkBuddy Code IDE 和 WorkBuddy Code Plugin 共享同一账号的资源配额。
 
 ### JetBrains IDE 中 ESC 键不生效
 
@@ -155,7 +155,7 @@ NODE_OPTIONS=--max-old-space-size=8192 codebuddy
 
 ### 抓堆快照定位根因（默认关闭，按需开启）
 
-CodeBuddy 内置一个"近堆上限自愈快照"：当进程堆越过 V8 堆上限的高水位时，自动写一份 heap snapshot，供事后分析对象保留树。**因为快照文件很大（≈ 当时 heapUsed 的 1\.5 倍，GB 级堆会写出数 GB 文件），默认关闭**，仅在复现/排查 OOM 时开启：
+WorkBuddy Code 内置一个"近堆上限自愈快照"：当进程堆越过 V8 堆上限的高水位时，自动写一份 heap snapshot，供事后分析对象保留树。**因为快照文件很大（≈ 当时 heapUsed 的 1\.5 倍，GB 级堆会写出数 GB 文件），默认关闭**，仅在复现/排查 OOM 时开启：
 
 bash
 ```

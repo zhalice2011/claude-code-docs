@@ -1,6 +1,6 @@
 # 概述
 
-CodeBuddy IDE 把 AI 融入编码、调试、预览与部署的全过程。你可以按使用场景选择形态：在编辑器里补全与内联修改，在对话面板推进任务，或到工作台同时管理多个任务。5\.0 的任务由 CodeBuddy Code 执行，复杂任务推进更稳，长对话能沿用已确认的需求与约束。
+WorkBuddy Code IDE 把 AI 融入编码、调试、预览与部署的全过程。你可以按使用场景选择形态：在编辑器里补全与内联修改，在对话面板推进任务，或到工作台同时管理多个任务。5\.0 的任务由 WorkBuddy Code CLI 执行，复杂任务推进更稳，长对话能沿用已确认的需求与约束。
 
 ## 使用形态
 
@@ -8,10 +8,10 @@ CodeBuddy IDE 把 AI 融入编码、调试、预览与部署的全过程。你�
 
 | 形态 | 适合什么 | 入口 |
 | --- | --- | --- |
-| **CodeBuddy IDE** | 日常开发：补全、内联修改、对话与预览 | 打开 IDE，`⌘`/`Ctrl` \+ `I` 唤起内联对话，或打开侧边栏对话 |
+| **WorkBuddy Code IDE** | 日常开发：补全、内联修改、对话与预览 | 打开 IDE，`⌘`/`Ctrl` \+ `I` 唤起内联对话，或打开侧边栏对话 |
 | **工作台（Agents Window）** | 同时推进多个任务、按工作区整理、并排审查结果 | IDE 标题栏「工作台」，见 [工作台](./Agent-Mode/Overview) |
-| **IDE 插件** | 在 VS Code、JetBrains 等编辑器里使用对话与智能体能力 | 在对应插件中打开 CodeBuddy |
-| **CodeBuddy Code（CLI）** | 终端里以 TUI 或 ACP 方式对话、接入脚本与远程客户端 | 终端执行 `buddy --cli`，见 [对话协作](./Collaboration#在终端使用-ide-内置-cli) |
+| **IDE 插件** | 在 VS Code、JetBrains 等编辑器里使用对话与智能体能力 | 在对应插件中打开 WorkBuddy Code |
+| **WorkBuddy Code CLI（CLI）** | 终端里以 TUI 或 ACP 方式对话、接入脚本与远程客户端 | 终端执行 `buddy --cli`，见 [对话协作](./Collaboration#在终端使用-ide-内置-cli) |
 
 ## 基础功能
 

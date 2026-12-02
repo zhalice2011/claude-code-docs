@@ -1,8 +1,8 @@
-## CodeBuddy 介绍
+## WorkBuddy Code 介绍
 
-腾讯云 CodeBuddy（Tencent Cloud CodeBuddy，以下简称 CodeBuddy），由腾讯云自研的一款专为微信小程序开发设计的编程提效辅助工具，基于腾讯混元 \+ DeepSeek 双轮模型驱动，构建对微信开发者友好，好用易用的代码助手，为微信小程序开发者提供技术问答、Craft 小程序编码智能体、智能代码补全、单元测试、智能评审、代码修复等 Agent 智能体拓展能力，兼容 MCP 开放生态，辅助微信开发者提升编码效率和质量，助力微信小程序开发者。
+腾讯云 WorkBuddy Code（Tencent Cloud WorkBuddy Code，以下简称 WorkBuddy Code），由腾讯云自研的一款专为微信小程序开发设计的编程提效辅助工具，基于腾讯混元 \+ DeepSeek 双轮模型驱动，构建对微信开发者友好，好用易用的代码助手，为微信小程序开发者提供技术问答、Craft 小程序编码智能体、智能代码补全、单元测试、智能评审、代码修复等 Agent 智能体拓展能力，兼容 MCP 开放生态，辅助微信开发者提升编码效率和质量，助力微信小程序开发者。
 
-## CodeBuddy 特性
+## WorkBuddy Code 特性
 
 ### 编码智能体 Craft
 
@@ -46,7 +46,7 @@
 
 ## 快速安装
 
-下面将介绍如何对新版本的微信开发者工具 IDE 和 CodeBuddy 进行安装和使用。
+下面将介绍如何对新版本的微信开发者工具 IDE 和 WorkBuddy Code 进行安装和使用。
 
 1. 前往 [微信开发者平台 IDE](https://developers.weixin.qq.com/miniprogram/dev/devtools/download.html) 下载微信开发者工具，注意建议下载最新**开发版 Nightly Build**，请根据您的系统选择最新版本进行下载并安装。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/ab6f9a85768c11f0bcac525400e889b2.png)
 2. 安装完成后，打开微信开发者工具，使用微信扫码登录微信开发者工具。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/fb00c00a768811f09f3d52540099c741.png)
@@ -57,7 +57,7 @@
 
 > 这里所创建的项目属于演示的项目，并非固定，在实际开发项目中需要根据自己的实际情况填写/选择信息，创建属于自己的项目。
 
-5. 单击**扩展区域**图标，展开热门或者在搜索栏中输入**腾讯云代码助手**或 **CodeBuddy**，单击腾讯云代码助手右边的**安装**，等待安装完成即可。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/132c6ff1768a11f081ce52540044a08e.png)
+5. 单击**扩展区域**图标，展开热门或者在搜索栏中输入**腾讯云代码助手**或 **WorkBuddy Code**，单击腾讯云代码助手右边的**安装**，等待安装完成即可。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/132c6ff1768a11f081ce52540044a08e.png)
 
 > **说明：**
 
@@ -67,4 +67,4 @@
 
 ## 开始体验
 
-安装完成 CodeBuddy 后即可直接进行体验，下面将以一个案例进行演示。
+安装完成 WorkBuddy Code 后即可直接进行体验，下面将以一个案例进行演示。

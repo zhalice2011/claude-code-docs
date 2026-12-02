@@ -1,6 +1,6 @@
 # 环境变量参考
 
-CodeBuddy Code 支持通过环境变量来控制其行为。这些变量可以在启动前设置，也可以在 [`settings.json`](./settings#可用设置) 的 `env` 字段中配置以应用到每个会话。
+WorkBuddy Code CLI 支持通过环境变量来控制其行为。这些变量可以在启动前设置，也可以在 [`settings.json`](./settings#可用设置) 的 `env` 字段中配置以应用到每个会话。
 
 > **提示**：除特别声明外，环境变量也可以在 `settings.json` 的 `env` 字段中设置，这样可以自动为每个会话应用，或为整个团队推出配置。
 > 
@@ -11,7 +11,7 @@ CodeBuddy Code 支持通过环境变量来控制其行为。这些变量可以�
 | 环境变量 | 说明 |
 | --- | --- |
 | `CODEBUDDY_API_KEY` | API 密钥。设置此密钥用于模型接口调用。在非交互模式 (`-p`) 下始终使用此密钥 |
-| `CODEBUDDY_AUTH_TOKEN` | CodeBuddy 平台认证令牌，用于所有平台接口调用 |
+| `CODEBUDDY_AUTH_TOKEN` | WorkBuddy Code 平台认证令牌，用于所有平台接口调用 |
 | `CODEBUDDY_CUSTOM_HEADERS` | 自定义 HTTP 请求头。格式：`Name: Value`，多个请求头用换行符或 `\n` 分隔 |
 | `CODEBUDDY_PASSTHROUGH_HEADER_PREFIXES` | 允许调用方（stream\-json / print 链路，及 ACP 链路——workbuddy 端侧 spawn cbc 子进程后经 ACP `session/prompt` 驱动，均经 `_meta['codebuddy.ai'].customPassthroughHeaders`）逐轮透传到官方 model gateway 的自定义 header 前缀白名单。逗号分隔、大小写不敏感（如 `x-wb-,x-mobile-`）。**默认空 \= 功能关闭**（安全 kill\-switch）；即安全边界，须选与内部 `X-*` header 命名空间不相交的前缀。仅对官方模型生效，第三方/自定义模型不下发 |
 
@@ -194,10 +194,10 @@ export CODEBUDDY_IS_SANDBOX=1 && cbc -y
 
 | 环境变量 | 说明 |
 | --- | --- |
-| `CODEBUDDY_CONFIG_DIR` | 自定义 CodeBuddy Code 存储配置和数据文件的位置 |
+| `CODEBUDDY_CONFIG_DIR` | 自定义 WorkBuddy Code CLI 存储配置和数据文件的位置 |
 | `CODEBUDDY_CODE_DEBUG_LOGS_DIR` | 调试日志目录 |
 | `CODEBUDDY_SANDBOX_IMAGE` | 容器沙箱镜像（默认：`node:20-alpine`） |
-| `USE_BUILTIN_RIPGREP` | 设置为 `0` 使用系统安装的 `rg` 而不是 CodeBuddy Code 附带的 `rg` |
+| `USE_BUILTIN_RIPGREP` | 设置为 `0` 使用系统安装的 `rg` 而不是 WorkBuddy Code CLI 附带的 `rg` |
 
 ## Shell 配置
 
@@ -246,7 +246,7 @@ export CODEBUDDY_IS_SANDBOX=1 && cbc -y
 
 ### OpenTelemetry 自定义上报（traces）
 
-CodeBuddy Code 支持把内部 traces 通过 OTLP 协议上报到用户自有的 Collector，环境变量遵循 [OpenTelemetry 规范](https://opentelemetry.io/docs/specs/otel/protocol/exporter/)。详细使用方式见 [Monitoring](./monitoring)。
+WorkBuddy Code CLI 支持把内部 traces 通过 OTLP 协议上报到用户自有的 Collector，环境变量遵循 [OpenTelemetry 规范](https://opentelemetry.io/docs/specs/otel/protocol/exporter/)。详细使用方式见 [Monitoring](./monitoring)。
 
 | 环境变量 | 说明 |
 | --- | --- |
@@ -396,7 +396,7 @@ export NO_PROXY="localhost,127.0.0.1,.internal.example.com"
 # 设置自定义请求头（多个 header 使用 \n 分隔）
 export CODEBUDDY_CUSTOM_HEADERS="X-Custom-Header: value1\nX-Another-Header: value2"
 
-# 启动 CodeBuddy
+# 启动 WorkBuddy Code
 codebuddy
 ```
 ### 使用第三方模型服务
@@ -462,7 +462,7 @@ export CODEBUDDY_INTERNET_ENVIRONMENT=internal
 # 设置 API 密钥
 export CODEBUDDY_API_KEY="your-api-key"
 
-# 启动 CodeBuddy
+# 启动 WorkBuddy Code
 codebuddy
 ```
 ### 启用高级功能
@@ -492,7 +492,7 @@ export CODEBUDDY_DEBUG="1"
 # 启用启动性能分析
 export CODEBUDDY_STARTUP_PROFILE="1"
 
-# 启动 CodeBuddy
+# 启动 WorkBuddy Code
 codebuddy
 ```
 ## 在 settings.json 中配置
@@ -514,7 +514,7 @@ json
 ```
 ## 工具输出外部化机制
 
-当工具执行产生的输出超过阈值时，CodeBuddy Code 会自动将完整输出保存到磁盘，给模型只发送截断后的内容和文件路径指针，模型可按需读取完整内容。
+当工具执行产生的输出超过阈值时，WorkBuddy Code CLI 会自动将完整输出保存到磁盘，给模型只发送截断后的内容和文件路径指针，模型可按需读取完整内容。
 
 ### 数据流
 

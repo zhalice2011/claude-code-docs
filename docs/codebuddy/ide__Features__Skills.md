@@ -95,7 +95,7 @@ Skills 使用三级加载系统来高效管理上下文：
 
 ## Skill 管理
 
-CodeBuddy 在设置页面中提供了可视化的界面来帮助你管理 Skills。
+WorkBuddy Code 在设置页面中提供了可视化的界面来帮助你管理 Skills。
 
 在设置管理页面中，你可以：
 

@@ -1,4 +1,4 @@
-# Codebuddy 插件
+# WorkBuddy Code 插件
 
 ## 插件对主流 IDE 版本要求
 
@@ -70,7 +70,7 @@
 > **注意：**
 
 > 这里所创建的项目属于演示的项目，并非固定，在实际开发项目中需要根据自己的实际情况填写/选择信息，创建属于自己的项目。
-5. 单击**扩展区域**图标，展开热门或者在搜索栏中输入**腾讯云代码助手** 或 **CodeBuddy**，单击腾讯云代码助手右边的**安装**，等待安装完成即可。![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/132c6ff1768a11f081ce52540044a08e.png)
+5. 单击**扩展区域**图标，展开热门或者在搜索栏中输入**腾讯云代码助手** 或 **WorkBuddy Code**，单击腾讯云代码助手右边的**安装**，等待安装完成即可。![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/132c6ff1768a11f081ce52540044a08e.png)
 
 > **说明：**
 

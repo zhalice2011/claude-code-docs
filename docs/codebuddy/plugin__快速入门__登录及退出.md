@@ -6,11 +6,11 @@
 
 ### 登录插件
 
-1. 单击底部 icon，或在 CodeBuddy 插件登录页触发登录。
+1. 单击底部 icon，或在 WorkBuddy Code 插件登录页触发登录。
 - VS Code
 
-![](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/%E7%99%BB%E9%99%86%E5%8F%8A%E9%80%80%E5%87%BA-1.Cds2LBUO.png)- JetBrains IDEs
+![](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/%E7%99%BB%E9%99%86%E5%8F%8A%E9%80%80%E5%87%BA-1.Cds2LBUO.png)- JetBrains IDEs
 
-![扫码登录](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/%E7%99%BB%E9%99%86%E5%8F%8A%E9%80%80%E5%87%BA-3.CawjWzBi.png)2. 可以使用手机号或手机微信扫码，授权成功即可登录完成。
+![扫码登录](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/%E7%99%BB%E9%99%86%E5%8F%8A%E9%80%80%E5%87%BA-3.CawjWzBi.png)2. 可以使用手机号或手机微信扫码，授权成功即可登录完成。
 
-![扫码登录](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/%E7%99%BB%E9%99%86%E5%8F%8A%E9%80%80%E5%87%BA-2.C-uWQwyV.png)
+![扫码登录](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/%E7%99%BB%E9%99%86%E5%8F%8A%E9%80%80%E5%87%BA-2.C-uWQwyV.png)

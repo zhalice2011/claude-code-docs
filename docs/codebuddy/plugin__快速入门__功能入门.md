@@ -1,4 +1,4 @@
-# Codebuddy 插件
+# WorkBuddy Code 插件
 
 ## VS Code
 
@@ -92,7 +92,7 @@
 
 1. 支持按下图操作，进行快捷键配置：单击插件菜单，选择**快捷键编辑。**![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/90362da713b711f0a63e5254005ef0f7.png)
 2. 在弹出的设置弹窗中，选择**按键映射**，并在右侧找到“插件”文件夹。![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/b872f14f106111f0a9cd5254007c27c5.png)
-3. 在“插件”文件夹中，找到“Tencent Cloud CodeBuddy”，即可对快捷键进行自定义。![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/d92a8eff106111f0aaa3525400e889b2.png)
+3. 在“插件”文件夹中，找到“Tencent Cloud WorkBuddy Code”，即可对快捷键进行自定义。![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/d92a8eff106111f0aaa3525400e889b2.png)
 
 ### 对话快捷指令
 

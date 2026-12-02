@@ -21,6 +21,6 @@ Visual Studio 2022（以下简称 VS 2022）本身是一个功能丰富的集成
 
 ## 退出登录
 
-您可以在菜单栏中依次选择**工具** \> \*\*CodeBuddy \*\*\> **退出登录**，即可退出插件登录。
+您可以在菜单栏中依次选择**工具** \> \*\*WorkBuddy Code \*\*\> **退出登录**，即可退出插件登录。
 
 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/48997489323811f085ef52540099c741.png)

@@ -2,9 +2,9 @@
 
 ## 个人/企业成员
 
-用户可通过 [CodeBuddy 官网](https://www.codebuddy.cn/home/) 个人主页查看积分使用历史及当前用量。若用户为企业旗舰版（SaaS企业版）或企业专享版（专有云企业版）的企业成员，还可查看企业为其添加的额度信息。
+用户可通过 [WorkBuddy Code 官网](https://www.codebuddy.cn/home/) 个人主页查看积分使用历史及当前用量。若用户为企业旗舰版（SaaS企业版）或企业专享版（专有云企业版）的企业成员，还可查看企业为其添加的额度信息。
 
-1. 登录 CodeBuddy 官网。
+1. 登录 WorkBuddy Code 官网。
 2. 点击右上角头像，进入 **个人主页 \- 套餐与用量**。
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/image-5.CowwNT9S.png) 在这里，你可以查看当前订阅情况，以及资源包中可用与已使用的积分信息。
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/image-5.CowwNT9S.png) 在这里，你可以查看当前订阅情况，以及资源包中可用与已使用的积分信息。

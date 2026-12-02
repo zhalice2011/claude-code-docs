@@ -1,10 +1,10 @@
 # 定价
 
-> CodeBuddy 和 WorkBuddy 同一账号积分共享，无需分别订阅。
+> WorkBuddy Code 和 WorkBuddy 同一账号积分共享，无需分别订阅。
 
-2026 年 7 月 1 日起，Buddy AI（WorkBuddy、CodeBuddy 等系列产品的统称）国内个人版将迎来首次订阅升级，付费套餐从单一专业版（产品变更为标准版），扩展为「标准/高级/旗舰」三档体系。详情请参考 [Buddy AI 国内个人版订阅升级公告](https://mp.weixin.qq.com/s/EAhTahzB5K-7sfERoy1YsQ)。
+2026 年 7 月 1 日起，Buddy AI（WorkBuddy、WorkBuddy Code 等系列产品的统称）国内个人版将迎来首次订阅升级，付费套餐从单一专业版（产品变更为标准版），扩展为「标准/高级/旗舰」三档体系。详情请参考 [Buddy AI 国内个人版订阅升级公告](https://mp.weixin.qq.com/s/EAhTahzB5K-7sfERoy1YsQ)。
 
-CodeBuddy 提供如下版本，以满足个人以及企业的不同场景下的 AI 研发需求。
+WorkBuddy Code 提供如下版本，以满足个人以及企业的不同场景下的 AI 研发需求。
 
 ## 个人版
 
@@ -61,7 +61,7 @@ CodeBuddy 提供如下版本，以满足个人以及企业的不同场景下的 
 
 说明
 
-加量包购买无常驻入口，付费会员月积分即将用完前，**CodeBuddy** 或 **个人主页\-订阅管理** 中会弹出提醒入口，即买即用。
+加量包购买无常驻入口，付费会员月积分即将用完前，**WorkBuddy Code** 或 **个人主页\-订阅管理** 中会弹出提醒入口，即买即用。
 
 ## 企业版
 

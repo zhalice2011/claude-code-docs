@@ -1,19 +1,19 @@
-# CodeBuddy Code 斜杠命令 （Slash Commands)
+# WorkBuddy Code CLI 斜杠命令 （Slash Commands)
 
-CodeBuddy Code 支持斜杠命令，允许您在聊天中执行特殊操作、管理会话以及自定义常用工作流。
+WorkBuddy Code CLI 支持斜杠命令，允许您在聊天中执行特殊操作、管理会话以及自定义常用工作流。
 
 ## 内置斜杠命令 （Built\-in Slash Commands)
 
-这些命令用于管理您的 CodeBuddy Code 会话。以下是当前的支持情况：
+这些命令用于管理您的 WorkBuddy Code CLI 会话。以下是当前的支持情况：
 
-| 命令 | 参数 | CodeBuddy 支持情况 | 描述 |
+| 命令 | 参数 | WorkBuddy Code 支持情况 | 描述 |
 | --- | --- | --- | --- |
 | `/help` |  | ✅ 支持 | 显示帮助信息，并提供反馈渠道的指引。 |
 | `/clear` |  | ✅ 支持 | 清空终端显示并开启全新对话（旧对话可通过 `/resume` 恢复）。 |
 | `/new` |  | ✅ 支持 | 开启全新对话，保留此前的终端显示。继承当前会话设置，不携带旧对话上下文；旧对话可通过 `/resume` 恢复。 |
 | `/login` |  | ✅ 支持 | 登录到您的账号。 |
 | `/logout` |  | ✅ 支持 | 退出当前的账号。 |
-| `/doctor` |  | ✅ 支持 | 检查 CodeBuddy Code 的状态和环境。 |
+| `/doctor` |  | ✅ 支持 | 检查 WorkBuddy Code CLI 的状态和环境。 |
 | `/status` |  | ✅ 支持 | 显示当前仓库和会话的状态。 |
 | `/add-dir` | `<path>` | ✅ 支持 | 添加工作目录。指定要添加的目录路径。 |
 | `/agents` |  | ✅ 支持 | 管理内置和自定义 AI 智能体；查看内置子代理的生效路由值及其来源，并将模型设置保存到 Global 或 Project 范围。具体场景模型可在 `/model` 中查看。 切换当前会话的主 Agent 模式请用 `/agent-mode`。 |
@@ -24,7 +24,7 @@ CodeBuddy Code 支持斜杠命令，允许您在聊天中执行特殊操作、�
 | `/config` | `[list | get | set]` | ✅ 支持 | 查看或修改本地配置。不带参数时打开交互式面板，`list` 列出当前设置，`get <key>` 读取设置，`set <key> <value>` 修改设置。 |
 | `/context` | `[all]` | ✅ 支持 | 计算当前会话的上下文 token 分布。默认折叠 Memory / Skills / Agents 明细，`/context all` 展开。 |
 | `/cost` |  | ✅ 支持 | 显示会话的成本和 Token 使用情况。 |
-| `/init` |  | ✅ 支持 | 初始化一个新的 CodeBuddy 存储库。 |
+| `/init` |  | ✅ 支持 | 初始化一个新的 WorkBuddy Code 存储库。 |
 | `/mcp` |  | ✅ 支持 | 管理 MCP 连接。 |
 | `/memory` |  | ✅ 支持 | 管理长期记忆 |
 | `/model` | `[list | model-name]` | ✅ 支持 | 切换或查看主模型。不带参数时打开交互式界面。`list` 列出可用模型，带模型名称参数时直接切换主模型；运行中会拒绝切换。上下文超过目标模型窗口时会先执行标准 `/compact`，压缩后仍无法适配时才拒绝切换。 |
@@ -55,7 +55,7 @@ CodeBuddy Code 支持斜杠命令，允许您在聊天中执行特殊操作、�
 | `/plugin-validate` | `[path]` | ✅ 支持 | 验证插件目录结构和 manifest 有效性。不带参数时验证当前目录。详见 [插件参考文档](./plugins-reference)。 |
 | `/reload-plugins` |  | ✅ 支持 | 重新加载所有插件（Skills、Agents、Hooks、MCP/LSP 服务器等）,无需重启。 |
 | `/skills` |  | ✅ 支持 | 查看当前已加载的所有 Skills,包括用户级、项目级和插件级 Skills,并显示预估 token 数量。详见 [Skills 文档](./skills)。 |
-| `/insights` |  | ✅ 支持 | 生成 AI 驱动的使用洞察报告,分析您的 CodeBuddy Code 使用模式、交互风格、项目领域、摩擦点等多个维度,并生成可在浏览器中查看的 HTML 报告。 |
+| `/insights` |  | ✅ 支持 | 生成 AI 驱动的使用洞察报告,分析您的 WorkBuddy Code CLI 使用模式、交互风格、项目领域、摩擦点等多个维度,并生成可在浏览器中查看的 HTML 报告。 |
 | `/simplify` | `[target]` | ✅ 支持 | 清理已变更的代码，不改变行为。自动启动 4 个并行 Agent 分别从复用、简化、效率、抽象层次四个角度审查代码，然后汇总并应用修复。仅做质量清理，不查找正确性 bug（查 bug 请用 `/code-review`）。 |
 | `/code-review` | `[--fix] [--comment] [target]` | ✅ 支持 | 审查当前 diff 中的正确性 bug 和代码质量问题。支持 `--fix` 自动修复发现的问题，`--comment` 将发现作为 PR 内联评论发布。按严重程度排列发现，包含文件、行号、严重等级和修复建议。 |
 | `/verify` | `[description]` | ✅ 支持 | 验证代码变更是否按预期工作。自动识别变更类型，运行相关测试套件、构建检查和类型检查，报告测试结果并标记失败或警告。 |
@@ -76,7 +76,7 @@ CodeBuddy Code 支持斜杠命令，允许您在聊天中执行特殊操作、�
 
 ## 自定义斜杠命令 （Custom Slash Commands)
 
-这是 CodeBuddy Code 最强大的功能之一。您可以将常用的提示(Prompts)、脚本和工作流封装成可复用的自定义命令，从而极大地提升效率。
+这是 WorkBuddy Code CLI 最强大的功能之一。您可以将常用的提示(Prompts)、脚本和工作流封装成可复用的自定义命令，从而极大地提升效率。
 
 > 💡 **另请参阅**：[Skills 技能系统](./skills) \- 如果您需要创建 AI 自动识别并调用的专业能力模板，而不是用户手动触发的命令，请查看 Skills 文档。
 

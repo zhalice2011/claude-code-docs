@@ -1,16 +1,16 @@
-# CodeBuddy \- AI 智能编程助手
+# WorkBuddy Code \- AI 智能编程助手
 
 ## 概述
 
 一款基于 AI 的全流程智能编程工具，致力于构建产品、设计、研发、部署无缝协作的共生环境。
 
-CodeBuddy 是腾讯云推出的 AI 辅助编程工具，通过将 AI 深度融入全流程，实现从产品构思到产品发布的一站式高效交付平台。 产品支持IDE、插件和 CLI 三种形态，覆盖从专业开发者到零基础用户的全场景需求。
+WorkBuddy Code 是腾讯云推出的 AI 辅助编程工具，通过将 AI 深度融入全流程，实现从产品构思到产品发布的一站式高效交付平台。 产品支持IDE、插件和 CLI 三种形态，覆盖从专业开发者到零基础用户的全场景需求。
 
-## 为什么选择 CodeBuddy？
+## 为什么选择 WorkBuddy Code？
 
 ### 🚀 全流程 AI 驱动开发
 
-CodeBuddy 打通了从产品规划到上线部署的完整链路，让 AI 成为您的全能开发伙伴。
+WorkBuddy Code 打通了从产品规划到上线部署的完整链路，让 AI 成为您的全能开发伙伴。
 
 - **智能需求分析**：仅需自然语言描述产品构思，AI 自动生成结构化需求文档（PRD）
 - **设计稿智能生成**：支持自然语言、手绘草图转高保真设计稿
@@ -21,18 +21,18 @@ CodeBuddy 打通了从产品规划到上线部署的完整链路，让 AI 成为
 
 根据不同用户角色和使用场景，提供最适合的产品形态:
 
-| 产品形态 | **CodeBuddy IDE** | **CodeBuddy 插件** | **CodeBuddy Code** |
+| 产品形态 | **WorkBuddy Code IDE** | **WorkBuddy Code 插件** | **WorkBuddy Code CLI** |
 | --- | --- | --- | --- |
 | 适用用户 | 产品 / 设计师 / 全栈开发 / 编程初学者 | 日常编码开发者 / 特定 IDE 使用者 | DevOps / 运维 / SRE / 资深开发者 |
 | 核心特点 | 产设研一体工作台，支持可视化调试，主打"对话即编程" | 即插即用、零成本学习、融入现有工作流 | 命令行工具，支持 Shell/文件/网络操作，任务编排能力强 |
 
 #### [快速体验](#ide)
 
-CodeBuddy 同时支持IDE、插件和 CLI 三种编程形态，覆盖从专业开发者到零基础用户的全场景需求。
+WorkBuddy Code 同时支持IDE、插件和 CLI 三种编程形态，覆盖从专业开发者到零基础用户的全场景需求。
 
-- CodeBuddy IDE 主打 “对话即编程”，通过将 AI 深度融入从需求规划、产品设计、代码研发、产品部署的全流程，实现从产品构思到产品发布的一站式高效交付平台；
-- CodeBuddy 插件版是以插件形式安装到编辑器（VS Code 或者 JetBrains 系列 等 IDE）中辅助编程，传统开发者主导，AI 打辅助的编码模式；
-- CodeBuddy Code 是一款面向专业工程师的 AI CLI 工具，能无缝融入现有开发流程，支持在命令行中用自然语言驱动开发全流程，实现高度自动化。
+- WorkBuddy Code IDE 主打 “对话即编程”，通过将 AI 深度融入从需求规划、产品设计、代码研发、产品部署的全流程，实现从产品构思到产品发布的一站式高效交付平台；
+- WorkBuddy Code 插件版是以插件形式安装到编辑器（VS Code 或者 JetBrains 系列 等 IDE）中辅助编程，传统开发者主导，AI 打辅助的编码模式；
+- WorkBuddy Code CLI 是一款面向专业工程师的 AI CLI 工具，能无缝融入现有开发流程，支持在命令行中用自然语言驱动开发全流程，实现高度自动化。
 
 ### ⚡ 内置生态服务集成
 
@@ -94,7 +94,7 @@ CodeBuddy 同时支持IDE、插件和 CLI 三种编程形态，覆盖从专业�
 
 #### 开始使用
 
-访问 [CodeBuddy IDE](https://copilot.tencent.com/ide/) 下载安装即可使用。
+访问 [WorkBuddy Code IDE](https://copilot.tencent.com/ide/) 下载安装即可使用。
 
 ### 插件
 
@@ -124,7 +124,7 @@ CodeBuddy 同时支持IDE、插件和 CLI 三种编程形态，覆盖从专业�
 
 bash
 ```
-# 安装 CodeBuddy CLI
+# 安装 WorkBuddy Code CLI
 
 npm install -g @tencent-ai/codebuddy-code
 ```

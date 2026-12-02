@@ -1,6 +1,6 @@
 # 定价详情
 
-2026 年 7 月 1 日起，Buddy AI（WorkBuddy、CodeBuddy 等系列产品的统称）国内个人版将迎来首次订阅升级，付费套餐从单一专业版（产品变更为标准版），扩展为「标准/高级/旗舰」三档体系。详情请参考 [Buddy AI 国内个人版订阅升级公告](https://mp.weixin.qq.com/s/EAhTahzB5K-7sfERoy1YsQ)。
+2026 年 7 月 1 日起，Buddy AI（WorkBuddy、WorkBuddy Code 等系列产品的统称）国内个人版将迎来首次订阅升级，付费套餐从单一专业版（产品变更为标准版），扩展为「标准/高级/旗舰」三档体系。详情请参考 [Buddy AI 国内个人版订阅升级公告](https://mp.weixin.qq.com/s/EAhTahzB5K-7sfERoy1YsQ)。
 
 ## 版本说明
 
@@ -30,7 +30,7 @@ WorkBuddy 提供体验版及多个付费订阅版本，其中体验版可免费�
 
 说明
 
-- WorkBuddy 和 CodeBuddy 同一账号积分共享，无需分别订阅。
+- WorkBuddy 和 WorkBuddy Code 同一账号积分共享，无需分别订阅。
 - 连续包月和连续包年在到期日前一天自动续费，可随时取消。如不想继续扣费，请提前取消续费。
 ## 老用户权益过渡（7月1日前的付费会员）
 

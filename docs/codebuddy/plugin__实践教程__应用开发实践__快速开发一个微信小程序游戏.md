@@ -14,7 +14,7 @@
 	- 开发模式：选择**小程序**。
 	- 初始化：选择**模板**来创建。
 	- 模板选择：选择**TS\-基础模板**即可。 填写完信息后单击**创建**即可。
-5. 创建完小程序项目后，在**扩展**中，输入**腾讯云代码助手**或 \*\*CodeBuddy \*\*安装腾讯云代码助手插件。![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/126f9ffc4fe411f0a6ac525400bf7822.png)
+5. 创建完小程序项目后，在**扩展**中，输入**腾讯云代码助手**或 \*\*WorkBuddy Code \*\*安装腾讯云代码助手插件。![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/126f9ffc4fe411f0a6ac525400bf7822.png)
 
 > **说明：**
 
@@ -43,7 +43,7 @@
 最后，我们来把项目工程优化一下，然后把核心逻辑解读并重构一下。
 
 1. 生成文档注释。 腾讯云代码助手贴心的给出了三种方法生成文档注释：
-- 方法一：通过圈选核心代码，右键，选择 **CodeBuddy** \> **生成文档**，如下： ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/79371769530311f0a63e525400e889b2.png)
+- 方法一：通过圈选核心代码，右键，选择 **WorkBuddy Code** \> **生成文档**，如下： ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/79371769530311f0a63e525400e889b2.png)
 - 方法二：进入插件的高级设置（下图圈1），开启③和④。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/cdfd279f530411f0abce52540099c741.png) 返回代码后，可以在函数头或者鼠标悬浮后出现蓝色提示，单击**生成文档**，如下图： ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/2fbae296530511f090d5525400bf7822.png)
 - 方法三：直接使用快捷键，如下：
 
@@ -56,7 +56,7 @@
 ```
 我们看看生成的文档效果如下，满意的话单击**采纳**就可以直接应用：![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/1583b052122b11f0a63e5254005ef0f7.png)
 2. 重构代码。 无论是语法错误，还是逻辑问题，或者是代码需要重构，一个 /fix 就可以帮我们 AI 检查。我们可以在对话框中使用 /fix 进行提问。![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/2d722aa5530611f09a935254007c27c5.png)输出如下，我们可以选择应用代码。![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/cea99252530611f095fc5254001c06ec.png)代码助手提供了智能插入的方法，通过大模型为其生成合并的 Diff View 预览效果，如下图，清晰很多了。代码助手在如下视图下可以选择部分采纳或者全部采纳：![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/2f264fd9530711f090d5525400bf7822.png)
-3. 运行错误查询原因。我们在开发中有时会发现如下图的错误，我们可以鼠标右键单击错误信息，选择 **CodeBuddy：优化代码**，它能正确的给我结合当前工程代码进行分析，给出正确的解决方案。如下图，发现错误后，给出优化建议和代码，通过选择对话代码区域的 **Apply** 运行后，右边出现了 Diff View 预览，全部采纳后，问题解决。![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/ce4cddf7530711f0bf84525400454e06.png)
+3. 运行错误查询原因。我们在开发中有时会发现如下图的错误，我们可以鼠标右键单击错误信息，选择 **WorkBuddy Code：优化代码**，它能正确的给我结合当前工程代码进行分析，给出正确的解决方案。如下图，发现错误后，给出优化建议和代码，通过选择对话代码区域的 **Apply** 运行后，右边出现了 Diff View 预览，全部采纳后，问题解决。![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/ce4cddf7530711f0bf84525400454e06.png)
 
 ## 总结
 

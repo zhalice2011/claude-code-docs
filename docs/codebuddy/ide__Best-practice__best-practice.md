@@ -1,12 +1,12 @@
-# CodeBuddy 最佳实践指南 \- 渐进式学习路径
+# WorkBuddy Code 最佳实践指南 \- 渐进式学习路径
 
-> 从零基础到进阶实践，系统掌握 CodeBuddy AI 编程技能
+> 从零基础到进阶实践，系统掌握 WorkBuddy Code AI 编程技能
 
 ---
 
 ## 学习路径概览
 
-本指南遵循**渐进式学习**原则，将 CodeBuddy 最佳实践分为四个层级，帮助不同技能水平的开发者逐步掌握 AI 编程技能。
+本指南遵循**渐进式学习**原则，将 WorkBuddy Code 最佳实践分为四个层级，帮助不同技能水平的开发者逐步掌握 AI 编程技能。
 
 text
 ```
@@ -17,7 +17,7 @@ text
 
 ## 第一层：基础入门
 
-> **目标受众**：AI 编程初学者、CodeBuddy 新手 **学习目标**：掌握基本操作，建立 AI 编程思维
+> **目标受众**：AI 编程初学者、WorkBuddy Code 新手 **学习目标**：掌握基本操作，建立 AI 编程思维
 
 ### 1\.1 快速上手实践
 
@@ -29,8 +29,8 @@ text
 
 **步骤一：需求分析与规划**
 
-	- 打开 CodeBuddy，选择 Plan Mode
-	- 描述博客需求："我想创建一个个人技术博客，具有文章展示、分类管理和评论功能"![任务描述](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/task.B-aRWj9e.png)
+	- 打开 WorkBuddy Code，选择 Plan Mode
+	- 描述博客需求："我想创建一个个人技术博客，具有文章展示、分类管理和评论功能"![任务描述](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/task.B-aRWj9e.png)
 	- AI 自动生成项目结构：前端（React/Vue）、后端（Node.js）、数据库（MongoDB）
 	- 确认技术栈选择和功能模块划分**步骤二：快速原型开发**
 
@@ -50,16 +50,16 @@ text
 
 - 使用 CloudStudio 或 CloudBase 一键部署
 
-	- 创建待办事项 Web 应用![部署成功](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/todo.BfGm17lb.png)
+	- 创建待办事项 Web 应用![部署成功](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/todo.BfGm17lb.png)
 
- \* 将待办事项 Web 应用部署到 CloudStudio ![部署成功](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/deploy.DIWb3RFl.png)
+ \* 将待办事项 Web 应用部署到 CloudStudio ![部署成功](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/deploy.DIWb3RFl.png)
 
-	- 创建待办事项 Web 应用链接![部署成功](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/cloudstudio.BqwYRU1-.png)
+	- 创建待办事项 Web 应用链接![部署成功](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/cloudstudio.BqwYRU1-.png)
 - 配置自定义域名和 HTTPS 证书
 - 设置 CDN 加速和性能优化
 - 获取可访问的在线博客地址
 
-![部署集成](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/cs.X63P7yIc.png)
+![部署集成](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/cs.X63P7yIc.png)
 
 ### 1\.2 产品验证与原型设计
 
@@ -84,7 +84,7 @@ text
 **技术实现路径：**
 
 	- **快速骨架生成**：使用 v0、Bolt.new 等工具 30 分钟搭建基础框架
-	- **本地增强优化**：使用 CodeBuddy 完善骨架交互和 API 集成
+	- **本地增强优化**：使用 WorkBuddy Code 完善骨架交互和 API 集成
 	- **模板复用**：将成功模式沉淀为可复用的 MVP 模板**实际案例：旅游垂直 MVP**
 
 	- 原始想法："帮助年轻人规划周末短途游"
@@ -102,7 +102,7 @@ text
 	- **Vibe Plan**：AI 将想法升级为结构化需求和用户故事
 	- **Vibe Design**：根据需求自动生成线框图/高保真界面
 	- **Vibe Coding**：在 Spec 约束下生成代码，避免"凭感觉"开发
-	- **Vibe Deploy**：在 CodeBuddy 中一键部署上线**步骤四：快速迭代学习循环**
+	- **Vibe Deploy**：在 WorkBuddy Code 中一键部署上线**步骤四：快速迭代学习循环**
 
 **用户信号捕获：**
 
@@ -129,13 +129,13 @@ text
 
 	- **视觉优先**：在编写逻辑之前先确立视觉风格（光影、质感、色彩）
 	- **流畅交互**：UI 对用户操作提供细腻反馈
-	- **AI 协同**：使用 CodeBuddy AI 快速生成样板代码**设计风格选择：玻璃拟态科技蓝 UI**
+	- **AI 协同**：使用 WorkBuddy Code AI 快速生成样板代码**设计风格选择：玻璃拟态科技蓝 UI**
 
 	- 玻璃拟态设计风格结合科技蓝色调
 	- 半透明效果和柔和阴影营造层次空间感
 	- 现代、轻盈、专业的视觉体验**步骤二：内置组件生态快速开发**
 
-![UI 组件生态](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/ui-ecosystem.BTzv67iU.png)
+![UI 组件生态](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/ui-ecosystem.BTzv67iU.png)
 
 **技术栈配置：**
 
@@ -193,11 +193,11 @@ json
 
 ### 2\.1 效率工具精通
 
-- **[基于 CodeBuddy 自定义指令的 AI 编程实践](https://www.codebuddy.cn/blog/23)**
+- **[基于 WorkBuddy Code 自定义指令的 AI 编程实践](https://www.codebuddy.cn/blog/23)**
 
 	- **核心价值**：从重复输入到一键触发，重塑 AI 使用体验
 	- **实践亮点**：自定义指令创建、模板化工作流
-	- **适用场景**：希望提升 AI 使用效率的开发者和团队**详细实践操作**：点击「**[基于 CodeBuddy 自定义指令的 AI 编程实践](https://www.codebuddy.cn/blog/23)**」查看更多详情
+	- **适用场景**：希望提升 AI 使用效率的开发者和团队**详细实践操作**：点击「**[基于 WorkBuddy Code 自定义指令的 AI 编程实践](https://www.codebuddy.cn/blog/23)**」查看更多详情
 
 **步骤一：识别重复任务场景**
 
@@ -208,7 +208,7 @@ json
 
 **步骤二：创建项目级自定义指令**
 
-![创建自定义指令](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/project-command.8txhj6uH.png)
+![创建自定义指令](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/project-command.8txhj6uH.png)
 
 - 输入 `/` 调用 `Create Command` 指令
 - 定义指令名称（如 `kdy-report`、`tapd-todo`、`code-review`）
@@ -269,11 +269,11 @@ description: 使用 TAPD MCP Server 查询待办，生成优先级计划
 
 ### 2\.2 降低上下文 Token 消耗实用技巧
 
-- **[CodeBuddy 高效上下文管理教程及降低 Token 消耗实用技巧](https://www.codebuddy.cn/blog/31)**
+- **[WorkBuddy Code 高效上下文管理教程及降低 Token 消耗实用技巧](https://www.codebuddy.cn/blog/31)**
 
 	- **核心价值**：理解上下文窗口机制，掌握成本控制
 	- **实践亮点**：Token 计费原理、上下文管理策略
-	- **适用场景**：关注成本控制和效率优化的开发者**详细实践操作**：点击「**[CodeBuddy 高效上下文管理教程及降低 Token 消耗实用技巧](https://www.codebuddy.cn/blog/31)**」查看更多详情
+	- **适用场景**：关注成本控制和效率优化的开发者**详细实践操作**：点击「**[WorkBuddy Code 高效上下文管理教程及降低 Token 消耗实用技巧](https://www.codebuddy.cn/blog/31)**」查看更多详情
 
 **步骤一：理解 Token 计费机制**
 
@@ -315,7 +315,7 @@ bash
 
 	- 每次修改后只发送变更部分，不发送完整文件
 	- 使用"基于之前的讨论"而不是重新描述背景
-	- 善用 CodeBuddy 的文件 diff 功能，只关注变更
+	- 善用 WorkBuddy Code 的文件 diff 功能，只关注变更
 	- 定期导出重要对话内容，避免信息丢失**步骤四：成本控制最佳实践**
 
 **日常使用习惯：**
@@ -332,32 +332,32 @@ bash
 
 ### 2\.3 跨领域应用
 
-- **[人人都能学会的 CodeBuddy PPT 写作指南](https://www.codebuddy.cn/blog/26)**
+- **[人人都能学会的 WorkBuddy Code PPT 写作指南](https://www.codebuddy.cn/blog/26)**
 
 	- **核心价值**：AI 在非编程场景的高效应用
 	- **实践亮点**：文档生成、演示文稿创建、内容结构化
-	- **适用场景**：需要创建演示文档的产品、运营、市场人员**详细实践操作**：点击「**[人人都能学会的 CodeBuddy PPT 写作指南](https://www.codebuddy.cn/blog/26)**」查看更多详情
+	- **适用场景**：需要创建演示文档的产品、运营、市场人员**详细实践操作**：点击「**[人人都能学会的 WorkBuddy Code PPT 写作指南](https://www.codebuddy.cn/blog/26)**」查看更多详情
 
-**步骤一：准备工作 \- 安装 CodeBuddy**
+**步骤一：准备工作 \- 安装 WorkBuddy Code**
 
-目前，CodeBuddy IDE 和 CodeBuddy Code CLI 及插件都支持 Skills。以下以 CodeBuddy IDE 为例：
+目前，WorkBuddy Code IDE 和 WorkBuddy Code CLI 及插件都支持 Skills。以下以 WorkBuddy Code IDE 为例：
 
 	- 官网：/
 	- 操作手册：/docs/ide/Quick%20Start**步骤二：Skill 包安装与初体验**
 
 由于我们需要编写 PPT，需要安装具有演示文稿创建、编辑和分析能力的 Skills 包。目前 GitHub 上有 Anthropics 的官方 Skills 包，其中 document\-skills 包含 4 个 Skill 配置，分别用于 docx、ppt、pdf、xlsx，满足 Word、PPT、PDF、Excel 文件类型的创建、编辑和分析需求。
 
-在 CodeBuddy IDE 中安装 document\-skills 包（适用于非专业开发者）：
+在 WorkBuddy Code IDE 中安装 document\-skills 包（适用于非专业开发者）：
 
 	- 下载安装包到本地并双击解压
-	- 打开 CodeBuddy IDE，创建本地文件夹![创建本地文件夹](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/ppt-img_1.P1-Z2Z5P.jpg)
-	- 进入配置页面，找到 Skill 配置路径（用户 Skill 是全局配置，配置一次在任何文件夹中都可使用）![创建本地文件夹](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/skills.DM5K9kO9.png)
+	- 打开 WorkBuddy Code IDE，创建本地文件夹![创建本地文件夹](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/ppt-img_1.P1-Z2Z5P.jpg)
+	- 进入配置页面，找到 Skill 配置路径（用户 Skill 是全局配置，配置一次在任何文件夹中都可使用）![创建本地文件夹](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/skills.DM5K9kO9.png)
 
 	- 导入用户级 Skill
 	- 检查配置是否成功
 	- （可选）导入 xlsx、pdf、docx Skills 进行安装，全面覆盖办公场景初始 Skills 体验：
 
-在 CodeBuddy 对话框中，选择 Agent 模式，选择模型，输入以下 Prompt：
+在 WorkBuddy Code 对话框中，选择 Agent 模式，选择模型，输入以下 Prompt：
 
 text
 ```
@@ -366,7 +366,7 @@ text
 ```
 操作指南：
 
-![与 CodeBuddy Agent 交互](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/ppt-skill.BPeCrB0i.png)
+![与 WorkBuddy Code Agent 交互](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/ppt-skill.BPeCrB0i.png)
 
 效果示例：
 
@@ -382,7 +382,7 @@ text
 text
 ```
 我需要创建一个 20 分钟的技术分享 PPT，主题是"AI 编程工具在团队中的落地实践"，
-受众是公司技术团队，希望分享我们团队使用 CodeBuddy 的经验和效果。
+受众是公司技术团队，希望分享我们团队使用 WorkBuddy Code 的经验和效果。
 请帮我生成一个完整的 PPT 大纲结构。
 ```
 **步骤四：内容生成与优化**
@@ -436,11 +436,11 @@ text
 
 ### 3\.1 团队协作与规范
 
-- **[基于 CodeBuddy 的 Spec\-Kit 规范编程（Spec Coding）探索实践](https://www.codebuddy.cn/blog/9)**
+- **[基于 WorkBuddy Code 的 Spec\-Kit 规范编程（Spec Coding）探索实践](https://www.codebuddy.cn/blog/9)**
 
 	- **核心价值**：建立团队级 AI 编程规范和工作流
 	- **实践亮点**：Spec 驱动开发、团队协作模式、代码质量保障
-	- **适用场景**：希望标准化 AI 编程流程的开发团队**详细实践操作**：点击「**[基于 CodeBuddy 的 Spec\-Kit 规范编程（Spec Coding）探索实践](https://www.codebuddy.cn/blog/9)**」查看更多详情
+	- **适用场景**：希望标准化 AI 编程流程的开发团队**详细实践操作**：点击「**[基于 WorkBuddy Code 的 Spec\-Kit 规范编程（Spec Coding）探索实践](https://www.codebuddy.cn/blog/9)**」查看更多详情
 
 **步骤一：建立 Spec 标准体系**
 
@@ -473,17 +473,17 @@ text
 
 ### 3\.2 企业级项目实践
 
-- **[快速构建企业 CRM：使用 CodeBuddy 实现前后端一站式开发部署](https://www.codebuddy.cn/blog/19)**
+- **[快速构建企业 CRM：使用 WorkBuddy Code 实现前后端一站式开发部署](https://www.codebuddy.cn/blog/19)**
 
 	- **核心价值**：完整的企业应用开发流程
 	- **实践亮点**：全栈开发、数据库设计、部署运维
-	- **适用场景**：需要快速交付企业应用的开发团队**详细实践操作**：点击「**[快速构建企业 CRM：使用 CodeBuddy 实现前后端一站式开发部署](https://www.codebuddy.cn/blog/19)**」查看更多详情
+	- **适用场景**：需要快速交付企业应用的开发团队**详细实践操作**：点击「**[快速构建企业 CRM：使用 WorkBuddy Code 实现前后端一站式开发部署](https://www.codebuddy.cn/blog/19)**」查看更多详情
 
 **步骤一：CloudBase 云开发环境搭建**
 
 **环境配置：** 云数据库、云函数、云存储、云托管
 
-**开发工具链：** CodeBuddy IDE \+ CloudBase CLI、Git 版本控制、调试监控、CI/CD 部署
+**开发工具链：** WorkBuddy Code IDE \+ CloudBase CLI、Git 版本控制、调试监控、CI/CD 部署
 
 **步骤二：AI 辅助数据模型设计**
 
@@ -524,11 +524,11 @@ const CustomerSchema = {
 
 ### 3\.3 企业场景落地实践
 
-- **[CodeBuddy AI Coding 企业场景落地实践与思考](https://www.codebuddy.cn/blog/7)**
+- **[WorkBuddy Code AI Coding 企业场景落地实践与思考](https://www.codebuddy.cn/blog/7)**
 
 	- **核心价值**：系统化的企业级 AI Coding 落地方法论
 	- **实践亮点**：团队诊断、工具选型、流程改进、效果评估
-	- **适用场景**：推动 AI Coding 落地的企业技术管理者、团队负责人**详细实践操作**：点击「**[CodeBuddy AI Coding 企业场景落地实践与思考](https://www.codebuddy.cn/blog/7)**」查看更多详情
+	- **适用场景**：推动 AI Coding 落地的企业技术管理者、团队负责人**详细实践操作**：点击「**[WorkBuddy Code AI Coding 企业场景落地实践与思考](https://www.codebuddy.cn/blog/7)**」查看更多详情
 
 **步骤一：团队开发流程诊断**
 
@@ -560,11 +560,11 @@ const CustomerSchema = {
 
 ### 4\.1 能力扩展与生态
 
-- [基于 CodeBuddy \+ Skills 驱动的 AI 编程实践](https://www.codebuddy.cn/blog/8)
+- [基于 WorkBuddy Code \+ Skills 驱动的 AI 编程实践](https://www.codebuddy.cn/blog/8)
 
 	- **核心价值**：构建专业领域 AI 能力体系
 	- **实践亮点**：Skills 开发、能力组装、知识沉淀
-	- **适用场景**：希望构建专业能力体系的技术专家和团队**详细实践操作**：点击「[基于 CodeBuddy \+ Skills 驱动的 AI 编程实践](https://www.codebuddy.cn/blog/8)」查看更多详情
+	- **适用场景**：希望构建专业能力体系的技术专家和团队**详细实践操作**：点击「[基于 WorkBuddy Code \+ Skills 驱动的 AI 编程实践](https://www.codebuddy.cn/blog/8)」查看更多详情
 
 **步骤一：理解 Skills 本质与价值**
 
@@ -611,11 +611,11 @@ class CodeQualitySkill:
 
 ### 4\.2 自动化测试与 MCP
 
-- **[效率革命：CodeBuddy \+ Chrome MCP 重塑电商开发与自动化测试新范式](https://www.codebuddy.cn/blog/21)**
+- **[效率革命：WorkBuddy Code \+ Chrome MCP 重塑电商开发与自动化测试新范式](https://www.codebuddy.cn/blog/21)**
 
 	- **核心价值**：AI 驱动的端到端测试自动化
 	- **实践亮点**：MCP 协议、自动化测试、AI 代理
-	- **适用场景**：追求极致效率和自动化的技术团队**详细实践操作**：点击「**[效率革命：CodeBuddy \+ Chrome MCP 重塑电商开发与自动化测试新范式](https://www.codebuddy.cn/blog/21)**」查看更多详情
+	- **适用场景**：追求极致效率和自动化的技术团队**详细实践操作**：点击「**[效率革命：WorkBuddy Code \+ Chrome MCP 重塑电商开发与自动化测试新范式](https://www.codebuddy.cn/blog/21)**」查看更多详情
 
 **步骤一：AI 快速电商网站构建**
 
@@ -688,8 +688,8 @@ const testCase = {
 
 ### 更多学习资源
 
-详细教程文档可点击相应文章链接查看，欢迎关注"腾讯云代码助手 CodeBuddy"官方公众号获取更多资讯。
+详细教程文档可点击相应文章链接查看，欢迎关注"腾讯云代码助手 WorkBuddy Code"官方公众号获取更多资讯。
 
 ---
 
-欢迎大家使用 CodeBuddy，探索最佳实践！
+欢迎大家使用 WorkBuddy Code，探索最佳实践！

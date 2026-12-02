@@ -519,7 +519,7 @@ json
 Hook 脚本执行时可访问以下环境变量：
 
 - `CLAUDE_PROJECT_DIR`: 项目根目录（兼容 Claude Code）
-- `CODEBUDDY_PROJECT_DIR`: 项目根目录（CodeBuddy 特定）
+- `CODEBUDDY_PROJECT_DIR`: 项目根目录（WorkBuddy Code 特定）
 
 ---
 

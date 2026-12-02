@@ -1,6 +1,6 @@
-# Monitoring CodeBuddy Code with OpenTelemetry
+# Monitoring WorkBuddy Code CLI with OpenTelemetry
 
-CodeBuddy Code 支持把 traces 通过标准 OTLP 协议上报到用户自有的 OpenTelemetry Collector，便于企业自建可观测性平台对接。
+WorkBuddy Code CLI 支持把 traces 通过标准 OTLP 协议上报到用户自有的 OpenTelemetry Collector，便于企业自建可观测性平台对接。
 
 > **当前范围**：支持 **traces**（链路追踪）\+ 4 个隐私 opt\-in 开关。暂不支持 metrics 与 logs 的自定义上报。
 
@@ -124,7 +124,7 @@ export OTEL_RESOURCE_ATTRIBUTES=deployment.environment=prod,team=copilot
 ```
 ### 上报到 agentLens
 
-默认上报使用 CodeBuddy 自有命名（`codebuddy_code.*` span、`span.type` 等）。如需对接 agentLens（基于 OTel），通过 `OTEL_SEMCONV` 追加 `gen_ai.*` 语义约定字段（**只增不删**，保留全部原字段）：
+默认上报使用 WorkBuddy Code 自有命名（`codebuddy_code.*` span、`span.type` 等）。如需对接 agentLens（基于 OTel），通过 `OTEL_SEMCONV` 追加 `gen_ai.*` 语义约定字段（**只增不删**，保留全部原字段）：
 
 | 值 | 含义 |
 | --- | --- |

@@ -2,7 +2,7 @@
 
 ## 功能概述
 
-CodeBuddy IDE 提供强大的设计到代码转换功能，通过内置集成的 **Figma2Code** 功能，您可以直接从 Figma 设计稿生成高质量的生产代码。本功能支持精确的设计还原，大幅提升开发效率。
+WorkBuddy Code IDE 提供强大的设计到代码转换功能，通过内置集成的 **Figma2Code** 功能，您可以直接从 Figma 设计稿生成高质量的生产代码。本功能支持精确的设计还原，大幅提升开发效率。
 
 ## 使用前提
 
@@ -14,7 +14,7 @@ CodeBuddy IDE 提供强大的设计到代码转换功能，通过内置集成的
 
 如果您没有相关权限，请联系设计文件的所有者或团队管理员获取访问授权。导入需要 Figma 插件 API 可用，打开设计文件后请确认能够使用 Dev Mode（开发模式）。
 
-> 本文介绍 CodeBuddy IDE 的内置导入能力。入口是否显示取决于当前版本是否开放该能力；VS Code、JetBrains 等插件形态不提供此入口。
+> 本文介绍 WorkBuddy Code IDE 的内置导入能力。入口是否显示取决于当前版本是否开放该能力；VS Code、JetBrains 等插件形态不提供此入口。
 
 ## 操作步骤
 
@@ -24,27 +24,27 @@ CodeBuddy IDE 提供强大的设计到代码转换功能，通过内置集成的
 
 Figma 官网会在 IDE 内置浏览器中打开，不再通过输入框上独立的 Figma 按钮进入。
 
-![@ 菜单中的「添加 Figma 文件」](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/add_from_figma_1.0OG7pn1W.png)
+![@ 菜单中的「添加 Figma 文件」](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/add_from_figma_1.0OG7pn1W.png)
 
 ### 2\. 登录 Figma
 
 内置浏览器打开 Figma 页面时，会弹出「Figma2Code 使用指南」，概括了后续流程：登录 Figma 账户（需要编辑权限或开发模式）、选择要开发的设计文件、点击「添加到对话」、描述要开发的内容。点击「立即尝试」或右上角的关闭按钮即可关闭弹窗，继续操作。同一个浏览器标签只弹出一次，累计最多显示 3 次。
 
-在内置浏览器打开的 Figma 页面中，使用您的 Figma 账户登录；已经登录时可直接继续。这里是登录 Figma 网站，不需要先在 CodeBuddy 的集成管理中完成额外授权。
+在内置浏览器打开的 Figma 页面中，使用您的 Figma 账户登录；已经登录时可直接继续。这里是登录 Figma 网站，不需要先在 WorkBuddy Code 的集成管理中完成额外授权。
 
-![Figma 登录](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/add_from_figma_2.B3IMsLX4.png)
+![Figma 登录](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/add_from_figma_2.B3IMsLX4.png)
 
 ### 3\. 查看设计文件
 
 登录后，在 Figma 的文件列表或工作区中找到您有权访问的设计文件。
 
-![Figma 文件列表](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/add_from_figma_3.DdBk_dbv.png)
+![Figma 文件列表](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/add_from_figma_3.DdBk_dbv.png)
 
 ### 4\. 打开设计文件
 
 点击需要的设计文件，进入设计编辑界面，并确认该文件的 Dev Mode（开发模式）可用。
 
-![打开设计文件](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/add_from_figma_4.D7nBHnh0.png)
+![打开设计文件](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/add_from_figma_4.D7nBHnh0.png)
 
 ### 5\. 选择设计组件并添加到对话
 
@@ -54,7 +54,7 @@ Figma 官网会在 IDE 内置浏览器中打开，不再通过输入框上独立
 
 如果按钮呈灰色，先检查文件访问权限和 Dev Mode 是否可用；提示 Figma API 不可用时，可点击该图标按 Dev Mode 重新加载页面，再选择组件。
 
-![选择设计组件](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/add_from_figma_5.DXGQyWK_.png)
+![选择设计组件](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/add_from_figma_5.DXGQyWK_.png)
 
 ### 6\. 发送需求，开始代码生成
 
@@ -62,7 +62,7 @@ Figma 官网会在 IDE 内置浏览器中打开，不再通过输入框上独立
 
 在输入框中补充要开发的功能、技术栈和设计还原要求，确认选中的设计后发送，AI 会结合设计稿与您的需求生成代码。只有 Figma 上下文、没有文字时也可以直接发送，但建议补充需求以减少歧义。
 
-![开始代码生成](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/add_from_figma_6.DwJbSSjF.png)
+![开始代码生成](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/add_from_figma_6.DwJbSSjF.png)
 
 ### 7\. 预览生成结果
 

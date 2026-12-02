@@ -1,6 +1,6 @@
 # 智能提交
 
-智能提交（Smart Commit）是 CodeBuddy 提供的 Git 提交辅助功能，能够自动分析代码变更内容，智能生成规范的 commit message，帮助开发者规范开发流程，提升团队协作效率。
+智能提交（Smart Commit）是 WorkBuddy Code 提供的 Git 提交辅助功能，能够自动分析代码变更内容，智能生成规范的 commit message，帮助开发者规范开发流程，提升团队协作效率。
 
 ### 功能特性
 
@@ -15,10 +15,10 @@
 
 点击将单个或全部文件添加到暂存区。然后点击消息右部的“AI COMMIT”按钮
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/Pasted%20image%2020260112213623.DJphmnXe.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/Pasted%20image%2020260112213623.DJphmnXe.png)
 
 1. 在 IDE 的 Git 面板中，查看待提交的文件变更
-2. 点击 CodeBuddy 的智能提交按钮
+2. 点击 WorkBuddy Code 的智能提交按钮
 3. Agent 自动分析变更内容，生成 commit message
 4. 确认无误后，点击提交即可
 

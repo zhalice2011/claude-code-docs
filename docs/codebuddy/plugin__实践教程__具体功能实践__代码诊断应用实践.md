@@ -21,7 +21,7 @@
 在开发过程中，开发者常常会通过 DeBug 方式进行程序代码的调试，调试过程中会遇到各种突发的小错误。通过对 DeBug 断点的快速定位异常信息，能够实时监控代码编辑器，即时提示语法错误、异常错误等问题，通过代码修复能力帮助开发者迅速修正，避免问题积累。
 
 1. 启动 Debug 时出现异常： ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/3672c90d148b11f0a9cd5254007c27c5.png)
-2. 通过 **CodeBuddy：优化代码**功能获取解决方案： ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/cd3b1afc137911f09fca52540099c741.png)
+2. 通过 **WorkBuddy Code：优化代码**功能获取解决方案： ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/cd3b1afc137911f09fca52540099c741.png)
 3. 正在获取解决方案： ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/29d59961137a11f0ae09525400bf7822.png)
 4. 可以选择采纳对代码进行修复。 ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/94b6f6e6137a11f09b3252540044a08e.png)
 
@@ -30,7 +30,7 @@
 软件运行过程中常常也会出现异常问题，包含数组越界、空指针、类型不匹配等报错情况，通过代码诊断结合多轮对话获取解决方案，帮助开发者快速的定位并解决问题。
 
 1. 运行错误报错： ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100025099277/5ae1890ec1cf11efbaf8525400454e06.png)
-2. 选中异常报错信息通过 **CodeBuddy：解释代码**功能进行问题分析： ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/0cf12958137c11f0854e525400454e06.png)
+2. 选中异常报错信息通过 **WorkBuddy Code：解释代码**功能进行问题分析： ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/0cf12958137c11f0854e525400454e06.png)
 3. 获取异常问题解释并结合多轮对话进一步分析问题： ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/5d1695ae137d11f0854e525400454e06.png)
 4. 获取最终解决方案，通过代码助手对话框的应用能力把修复代码插入到方法中： ![](https://write-document-release-1258344699.cos.ap-guangzhou.tencentcos.cn/100039847436/08457c06137e11f0854e525400454e06.png)
 

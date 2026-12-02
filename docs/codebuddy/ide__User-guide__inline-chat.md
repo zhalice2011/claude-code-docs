@@ -8,7 +8,7 @@
 
 ### 开启内联对话
 
-在 CodeBuddy IDE 中，内联对话功能 **已默认开启**，无需额外配置。
+在 WorkBuddy Code IDE 中，内联对话功能 **已默认开启**，无需额外配置。
 
 ### 使用内联对话
 
@@ -23,7 +23,7 @@
        |
 
 ```
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/Pasted%20image%2020260112191232.CC9ZVWx1.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/Pasted%20image%2020260112191232.CC9ZVWx1.png)
 
 #### 使用流程
 

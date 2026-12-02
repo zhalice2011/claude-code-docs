@@ -30,19 +30,19 @@ IDE 的 Agent 管理中提供 `agentic` 和 `manual` 两种模式，但它们解
 
 **`manual` 不是“手动启动一次子任务”**，而是切换当前对话的角色。例如，希望一个助手持续与你澄清需求，选 `manual`；希望代码审查助手完成检查后把结果交回主 Agent，选 `agentic`。
 
-![Agent 模式展示](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/subagents_1.EOQztYE4.png)
+![Agent 模式展示](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/subagents_1.EOQztYE4.png)
 
 ## 创建你的第一个子代理
 
 可以先从一个职责明确的助手开始，例如“只审查代码，不直接修改”。
 
-1. 打开 CodeBuddy 设置中的「智能体」页，进入 Agent 管理，点击「创建 Agent」。
+1. 打开 WorkBuddy Code 设置中的「智能体」页，进入 Agent 管理，点击「创建 Agent」。
 2. 选择作用范围：团队共同使用的项目规范选「项目 Agent」；个人在多个项目中复用的助手选「用户 Agent」。
 3. 将 Agent 模式设为 `agentic`，填写名称和描述，例如 `code-reviewer`，描述写明它负责什么、何时使用。
 4. 在 System Prompt 中写清审查步骤、边界和输出格式；工具先只选择 `Read`、`Grep`、`Glob`。完整配置见后面的示例。
 5. 保存后，回到主对话，选择「标准」，请求使用这个子代理检查指定文件。委派需要当前 Agent 具有 `Agent` 工具；不能仅凭子代理已创建，就认为任意主对话模式都能调用它。
 
-![创建 Agent](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/subagents_3.DVxM9ZtP.png)
+![创建 Agent](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/subagents_3.DVxM9ZtP.png)
 
 ### 如何让它开始工作
 
@@ -57,7 +57,7 @@ text
 
 子代理通常不会拿到主对话的完整历史，不要只说“按刚才的要求处理”，应把关键要求一并写明。
 
-![子代理调用与返回结果示意](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/subagents_6.BWHE0N3V.png)
+![子代理调用与返回结果示意](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/subagents_6.BWHE0N3V.png)
 
 ### 如果想直接与专业助手对话
 
@@ -65,7 +65,7 @@ text
 
 例如，创建一个需求分析助手，与它持续讨论用户场景、边界条件和验收标准，而不是让主 Agent 委派一次分析任务。
 
-![手动智能体选择示意](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/subagents_2.B3NcyScn.png)
+![手动智能体选择示意](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/subagents_2.B3NcyScn.png)
 
 ## 配置时重点看什么
 
@@ -82,7 +82,7 @@ text
 
 ### 配置说明
 
-IDE 设置页提供常用配置，底层 CodeBuddy Code 还支持通过子代理文件配置执行限制、技能和专属 MCP 服务。**表单中的模式、作用范围与文件中的配置字段不是一一对应的。**
+IDE 设置页提供常用配置，底层 WorkBuddy Code CLI 还支持通过子代理文件配置执行限制、技能和专属 MCP 服务。**表单中的模式、作用范围与文件中的配置字段不是一一对应的。**
 
 #### 设置页中的配置
 
@@ -216,7 +216,7 @@ text
 ```
 保存后选中这个智能体，再告诉它：“我想做一个待办清单，先帮我把需求澄清清楚。”你可以持续回答问题、调整范围，这与子代理完成一次任务后返回结果的方式不同。
 
-![手动智能体对话示意](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/subagents_7.BxX2yAXL.png)
+![手动智能体对话示意](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/subagents_7.BxX2yAXL.png)
 
 ## 常见问题
 
@@ -259,4 +259,4 @@ text
 | `enabledAutoRun` | 不再生效；工具确认由会话权限和安全策略控制 |
 | `reasoningEffort`、`enableThinking` | 思考强度改为 `effort`；旧思考开关不再使用，以模型支持情况为准 |
 
-旧的 MCP 配置也不要直接照搬：设置页现在将已配置服务的访问范围写入 `tools`；文件中的 `mcpServers` 用于声明专属服务，是另一类能力。完整迁移说明见 [从 4\.x 升级到 5\.0](./../Getting-Started/Upgrade-5.0#破坏性变更二-自定义-agent-配置)。
+旧的 MCP 配置也不要直接照搬：设置页现在将已配置服务的访问范围写入 `tools`；文件中的 `mcpServers` 用于声明专属服务，是另一类能力。完整迁移说明见 [从 4\.x 版本升级到 5\.0 版本](./../Getting-Started/Upgrade-5.0)。

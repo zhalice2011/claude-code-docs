@@ -2,7 +2,7 @@
 
 连接腾讯云能力，一键交付到目标环境。
 
-CodeBuddy 提供多种部署入口，帮助你将项目从开发预览、团队联调逐步交付到线上环境。你可以根据项目交付物形态（静态站点、服务端应用、Serverless 应用等）选择合适的部署方式。所有入口均支持在 CodeBuddy 内完成连接、配置与发布流程，减少重复配置成本。
+WorkBuddy Code 提供多种部署入口，帮助你将项目从开发预览、团队联调逐步交付到线上环境。你可以根据项目交付物形态（静态站点、服务端应用、Serverless 应用等）选择合适的部署方式。所有入口均支持在 WorkBuddy Code 内完成连接、配置与发布流程，减少重复配置成本。
 
 ### 快速选择
 
@@ -50,9 +50,9 @@ CodeBuddy 提供多种部署入口，帮助你将项目从开发预览、团队�
 - 如果你的项目是**纯前端静态资源**（HTML/CSS/JS），推荐使用 **EdgeOne Pages**
 - 如果你的项目已集成 **CloudBase 数据库/认证**，或需要前后端一体化能力，推荐使用 **CloudBase**
 - 如果你需要**快速展示给他人**，且不需要长期访问，使用 **Cloud Studio** 进行临时预览
-- 如果你需要**完整的服务器控制权**，或需要运行非静态的后端服务，选择 **Tencent Lighthouse** 或询问Codebuddy，获取智能建议
+- 如果你需要**完整的服务器控制权**，或需要运行非静态的后端服务，选择 **Tencent Lighthouse** 或询问WorkBuddy Code，获取智能建议
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/Pasted%20image%2020260112214445.COmaxnFm.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/Pasted%20image%2020260112214445.COmaxnFm.png)
 
 你也可以根据团队习惯与项目实际情况选择合适的部署方式。
 
@@ -64,7 +64,7 @@ Cloud Studio 提供一键部署能力，可将应用快速发布至云端沙箱�
 
 1. 点击 Cloud Studio 触发 Deploy
 
-![alt text](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/Pasted%20image%2020260112195109.CSoNupAo.png)
+![alt text](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/Pasted%20image%2020260112195109.CSoNupAo.png)
 
 2. Agent 会先扫描整个代码库，分析项目类型，选择使用 Cloud Studio 沙盒环境进行部署
 
@@ -72,7 +72,7 @@ Cloud Studio 提供一键部署能力，可将应用快速发布至云端沙箱�
 
 部署成功后，最终生成一个 **可公开访问的临时地址**。
 
-![](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/Clipboard_Screenshot_1768219139.D0XH-Qqy.png)
+![](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/Clipboard_Screenshot_1768219139.D0XH-Qqy.png)
 
 ### EdgeOne Pages
 
@@ -86,11 +86,11 @@ EdgeOne Pages 是高效的生产级站点部署平台，能快速构建并发布
 
 部署流程
 
-![](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/Pasted%20image%2020260112200314.B_OGRUw1.png)
+![](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/Pasted%20image%2020260112200314.B_OGRUw1.png)
 
-![](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/Pasted%20image%2020260112200334.DJjl4liZ.png)
+![](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/Pasted%20image%2020260112200334.DJjl4liZ.png)
 
-![](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/Pasted%20image%2020260112200423.Du6SdFcP.png)![](https://download.codebuddy.cn/web/docs/a1e1d2000cc62308f949ade013a018dd6f9bede4/docs/static/Pasted%20image%2020260112200451.DseYtYTe.png)
+![](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/Pasted%20image%2020260112200423.Du6SdFcP.png)![](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/Pasted%20image%2020260112200451.DseYtYTe.png)
 
 ### 常见问题
 
