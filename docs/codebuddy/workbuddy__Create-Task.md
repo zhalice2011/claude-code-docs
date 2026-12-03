@@ -14,15 +14,15 @@ WorkBuddy 的核心优势是理解自然语言。您只需用一句话描述需�
 
 ## 使用提示词模板
 
-创建任务页按场景（日常办公、代码开发、设计创意）提供了一组提示词模板，帮助您快速组织需求。
+WorkBuddy 首页按办公场景（创作文档、分析数据、代码开发、设计创意、生图生视频等）提供了一组推荐提示词，帮助您快速组织需求。
 
 将鼠标悬停在模板上（或用键盘聚焦模板按钮），输入框会即时显示该模板的**灰色预览文案**，方便先看清模板内容再决定是否使用：
 
 - 输入框已有文字时，预览接在已有内容末尾，黑色原文保持不变。
-- 切换悬停的模板，预览会随之更新；移开鼠标、失去焦点或切换场景后，预览自动清除。
+- 切换悬停的模板，预览会随之更新；移开鼠标、失去焦点或切换场景胶囊后，预览自动清除。
 - 灰字仅供预览，不会进入草稿、撤销记录，也不会被发送；确认合适后点击模板，才会把内容真正填入输入框。
 
-![悬停模板时输入框显示灰色预览文案](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/createtask-template-preview.tNJnCxJ-.png)
+![悬停推荐提示词时输入框显示灰色预览文案](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/createtask-template-preview-5110.vZ0OoTEg.png)
 
 TIP
 
@@ -63,7 +63,7 @@ TIP
 3. 右侧结果区会根据任务类型展示产物、全部文件、变更和预览等结果
 4. 您可以继续补充消息，或同时创建其他任务并行推进
 
-![任务创建成功后的界面](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/createtask-1.CJulLJlb.png)
+![任务创建成功后的界面](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/createtask-1.CJulLJlb.png)
 
 ## 声明
 

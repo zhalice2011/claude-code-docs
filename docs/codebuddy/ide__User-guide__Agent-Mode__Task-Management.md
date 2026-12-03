@@ -13,7 +13,7 @@
 
 侧栏宽度可拖动或用方向键调整，双击分隔线恢复默认宽度。
 
-![任务列表](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/task-list-overview._PUSkcoK.png)
+![任务列表](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/task-list-overview._PUSkcoK.png)
 
 ## 筛选、分组与排序
 

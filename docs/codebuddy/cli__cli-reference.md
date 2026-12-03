@@ -115,6 +115,7 @@ codebuddy project purge --all --dry-run
 | `--brief` | 启用 `SendUserMessage` 工具，让 Agent 通过该工具向用户发送消息（也可用环境变量 `CODEBUDDY_BRIEF` 激活）；未开启时该工具不可见 | `codebuddy --brief "帮我实现登录页面"` |
 | `--max-turns` | 限制非交互模式下的代理轮次数 | `codebuddy -p --max-turns 3 "查询"` |
 | `--model` | 使用别名设置当前会话的模型，如最新模型的别名（`sonnet` 或 `opus`）或模型全名 | `codebuddy --model gpt-5` |
+| `--context-window` | 设置上下文窗口预算上限（按远端模型上限封顶，下限 `32K`）。支持精确整数（如 `400000`、`131072`）、`k`/`m` 简写（`400k`、`1m`）、`max`（远端上限）或 `auto`/`default`（远端默认）。与 `--model` 同时使用时仅绑定到该模型、切换其他模型不受影响；单独使用时作为本次进程默认 | `codebuddy --model your-model --context-window 400k` |
 | `--autocompact` | 设置自动压缩窗口大小：`auto` 跟随模型窗口，或 token 数（如 `400000`、`400k`、`1m`，clamp 到 100k\-1M） | `codebuddy --autocompact 400k` |
 | `--text-to-image-model` | 设置文生图功能使用的模型 ID | `codebuddy --text-to-image-model your-image-model` |
 | `--image-to-image-model` | 设置图生图功能使用的模型 ID | `codebuddy --image-to-image-model your-edit-model` |

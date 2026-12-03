@@ -22,12 +22,13 @@ WorkBuddy Code CLI 支持斜杠命令，允许您在聊天中执行特殊操作�
 | `/btw` | `[question]` | ✅ 支持 | 打开独立侧问浮层；每次 `/btw <question>` 都从主会话 fork，侧问记录单独保留并支持连续追问（浮层内按 `i` 进入输入，`Tab` 返回浏览）、最近 5 条浏览、`c` 复制、`x` 清空、`f` 升级为带工具的后台任务，主会话不被写入或打断。 |
 | `/compact` | `[摘要指令]` | ✅ 支持 | 压缩当前上下文，默认先做工程压缩；摘要指令仅在需要模型生成摘要时生效。 |
 | `/config` | `[list | get | set]` | ✅ 支持 | 查看或修改本地配置。不带参数时打开交互式面板，`list` 列出当前设置，`get <key>` 读取设置，`set <key> <value>` 修改设置。 |
-| `/context` | `[all]` | ✅ 支持 | 计算当前会话的上下文 token 分布。默认折叠 Memory / Skills / Agents 明细，`/context all` 展开。 |
+| `/context` | `[all]` | ✅ 支持 | 计算当前会话的上下文 token 分布（基于当前会话实际模型与生效上下文预算）。默认折叠 Memory / Skills / Agents 明细，`/context all` 展开。 |
+| `/context-window` | `[tokens | max | default | status] [--session | --global]` | ✅ 支持 | 查看或配置上下文窗口预算上限（下限 `32K`，上限严格受远端模型限制）。无参数在 TUI 中打开交互式面板（支持预设档位、直接键入数字或选 `Custom...` 自定义精确 token 数如 `400000` / `131072` / `400k`，`Tab` 切换 Global/Session）；带参数可直接设置并默认记住当前模型偏好，加 `--session` 仅当前会话生效，加 `--global` 写全局默认（切模型时按上限自动封顶）。 |
 | `/cost` |  | ✅ 支持 | 显示会话的成本和 Token 使用情况。 |
 | `/init` |  | ✅ 支持 | 初始化一个新的 WorkBuddy Code 存储库。 |
 | `/mcp` |  | ✅ 支持 | 管理 MCP 连接。 |
 | `/memory` |  | ✅ 支持 | 管理长期记忆 |
-| `/model` | `[list | model-name]` | ✅ 支持 | 切换或查看主模型。不带参数时打开交互式界面。`list` 列出可用模型，带模型名称参数时直接切换主模型；运行中会拒绝切换。上下文超过目标模型窗口时会先执行标准 `/compact`，压缩后仍无法适配时才拒绝切换。 |
+| `/model` | `[list | model-name]` | ✅ 支持 | 切换或查看主模型。不带参数时打开交互式界面（高亮行支持 `←/→` 调节思考强度、`Space` 循环切换多档模型的上下文窗口档位、`Tab` 切换 Global/Session 作用域、`Enter` 一步应用）。`list` 列出可用模型，带模型名称参数时直接切换主模型。 |
 | `/model:lite` | `[list | model-id]` | ✅ 支持 | 切换或查看 `lite` 场景变体（Explore 等轻量子任务使用）的生效模型、来源。不带参数时打开交互式选择界面（含 Global / Project 设置），`list` 列出可用模型，带模型 ID 参数时直接切换。 |
 | `/model:reasoning` | `[list | model-id]` | ✅ 支持 | 切换或查看 `reasoning` 场景变体（复杂分析任务使用）的生效模型、来源。不带参数时打开交互式选择界面（含 Global / Project 设置），`list` 列出可用模型，带模型 ID 参数时直接切换。 |
 | `/agent-mode` | `[list | cli | ptc | minimal | create]` | ✅ 支持 | 仅空白会话可切换主 Agent 模式（标准 / PTC / 极简 / 创造，或带 `mainAgent: true` 的自定义智能体）。无参数打开选择面板，`list` 列出选项，带模式名直接切换。选择写入 `lastUsed`，下次启动沿用；交互 TUI 在没有任何选择记录时默认 PTC。对话一旦开始即锁定：再执行 `/agent-mode` 只说明无法切换，需 `/clear` 新开会话。WorkBuddy 不受影响。 |

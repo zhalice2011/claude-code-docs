@@ -2,7 +2,7 @@
 
 ## 概述
 
-独立文件浏览器是 WorkBuddy 提供的**独立文件窗口**：一个窗口就能打开本机的文件，支持多开文件、用标签页快速切换；窗口右侧内置 AI 对话栏，支持「**人机双写**」——一边看文件，一边让 AI 帮你总结、改写、润色。
+独立文件浏览器是 WorkBuddy 提供的**独立文件窗口**：一个窗口既能打开本机的文件，也能打开资料库里的文档、空间与首页，支持多开文件、用标签页快速切换；窗口右侧内置 AI 对话栏，支持「**人机双写**」——一边看文件，一边让 AI 帮你总结、改写、润色。
 
 它让 WorkBuddy 成为本地文件的「打开方式」：在系统里双击文件，或用右键「打开方式」选择 WorkBuddy，即可进入独立文件窗口。
 
@@ -10,7 +10,7 @@
 
 | 对比项 | WorkBuddy 独立文件浏览器 |
 | --- | --- |
-| 覆盖格式 | 一个窗口打开 Word / Excel / PPT / PDF / Markdown / HTML / 图片 / 音频 / TXT，不用来回切应用 |
+| 覆盖格式 | 一个窗口打开 Word / Excel / PPT / PDF / Markdown / HTML / 图片 / 音频 / TXT / 脑图（xmind），不用来回切应用 |
 | AI 能力 | 支持 WorkBuddy 原生能力；Word、Excel、PPT、Markdown、HTML 均支持人机双写，边看边改 |
 | Markdown | 可视化查看和编辑，所见即所得；支持 md 语法写作。 |
 
@@ -21,6 +21,8 @@
 | 从系统打开 | 把 WorkBuddy 设为该类型文件的默认打开方式后，在访达（macOS）/ 文件资源管理器（Windows）中**双击**文件；或**右键 → 打开方式 → WorkBuddy** |  |
 | 窗口顶部 **\+** | 新建文件（文档 / 表格 / 幻灯片 / Markdown）、打开文件、查看并打开最近使用的文件 |  |
 
+也可以把本机文件**直接拖进**独立文件窗口：既能打开成新标签，也能把图片插进正在编辑的文档，详见[把文件拖进窗口](#把文件拖进窗口)。
+
 **暂不支持的类型不会出现入口**：右键菜单里没有 WorkBuddy，双击时也不会用 WorkBuddy 打开，请改用其他应用。
 
 窗口会**复用**，不会越开越多：从本地双击打开的文件会加入**当前激活的**文件窗口，作为新标签；关闭窗口的**最后一个标签**即关闭整个窗口。
@@ -29,22 +31,50 @@
 
 独立文件浏览器有自己的程序图标。
 
-![程序坞里并排的两个图标：左边是 WorkBuddy 主程序，右边是 WorkBuddy 文件浏览器](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/file-browser-dock-icons.B8XTJP-y.png)
+![程序坞里并排的两个图标：左边是 WorkBuddy 主程序，右边是 WorkBuddy 文件浏览器](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/file-browser-dock-icons.B8XTJP-y.png)
 
 - 只看文件、不回到主窗口时，可以只操作独立文件浏览器，和WorkBuddy主程序互不影响；
 - 关闭文件窗口不会退出 WorkBuddy 主程序，反之亦然。
+
+### 打开资料库
+
+**从哪里打开**：在频道消息或 Buddy 任务里点击资料库链接，资料库内容会直接在独立文件窗口中打开，和本地文件一样占一个标签页，不用再跳到浏览器；本地文件上传到资料库后，点上传成功提示里的**去查看**，或文档工具栏的**查看在线版本**，也能打开在线版本。
+
+![在会话消息里点击资料库文件卡片，即可用独立文件窗口打开](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/file-browser-library-chat-link.BoOQVxTU.png)
+
+**打开后的样子**：资料库带着你的登录态显示在独立文件窗口里，不用重新登录。点开**文档链接**时，侧边栏默认收起，把空间留给正文；点开**空间或资料库首页**时，侧边栏默认展开，方便继续浏览其他内容。
+
+![资料库文档在独立文件窗口中打开：左侧栏可展开，多个文档以标签页切换](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/file-browser-library-opened.DDSPUnpF.png)
+
+**上传后打开**：本地文件上传到资料库成功后，会自动用**新标签页**打开资料库版本，并聚焦到这个标签页；产物栏和独立文件窗口都支持。如果这篇文档已经打开过，会直接切回已有标签，不会重复打开。
+
+![上传成功后，提示里的「去查看」会打开在线版本](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/file-browser-library-upload-view.B_euwEJa.png)
 
 ## 多标签
 
 一个窗口可以同时打开多个文件，每个文件就是一个标签：
 
 - 标签上显示**文件类型图标 \+ 文件名**（过长会省略）；
-- 点击标签切换文件，按住标签拖动可以调整顺序；
+- 点击标签切换文件；在标签栏内按住标签左右拖动可以调整顺序；**把标签拖出标签栏**则会成为一个独立窗口，详见[把标签拖出成独立窗口](#把标签拖出成独立窗口)；
 - 在标签上右键：**复制路径**、**打开文件位置**、**关闭**、**关闭右侧标签页**、**关闭其他标签页**，或把该文件**在新窗口打开**；
 - 快捷键 `Ctrl / Cmd + W` 关闭当前标签，其他快捷键见[快捷键](#快捷键)；
 - 点击标签右侧的 **\+**：可以新建文件、打开文件，也会展示**最近打开**的文件列表。
 
-![同一个窗口打开多个文件，标签可切换、拖动排序](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/file-browser-tabs.C2jOva1C.png)
+![同一个窗口打开多个文件，标签可切换、拖动排序](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/file-browser-tabs.C2jOva1C.png)
+
+### 把标签拖出成独立窗口
+
+按住标签往标签栏外拖，这个文件就会单独成为一个**独立文件浏览器窗口**：松手在空白处，新窗口停在松手的位置；拖到另一个已经打开的文件浏览器窗口的标签栏上松手，则并入那个窗口，成为它的一个标签。原窗口如果没有标签了，会自动关闭。窗口里只剩一个标签时，拖的是整个窗口，松在空白处窗口停在原地，拖到别的标签栏才会并入。
+
+在标签上右键选择**在新窗口打开**，也能把当前文件移到独立窗口。主界面右侧栏里正在预览的文件标签，同样可以拖出来或右键**在新窗口中打开**；移过去之后，右侧栏里对应的标签会关闭，同一个文件只会在一个窗口里编辑。对话里的产物卡片也可以点**在独立窗口打开**。
+
+![在标签上右键选择「在新窗口打开」，把当前文件移到独立窗口](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/file-browser-tab-new-window-menu.D02kXA9w.png)
+
+拖出和并入都不会重新加载内容：正在看的位置、还没保存的修改、音视频播放进度，以及右侧已经展开的对话和聊天记录都会接着用。如果这个文件已经在某个独立文件窗口打开，不会重复打开，只会切回那个标签。
+
+说明
+
+内置浏览器的网页标签，以及独立文件浏览器不支持的类型（如文件夹、压缩包），不能拖出，也没有「在新窗口中打开」。
 
 ## 快捷键
 
@@ -89,11 +119,11 @@
 
 窗口右侧的 AI 对话栏**默认收起**——打开文件时先保证你安静看文档；点右上角的「**和 WorkBuddy 对话**」按钮即可展开。在对话框收起状态下使用「**AI 编辑**」，也会自动展开侧边栏。AI 对话面板与正文之间的分隔条可拖拽，自由调整宽度。
 
-![默认收起状态，点右上角「和 WorkBuddy 对话」按钮展开](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/file-browser-ai-collapsed.CuOnjPrT.png)
+![默认收起状态，点右上角「和 WorkBuddy 对话」按钮展开](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/file-browser-ai-collapsed.CuOnjPrT.png)
 
 **AI 能帮你做什么：**围绕当前打开的这个文件工作——总结要点、改写润色、续写补充、按要求调整内容等。你可以选中正文内容**引用后再提问**，AI 会精准修改对应位置，并把结果落到文档里，详见[人机双写](./Knowledge-Base/Cowriting)。
 
-![展开 AI 对话栏，围绕当前文件提问和修改](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/file-browser-ai-expanded.CqOD3CAx.png)
+![展开 AI 对话栏，围绕当前文件提问和修改](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/file-browser-ai-expanded.CqOD3CAx.png)
 
 **对话与文件的关系：**
 
@@ -115,7 +145,7 @@
 
 各入口的功能说明见[系统设置 → 打开设置面板](./Setting#一、打开设置面板)。
 
-![账号面板：入口与主窗口内一致](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/file-browser-account.DxlmhTAN.png)
+![账号面板：入口与主窗口内一致](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/file-browser-account.DxlmhTAN.png)
 
 ### 不登录能用吗
 
@@ -123,13 +153,13 @@
 - **Office 文档（Word / Excel / PPT）编辑需要登录**；
 - **Markdown 不登录也能看、能编辑**。
 
-![未登录：只读预览提示，不展示编辑工具栏](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/file-browser-not-logged-in.WZ0uRyqO.png)
+![未登录：只读预览提示，不展示编辑工具栏](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/file-browser-not-logged-in.WZ0uRyqO.png)
 
 ## 编辑与保存
 
 文件打开后可直接查看和编辑，顶部工具栏会**按文件类型**提供不同功能。
 
-![工具栏按文件类型提供不同功能，底部显示当前页码与字数](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/file-browser-editor.sC_13NR4.png)
+![工具栏按文件类型提供不同功能，底部显示当前页码与字数](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/file-browser-editor.sC_13NR4.png)
 
 **各文件类型的保存方式：**
 
@@ -140,6 +170,22 @@
 | HTML | 点**编辑**进入编辑状态，可直接编辑或通过 AI 对话人机双写；改完点**退出编辑**，文件自动保存 |
 
 有未保存改动时关闭标签或窗口，会先弹出提示（可选保存或**不保存**），避免误关导致内容丢失。
+
+### 把文件拖进窗口
+
+把本机文件拖进独立文件窗口，系统会按文件类型和松手位置自动处理：
+
+| 想要的结果 | 怎么拖 | 说明 |
+| --- | --- | --- |
+| 打开为新标签 | 把支持格式的文件拖进窗口（标签栏、标题栏或正文区） | 不支持的格式不会打开；想把图片打开为新标签时，请拖到标签栏、标题栏或非文档编辑区 |
+| 插入当前文档 | 把图片拖到 Word、Excel、PPT 正文区 | 支持一次拖入多张；Markdown 正文区暂不支持拖入插图 |
+| 发给 AI 对话 | 把任意文件拖到右侧 AI 对话栏 | 作为附件插入对话，不限格式，也不受单次 10 个文件上限限制 |
+
+一次最多拖入 10 个文件，超过会提示“一次最多仅能打开10个文件。”
+
+说明
+
+只能拖入本机文件。从网页、云端空间里直接拖出来的文件没有本地路径
 
 ### 常见问题
 
@@ -157,7 +203,7 @@
 - **上传**：点上传可选择上传渠道（资料库、腾讯文档、ima 知识库、乐享知识库等）；
 - **更多（…）**：提供**打开文件夹**与**另存为**等功能，后续还会支持更多。
 
-![分享：文件会自动上传到资料库，并提供在线版本与访问权限设置](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/file-browser-share.WgtvHc8Q.png)
+![分享：文件会自动上传到资料库，并提供在线版本与访问权限设置](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/file-browser-share.WgtvHc8Q.png)
 
 ## 注意事项与重点提示
 

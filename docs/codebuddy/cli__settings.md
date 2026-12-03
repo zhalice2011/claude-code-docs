@@ -66,7 +66,7 @@ json
 | `apiKeyHelper` | 自定义脚本，在 `/bin/sh` 中执行，生成认证值。此值将作为模型请求的 `X-Api-Key` 和 `Authorization: Bearer` 头发送 | `/bin/generate_temp_api_key.sh` |
 | `textToImageModel` | 文生图功能使用的模型 ID | `"your-image-model"` |
 | `imageToImageModel` | 图生图功能使用的模型 ID | `"your-edit-model"` |
-| `cleanupPeriodDays` | 根据最后活动日期本地保留聊天记录的时长(默认:30 天) | `20` |
+| `cleanupPeriodDays` | 本地数据保留天数(默认:30 天)。后台自动清理按它回收日志、traces 等辅助数据，不删除聊天记录；聊天记录需执行 `codebuddy cleanup` 手动清理 | `20` |
 | `env` | 应用于每个会话的环境变量 | `{"FOO": "bar"}` |
 | `includeCoAuthoredBy` | 是否在 git 提交和拉取请求中包含 `co-authored-by CodeBuddy` 署名(默认:`true`） | `false` |
 | `permissions` | 权限配置，见下表 |  |
@@ -89,6 +89,8 @@ json
 | `disabledMcpjsonServers` | 从 `.mcp.json` 文件拒绝的特定 MCP 服务器列表 | `["filesystem"]` |
 | `autoCompactEnabled` | 开启自动压缩功能 | `true` |
 | `autoCompactWindow` | 自动压缩计算的上下文窗口基准值（token），触发点 \= `min(该值, 模型有效预算) × 阈值`；留空跟随模型窗口，clamp 到 \[100k, 1M] 且不超过模型实际窗口。环境变量 `CODEBUDDY_AUTO_COMPACT_WINDOW` 优先级更高 | `200000` |
+| `contextWindow` | 上下文窗口预算上限（token）。支持精确正整数（如 `400000`、`131072`，下限 `32K`）、`k`/`m` 简写（如 `"400k"`、`"1m"`）、`"max"`（使用模型远端上限）或 `"default"`（恢复远端默认档）。运行时以远端上限（`max(supportedLengths)` 或物理 `maxInputTokens`）封顶；与 `autoCompactWindow`（仅收窄压缩触发点）不同，本项同时决定压缩上限与用量分母。优先级：会话覆盖 \> `--context-window`/CLI \> `CODEBUDDY_CONTEXT_WINDOW` \> `PROJECT_LOCAL` \> `PROJECT` \> `USER` \> 远端默认（同作用域内 `modelContextWindows[modelId]` 优先于 `contextWindow`）。外部 ACP 宿主（如 WorkBuddy）不受本地 CLI 设置影响 | `1000000` |
+| `modelContextWindows` | 按模型 ID 维度的上下文窗口预算映射，取值同 `contextWindow`（跨作用域按模型 key 合并）。用于在同作用域内为不同模型分别指定预算，例如给长上下文主力模型设为 `1000000`、给高计费模型保留 `300000` | `{"flagship-model": 1000000, "daily-model": 400000}` |
 | `autoUpdates` | 自动更新设置 | `false` |
 | `daemon.preventSleep` | 防止系统自动休眠，默认 `true`，允许屏幕正常熄灭。Web UI「全局设置 → 高级」开关运行中即时生效；关闭后按系统设置休眠，唤醒检测和自动重连仍保留。仅用户级配置；环境变量 `CODEBUDDY_DAEMON_ALLOW_SLEEP=1/true` 优先强制允许休眠 | `{"preventSleep": false}` |
 | `daemon.autoRestartOnUpdate` | daemon 自动安装新版本（或检测到磁盘上的 CLI 已被升级）后，是否在空闲时自动重启到新版本（默认 `true`）。关闭时保持待重启，可在 Web UI / Desktop 中手动重启；环境变量 `CODEBUDDY_DAEMON_AUTO_RESTART_DISABLED=1` 强制关闭。状态见 `GET /api/v1/info` 的 `autoUpdate`，立即检查用 `POST /api/v1/update/check` | `{"autoRestartOnUpdate": false}` |
@@ -704,7 +706,7 @@ codebuddy config set -g includeCoAuthoredBy false
 ```
 ## 本地数据清理命令
 
-使用 `codebuddy cleanup` 手动清理过期的本地数据。默认按本地聊天记录保留天数清理；未配置时保留 30 天。
+使用 `codebuddy cleanup` 手动清理过期的本地数据。默认按 `cleanupPeriodDays` 清理；未配置时保留 30 天。后台自动清理不会删除聊天记录，过期的聊天记录只能通过此命令清理。
 
 会清理的内容包括：过期会话记录、会话生成文件、traces、logs、diagnostics 和 cache。
 

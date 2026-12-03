@@ -150,6 +150,7 @@ export CODEBUDDY_IS_SANDBOX=1 && cbc -y
 | 环境变量 | 说明 |
 | --- | --- |
 | `CODEBUDDY_AUTOCOMPACT_PCT_OVERRIDE` | 设置自动压缩触发的上下文容量百分比（1\-100）。默认由产品配置决定（通常 70\-92%）。使用更低的值（如 `50`）来更早压缩 |
+| `CODEBUDDY_CONTEXT_WINDOW` | 设置上下文窗口预算上限（token）。支持精确正整数（如 `400000`、`131072`，下限 `32K`）、`k`/`m` 简写（如 `400k`、`1m`）、`max`（使用当前模型远端上限）或 `auto`/`default`（恢复远端默认档）。运行时严格按当前模型远端上限（`max(supportedLengths)` 或物理 `maxInputTokens`）封顶。优先级低于会话覆盖与 `--context-window`/CLI 参数，高于磁盘 `settings.json` 中的 `contextWindow` / `modelContextWindows` |
 | `CODEBUDDY_AUTO_COMPACT_WINDOW` | 自动压缩计算的上下文窗口基准值（token）。触发点 \= `min(该值, 模型有效预算) × 阈值`，clamp 到 \[100k, 1M] 且不超过模型实际窗口。优先级高于 settings 项 `autoCompactWindow`（env \> settings）。留空跟随模型窗口 |
 | `CODEBUDDY_PRE_MESSAGE_COMPACT` | 强制控制 pre\-message 压缩开关。`true`/`1` 启用，`false`/`0` 禁用。优先级高于产品配置的 `enablePreMessageCompact` 和 `ContextSummaryAgent` 开关 |
 | `CODEBUDDY_PRE_MESSAGE_COMPACT_PCT` | 设置用户发消息前预检压缩的上下文容量百分比（1\-100）。默认 10%。当上下文超过此阈值时，在处理用户新消息前自动压缩 |

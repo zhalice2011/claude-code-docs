@@ -96,6 +96,7 @@ CODEBUDDY_TUI_LANGUAGE=en cbc
 | `supportsToolCall` | boolean | \- | 是否支持工具调用 |
 | `supportsImages` | boolean | \- | 是否支持图片输入 |
 | `supportsReasoning` | boolean | \- | 是否支持推理模式 |
+| `provider` | string | \- | 显式选择服务协议。`tencent-aihub` 使用 Hy Chat Completions 默认映射，不依赖模型名称或请求域名 |
 | `relatedModels` | object | \- | 关联模型配置，指定在不同场景（`lite`/`reasoning`/`vision`/`longContext`/`subagent`）下使用哪个模型 id。详见[配置关联模型](#配置关联模型) |
 
 **重要说明：**
@@ -103,6 +104,38 @@ CODEBUDDY_TUI_LANGUAGE=en cbc
 - 目前仅支持 OpenAI 接口格式的 API
 - `url` 字段必须是接口完整路径,一般以 `/chat/completions` 结尾
 - 例如: `https://api.openai.com/v1/chat/completions` 或 `http://localhost:11434/v1/chat/completions`
+
+### tencent\-aihub 协议预设
+
+接入点使用 Hy Chat Completions 协议时，可以通过 `provider: "tencent-aihub"` 显式选择字段映射。本地代理地址和自定义模型 ID 不需要包含厂商特征：
+
+json
+```
+{
+  "models": [{
+    "id": "wb011",
+    "name": "wb011",
+    "vendor": "local",
+    "provider": "tencent-aihub",
+    "url": "http://127.0.0.1:18466/v1/chat/completions",
+    "apiKey": "${AIHUB_API_KEY}",
+    "supportsToolCall": true,
+    "maxInputTokens": 32000,
+    "maxOutputTokens": 4096
+  }]
+}
+```
+该预设只提供协议与思考默认能力，不改变 `id`、`url` 或用户配置的输入输出预算：
+
+- 关闭思考和标题请求中的 `none` 转为 `reasoning_effort: "no_think"`；开启时只支持 `high`，其他开启档位收敛到 `high`。
+- 自动补齐未配置的 `supportsReasoning` 和思考档位；已有能力声明仍然优先。
+- 历史 assistant 消息中已有的思考回传到 `reasoning_content`，没有思考的消息不添加占位符。
+- 输出预算使用 `max_completion_tokens`；`preserved_thinking` 等显式请求选项保留，默认不强制开启。
+- 不根据同名模型继承其他厂商的思考、温度、图片或上下文能力；未配置该 provider 的模型行为不变。
+
+优先级为用户显式 `compat` / `thinkingLevelMap` \> 同 provider 的专属模型规则 \> Hy 默认映射。目前未内置专属模型或 URL 例外；后续添加的例外必须限定在该 provider 下，不能把其他厂商的同名条目当作例外。
+
+此预设仅适用于 Chat Completions，不用于 `openai-responses`。接入点必须实际接受 Hy 协议；`provider` 不会把任意 OpenAI 接口转换成 Hy 服务，也不代替服务端的模型路由。
 
 ### 安全配置：使用环境变量引用
 

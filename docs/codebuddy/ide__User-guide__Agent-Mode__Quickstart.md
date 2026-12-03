@@ -44,7 +44,7 @@ WorkBuddy Code Agents 是 WorkBuddy Code IDE 中的 Agents 模式，面向智能
 3. 也可以在 IDE 首页点击工作模式卡片底部的 **开始工作** 按钮进入智能体模式。
 4. 如果您尚未登录，系统会显示登录引导页面。点击登录按钮完成登录。
 
-![进入智能体模式的两个入口](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/open-agents-entry.BF7-YO-p.png)
+![进入智能体模式的两个入口](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/open-agents-entry.BF7-YO-p.png)
 
 ## 发起您的第一个任务
 
@@ -56,7 +56,7 @@ WorkBuddy Code Agents 是 WorkBuddy Code IDE 中的 Agents 模式，面向智能
 6. 智能体会自动使用您当前 IDE 打开的项目和分支作为工作上下文，无需额外配置。
 7. 您可以继续新建其他任务，让多个智能体任务并行推进，并在侧边栏中随时切换查看。
 
-![新建任务页面示例](https://download.codebuddy.cn/web/docs/085d372e2d943276eabf56d62af6ff1fd2356b2f/docs/static/new-task-page.BbKreyp0.png)
+![新建任务页面示例](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/new-task-page.BbKreyp0.png)
 
 ---
 

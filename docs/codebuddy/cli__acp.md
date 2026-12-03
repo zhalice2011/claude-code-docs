@@ -59,6 +59,8 @@ json
 
 ## ACP 协议特性
 
+模型目录重建落定后，已连接的 ACP 会话会在模型选项、元数据或当前值实际变化时收到标准 `session/update` 通知（`sessionUpdate: "config_option_update"`），其中 `configOptions` 是完整快照，客户端应替换而不是增量合并。无需发送值不变的 `session/set_config_option` 来刷新列表。内置 WebUI 另保留 `model_update`。当前模型不可用时，服务端会同步下一次模型调用的合法选择；正在执行的请求不会改写，排队选择通过模型配置项的 `_meta["codebuddy.ai/pendingSelection"]` 标记。通过启动参数等显式指定、未列入模型目录的模型会保留为当前选项；只有已知目录成员被移除或禁用时才触发下线回退。
+
 ### 客户端轮次 ID
 
 客户端可以在 `session/prompt` 请求的 `_meta` 中提供本轮 `conversationRequestId`：
@@ -119,6 +121,7 @@ WorkBuddy Code CLI 通过 `getConfigOptions` / `setSessionConfigOption` 的 `con
 - **生效范围**：档位是会话级临时配置，进程内有效；切换会话时保持，重启进程后回落模型默认档。
 - **分母联动**：选择档位后，上下文环（`usage_update.size`）与压缩阈值均按该档位计算。
 - **subagent 继承**：主 Agent 切换档位后，新建/唤醒的 subagent（含 Agent Team 成员）会自动继承主会话当前的显式档位选择；主会话没有显式档位时 subagent 回落自身模型的默认档，不会继承主会话按其模型算出的有效预算。若继承到的档位不属于 subagent 实际模型支持的档位集合，会按模型默认/最小合法档位 fail\-closed（\#133811）。
+- **与 CLI 本地配置隔离**：外部 ACP 宿主（如 WorkBuddy / 云端沙箱）不读取本机 CLI 的 `settings.json`（`contextWindow` / `modelContextWindows`）与 `CODEBUDDY_CONTEXT_WINDOW`，严格以 ACP 显式下发与远端模型默认档为准；CLI 自带 Web UI（`webUiAcp`）则与 CLI 配置保持同步。
 
 ### Agent Teams 协议扩展
 
