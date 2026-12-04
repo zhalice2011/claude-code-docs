@@ -1,5 +1,21 @@
 # WorkBuddy 更新日志
 
+## 5\.12\.3 版本发布 🚀（2026\-12\-04）
+
+- 修复升级后首次点击桌面快捷方式反复弹出「无法安全启动」、需多次重试才能打开的问题
+- 修复 macOS 更新重启后仍停留在旧版本、任务进行中升级后重启失败，以及未安装在「应用程序」目录时升级失败的问题
+- 修复将数据目录迁移到其他磁盘或 iCloud 后，资料库提示网络异常、无法正常打开的问题
+- 修复离线或网络异常时发送消息提示「请求参数无效」、无法继续对话的问题
+- 修复部分历史会话发送消息失败、提示「服务出错了，请稍后重试」且任务中断的问题
+- 修复重新打开含专家团的历史会话时任务意外中断、提示需恢复会话的问题
+- 修复单条消息包含多张图片或内容较长时任务意外提前结束的问题
+- 修复任务异常中止或历史会话恢复失败时误显示「用户已取消」、看不到真实失败原因的问题
+- 修复生成文件后首轮回复不显示产物卡片、需再次追问或预览才能看到文件的问题
+- 修复部分插件工具调用失败、依赖插件的任务无法继续，以及企业微信插件关闭「自动触发」后在会话中引用不可用的问题
+- 修复 MCP 应用发送带文件链接的消息失败、历史消息无法回放的问题
+- 修复命令确认弹窗不显示将要执行的命令、确认后才出现在对话中的问题
+- 修复后台任务运行期间切换权限模式后，下一轮任务无法继续的问题
+
 ## 5\.12\.2 版本发布 🚀（2026\-11\-30）\[灰度中]
 
 - 修复 Windows 升级后偶发界面持续白屏的问题
@@ -1687,7 +1703,7 @@
 
 安装 Skill 前自动进行安全扫描，检测潜在的恶意脚本和风险行为，保障你的数据安全。
 
-![alt text](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/Clipboard_Screenshot_1774893494.Dz_C4lR-.png)
+![alt text](https://download.codebuddy.cn/web/docs/ec2c071887d0ba1d80caf4297b789da66ec305af/docs/static/Clipboard_Screenshot_1774893494.Dz_C4lR-.png)
 
 - 🆕 产物区整体交互与展示优化
 - 🆕 新增产物回传开关，可控制是否回传产物到云端
@@ -1707,7 +1723,7 @@
 
 支持 MCP 标准 OAuth 授权认证流程，连接第三方服务更安全便捷。
 
-![alt text](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/expert-center-473.CgggC1ig.png)
+![alt text](https://download.codebuddy.cn/web/docs/ec2c071887d0ba1d80caf4297b789da66ec305af/docs/static/expert-center-473.CgggC1ig.png)
 
 - 🆕 插件收入技能页面，连接器独立为菜单项，结构更清晰
 - 🆕 任务支持置顶/取消置顶
@@ -1743,7 +1759,7 @@
 
 专家中心新增排行榜功能，展示热门专家排行，帮助你快速发现最受欢迎的领域专家。
 
-![alt text](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/zhuanjia.BtS4ODCf.png)
+![alt text](https://download.codebuddy.cn/web/docs/ec2c071887d0ba1d80caf4297b789da66ec305af/docs/static/zhuanjia.BtS4ODCf.png)
 
 - 🆕 对话窗口内支持通过选择器快速切换专家
 - 🆕 本地任务支持归档
@@ -1763,7 +1779,7 @@
 
 支持在设置页通过可视化界面配置自定义模型（API Key、端点、参数等），无需手动编辑 JSON 文件。
 
-![alt text](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/custom-model.C4ubf5Jp.png)
+![alt text](https://download.codebuddy.cn/web/docs/ec2c071887d0ba1d80caf4297b789da66ec305af/docs/static/custom-model.C4ubf5Jp.png)
 
 - 🆕 产物支持分享链接并提供在线预览渲染
 - 🆕 自动化支持单次执行任务

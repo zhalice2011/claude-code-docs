@@ -16,7 +16,7 @@ WorkBuddy Code CLI 支持斜杠命令，允许您在聊天中执行特殊操作�
 | `/doctor` |  | ✅ 支持 | 检查 WorkBuddy Code CLI 的状态和环境。 |
 | `/status` |  | ✅ 支持 | 显示当前仓库和会话的状态。 |
 | `/add-dir` | `<path>` | ✅ 支持 | 添加工作目录。指定要添加的目录路径。 |
-| `/agents` |  | ✅ 支持 | 管理内置和自定义 AI 智能体；查看内置子代理的生效路由值及其来源，并将模型设置保存到 Global 或 Project 范围。具体场景模型可在 `/model` 中查看。 切换当前会话的主 Agent 模式请用 `/agent-mode`。 |
+| `/agents` |  | ✅ 支持 | 管理内置和自定义 AI 智能体；查看内置子代理的生效路由值及其来源，并将模型设置保存到 Global 或 Project 范围。具体场景模型可在 `/model` 中查看。 切换当前会话的工具策略请用 `/tool-mode`。 |
 | `/multitask` |  | ✅ 支持 | 开关 Multitask overlay（少动手、派 worker）。不改当前 Standard / PTC / Create。**极简模式不能开**，输入 `/multitask` 会提示先切到标准、PTC 或创造。再敲一次关掉 overlay。非空白会话可进；worker / 子会话 / `CODEBUDDY_CODE_DISABLE_BACKGROUND_TASKS` 拒绝。不写 `lastUsed`。ACP 宿主用 [`session/set_config_option`](./acp#multitask-协调器)（`configId=multitask`），不要给 `codebuddy --acp` 加 `--agent multitask`。 |
 | `/branch` | `[name]` | ✅ 支持 | 在当前对话位置创建分支，沿用主 Agent 模式、模型、输出风格和附加目录，并自动切换。关联的已结束子代理转录会独立复制；可选指定分支名称。 |
 | `/btw` | `[question]` | ✅ 支持 | 打开独立侧问浮层；每次 `/btw <question>` 都从主会话 fork，侧问记录单独保留并支持连续追问（浮层内按 `i` 进入输入，`Tab` 返回浏览）、最近 5 条浏览、`c` 复制、`x` 清空、`f` 升级为带工具的后台任务，主会话不被写入或打断。 |
@@ -31,7 +31,8 @@ WorkBuddy Code CLI 支持斜杠命令，允许您在聊天中执行特殊操作�
 | `/model` | `[list | model-name]` | ✅ 支持 | 切换或查看主模型。不带参数时打开交互式界面（高亮行支持 `←/→` 调节思考强度、`Space` 循环切换多档模型的上下文窗口档位、`Tab` 切换 Global/Session 作用域、`Enter` 一步应用）。`list` 列出可用模型，带模型名称参数时直接切换主模型。 |
 | `/model:lite` | `[list | model-id]` | ✅ 支持 | 切换或查看 `lite` 场景变体（Explore 等轻量子任务使用）的生效模型、来源。不带参数时打开交互式选择界面（含 Global / Project 设置），`list` 列出可用模型，带模型 ID 参数时直接切换。 |
 | `/model:reasoning` | `[list | model-id]` | ✅ 支持 | 切换或查看 `reasoning` 场景变体（复杂分析任务使用）的生效模型、来源。不带参数时打开交互式选择界面（含 Global / Project 设置），`list` 列出可用模型，带模型 ID 参数时直接切换。 |
-| `/agent-mode` | `[list | cli | ptc | minimal | create]` | ✅ 支持 | 仅空白会话可切换主 Agent 模式（标准 / PTC / 极简 / 创造，或带 `mainAgent: true` 的自定义智能体）。无参数打开选择面板，`list` 列出选项，带模式名直接切换。选择写入 `lastUsed`，下次启动沿用；交互 TUI 在没有任何选择记录时默认 PTC。对话一旦开始即锁定：再执行 `/agent-mode` 只说明无法切换，需 `/clear` 新开会话。WorkBuddy 不受影响。 |
+| `/tool-mode` | `[list | direct | ptc | minimal]` | ✅ 支持 | 会话空闲时切换工具策略。无参数打开 TUI 面板，自带 Web UI 则列出选项；list 查看当前模式及可选项，带模式名直接切换。不改变 Agent、模型或权限。 |
+| `/agent-mode` | `[list | direct | ptc | minimal]` | ✅ 支持 | 已弃用的兼容入口，请改用 /tool\-mode。旧 cli 参数仍映射到 direct。两条命令都不提供创造模式入口。 |
 | `/model:image-gen` | `[list | model-id]` | ✅ 支持 | 切换或查看生图模型（文生图与改图共用）。可选模型来自 miora\-media 当前账号可用列表。不带参数时打开交互式选择界面，`list` 列出可用模型，带模型 ID 参数时直接切换到指定模型。 |
 | `/model:video-gen` | `[list | model-id]` | ✅ 支持 | 切换或查看视频生成模型（文生视频与图生视频共用）。可选模型来自 miora\-media 当前账号可用列表。不带参数时打开交互式选择界面，`list` 列出可用模型，带模型 ID 参数时直接切换到指定模型。 |
 | `/permissions` |  | ✅ 支持 | 管理工具权限和工作区目录访问权限。 |

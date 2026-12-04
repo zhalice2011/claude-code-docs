@@ -13,7 +13,7 @@
 
 ## 三、核心功能
 
-![](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/image-37.BIl-xrRd.png)## 四、获取并安装腾讯文档相关能力
+![](https://download.codebuddy.cn/web/docs/ec2c071887d0ba1d80caf4297b789da66ec305af/docs/static/image-37.BIl-xrRd.png)## 四、获取并安装腾讯文档相关能力
 
 ### 在连接器中配置腾讯文档
 
@@ -29,11 +29,11 @@
 
 创建腾讯文档 PPT，如下图所示：
 
-![](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/image-28.WCt7dgd1.png)#### b）示例 2
+![](https://download.codebuddy.cn/web/docs/ec2c071887d0ba1d80caf4297b789da66ec305af/docs/static/image-28.WCt7dgd1.png)#### b）示例 2
 
 针对文档进行修改，如下图所示：
 
-![](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/image-29.D7nQ2MZE.png)可支持的方向通常包括：
+![](https://download.codebuddy.cn/web/docs/ec2c071887d0ba1d80caf4297b789da66ec305af/docs/static/image-29.D7nQ2MZE.png)可支持的方向通常包括：
 
 - 创建腾讯文档、在线表格、收集表等内容载体。
 - 修改文档标题、正文结构、表格字段与内容格式。

@@ -173,7 +173,7 @@ json
 - **完成与待处理通知**：回合完成、后台任务结束或 Agent 等待权限与问题回答时，可通过桌面系统通知提醒；连接远程工作区时通知仍发送到当前桌面。权限按钮和复制请求 ID 按钮提供悬停提示。
 - **会话管理**：新建对话、浏览历史、切换会话
 - **工作目录管理**：添加/移除附加工作目录，扩展 Agent 的文件访问范围。工作目录与智能体模式统一显示在输入卡片顶部；新会话可选择，会话开始后显示只读状态。
-- **主 Agent**：空白会话可切换 `cli` / `ptc` / `minimal` / `create` 或自定义智能体。chip 选择写入 `codebuddy.mainAgent.lastUsed`，不改 `default`。进程 `--agent` 压过 lastUsed。已有历史的会话锁定当前 Agent。TUI 对等入口是 `/agent-mode`；选择会记住；开聊后锁定。WorkBuddy 不展示、不解析。
+- **工具模式**：使用 `/tool-mode list` 查看当前模式，或在会话空闲时用 `/tool-mode direct`、`/tool-mode ptc`、`/tool-mode minimal` 切换。不会更换 Agent、修改权限或清除历史，与 Agent 选择相互独立。
 - **右侧工作台**：资源管理器、文件搜索、源代码管理、文件编辑和终端使用独立工具标签，可一键全屏并拖拽调整宽度；窄面板会自动切换文件树与编辑区布局，并隐藏编辑器 minimap。对话中的文件路径支持跳转到指定行或行号范围；普通点击 URL 会在工作台安全预览，`Cmd/Ctrl` 点击会在浏览器新标签打开；本地 HTML 文件可在源码与安全预览之间切换。编辑器、预览和文件树可以把当前文件下载到本地。
 - **目标**：输入 `/goal` 或从输入框进入目标模式，可设置进行中目标。暂停会立刻卸掉续跑并掐当前回合，目标条保留为已暂停；继续后按同一条件重新启动。垃圾桶清除目标并收起目标条。
 
@@ -247,7 +247,7 @@ Web UI 的 Agent View 直接使用 `/api/v1/jobs` 管理后台 agent；外部 wo
 - **语言**：中文、英文或跟随系统（自动检测）
 - **模型**：从可用选项中选择 AI 模型
 - **权限模式**：默认、接受编辑、跳过权限或规划模式
-- **主 Agent**：总闸 `codebuddy.mainAgent.enabled`（缺省开）；「允许未声明宿主」`allowUnopted`（缺省关，WorkBuddy 保持原生 `cli`）；管理页可设 `default`、用 AI 创建自定义智能体。chip / TUI `/agent-mode` 选择只写 `lastUsed`。
+- **主 Agent**：总闸 `codebuddy.mainAgent.enabled`（缺省开）；「允许未声明宿主」`allowUnopted`（缺省关，WorkBuddy 保持原生 `cli`）；管理页可设 `default`、用 AI 创建自定义智能体。
 
 ### 中继 Web 访问（浏览器 / 手机直接打开）
 

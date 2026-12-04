@@ -93,9 +93,9 @@ WorkBuddy Code CLI 支持通过环境变量来控制其行为。这些变量可�
 | `CODEBUDDY_DEFER_TOOL_LOADING` | 设置为 `false` 或 `0` 禁用 MCP 工具延迟加载 |
 | `CODEBUDDY_SHOW_ALL_DEFERRED_TOOLS` | 设置为 `true` 或 `1` 显示所有延迟工具的完整描述 |
 | `CODEBUDDY_DISABLE_CRON` | 设置为 `1` 禁用计划任务 |
-| `CODEBUDDY_MAIN_AGENT_ENABLED` | 主 Agent 四种模式总闸。`0`/`false` 关闭（Web chip / TUI `/agent-mode` 无 picker，run 链不读 standing 主 agent）。未设置时看 `settings.json` 的 `codebuddy.mainAgent.enabled`，再缺省为开。覆盖 settings |
+| `CODEBUDDY_MAIN_AGENT_ENABLED` | 主 Agent 四种模式总闸。`0`/`false` 关闭（Web chip / TUI `/tool-mode` 无 picker，run 链不读 standing 主 agent）。未设置时看 `settings.json` 的 `codebuddy.mainAgent.enabled`，再缺省为开。覆盖 settings |
 | `CODEBUDDY_MAIN_AGENT_ALLOW_UNOPTED` | 允许未声明 `mainAgentSupport` 的 ACP 宿主（WorkBuddy Desktop / sidecar）也走模式解析。默认关：这些宿主始终原生 `cli`。`1`/`true` 打开（仍要求总闸开）。覆盖 `codebuddy.mainAgent.allowUnopted` |
-| `CODEBUDDY_CODE_MODE_ENABLED` | PTC / 极简模式能力总闸。`0` / `false` 禁用并隐藏这两种模式；`1` / `true` 只放开能力，不强制切模式。未设置时 TUI / 自带 WebUI 默认许可，其他宿主默认关闭。模型还需明确下发 `toolMode=code_mode/code_mode_only`；缺字段、`direct` 或无效值不支持 PTC/极简，切换到不支持模型时本会话改为标准。用户选择在支持范围内优先，标准/创造不受此总闸影响；不能绕过未 opt\-in 宿主限制。旧 `CODEBUDDY_REPL_ENABLED` 不再读取 |
+| `CODEBUDDY_CODE_MODE_ENABLED` | PTC / 极简模式能力总闸。`0` / `false` 禁用并隐藏这两种模式；`1` / `true` 只放开能力，不强制切换。未设置时 TUI 和自带 Web UI 默认许可，其他宿主默认关闭。在 TUI 和自带 Web UI 中，模型 `toolMode` 只提供默认值，不限制手动选择；其他宿主仍按原模型声明准入。此变量不会绕过宿主 opt\-in 限制。旧 `CODEBUDDY_REPL_ENABLED` 不再读取。 |
 | `CODEBUDDY_REPL_TOOLS_INJECT_BUILTIN` | 内置工具沙箱注入细闸，默认开启，显式 `0` / `false` 关闭。关闭后骨架目录和沙箱均不注入内置工具，不改变所选模式；实际可用工具仍受模式白名单、角色、会话和权限限制 |
 | `CODEBUDDY_REPL_TOOLS_INJECT_CATALOG` | 是否把骨架工具目录注入 REPL 的 `code` 参数描述。默认开。`0` 关闭后工具仍预加载，只是模型不提前知情，退化为纯渐进披露（靠 `REPL.searchTools` / `REPL.describeTool` 发现） |
 | `CODEBUDDY_REPL_NESTED_TIMEOUT_MS` | REPL 内嵌交互的等待上限，单位为毫秒。**仅 PTC 模式中的 `AskUserQuestion` 默认不限时**：未设置、空白或 `0` 不创建超时定时器，用户稍后返回仍可回答；取消或停止会结束等待。设置 `1`–`2147483647` 范围内的有限数值可显式限时，小数向下取整；其他值回退到不限时。该预算同时覆盖等待裁决和答案。非 PTC 的 REPL 问答、`ExitPlanMode` 和安全审批保持原规则：默认 `600000`（10 分钟），有限正数覆盖默认值，`0` 等无效值回落到默认值。普通模式的直接问答不受本变量影响 |
