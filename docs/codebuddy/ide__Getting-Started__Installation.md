@@ -11,7 +11,7 @@
 
 1. 访问 [WorkBuddy Code CN](https://copilot.tencent.com/ide/) 官网，根据您电脑的处理器选择对应的版本进行下载。
 
-![alt text](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/1%E4%B8%8B%E8%BD%BD.C46BmLke.png)
+![alt text](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/1%E4%B8%8B%E8%BD%BD.C46BmLke.png)
 2. 如需下载历史版本，可访问 [Release Notes](https://copilot.tencent.com/docs/ide/release-notes/release-notes)，找到所需版本，在该版本的「安装包下载」中选择对应操作系统和处理器架构的安装包。部分较早版本未提供下载链接。
 
 ### **安装和登录**
@@ -20,40 +20,40 @@
 
 1. 将左侧安装包拖拽到右侧 Applications 中进行安装。
 
-![2安装](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/2%E5%AE%89%E8%A3%85.BU814Edu.png)
+![2安装](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/2%E5%AE%89%E8%A3%85.BU814Edu.png)
 2. 安装完成后，打开 WorkBuddy Code IDE，点击 **登录** 使用已注册的账号进行登录即可。
 
-![3登录](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/3%E7%99%BB%E5%BD%95.DceArChJ.png)
+![3登录](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/3%E7%99%BB%E5%BD%95.DceArChJ.png)
 3. 跳转至登录页面，选择个人微信或手机号登录。
 
-![4登录账号](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/4%E7%99%BB%E5%BD%95%E8%B4%A6%E5%8F%B7.BVFyQZ8R.png)
+![4登录账号](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/4%E7%99%BB%E5%BD%95%E8%B4%A6%E5%8F%B7.BVFyQZ8R.png)
 4. 登录成功并返回 WorkBuddy Code IDE 中开始使用。
 
-![5登录成功](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/5%E7%99%BB%E5%BD%95%E6%88%90%E5%8A%9F.iIm7TVBG.png)![6登录成功IDE](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/6%E7%99%BB%E5%BD%95%E6%88%90%E5%8A%9FIDE.CkUBOXxy.png)
+![5登录成功](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/5%E7%99%BB%E5%BD%95%E6%88%90%E5%8A%9F.iIm7TVBG.png)![6登录成功IDE](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/6%E7%99%BB%E5%BD%95%E6%88%90%E5%8A%9FIDE.CkUBOXxy.png)
 
 **Windows**
 
 1. 双击下载好的安装包进行安装。如果出现下方安装提示，选择**确定**即可，表示只为当前用户安装 WorkBuddy Code IDE。
 
-![安装1-win](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/%E5%AE%89%E8%A3%851-win.BriTt2Rh.png)
+![安装1-win](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/%E5%AE%89%E8%A3%851-win.BriTt2Rh.png)
 2. 接着选择**我同意此协议**。
 
-![安装2-win](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/%E5%AE%89%E8%A3%852-win.Cf1s4hmV.png)
+![安装2-win](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/%E5%AE%89%E8%A3%852-win.Cf1s4hmV.png)
 3. 选择需要安装的位置，然后一直选择**下一步**即可。
 
-![安装3-win](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/%E5%AE%89%E8%A3%853-win.FSnQC-fi.png)
+![安装3-win](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/%E5%AE%89%E8%A3%853-win.FSnQC-fi.png)
 4. 安装完成如下图所示。
 
-![安装4-win](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/%E5%AE%89%E8%A3%854-win.CF1OxFXs.png)
+![安装4-win](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/%E5%AE%89%E8%A3%854-win.CF1OxFXs.png)
 5. 安装完成后，打开 WorkBuddy Code IDE，点击 **登录** 使用已注册的账号进行登录即可。
 
-![登录](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/3%E7%99%BB%E5%BD%95.DceArChJ.png)
+![登录](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/3%E7%99%BB%E5%BD%95.DceArChJ.png)
 
 ## 如何更新
 
 1. 点击右上方的 **账户**，在菜单选项中选择 **检查更新**。
 
-![检查更新](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/%E6%A3%80%E6%9F%A5%E6%9B%B4%E6%96%B0.Ga-Rqxvj.png)
+![检查更新](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/%E6%A3%80%E6%9F%A5%E6%9B%B4%E6%96%B0.Ga-Rqxvj.png)
 2. 如果有新版本，左下方会有新版本的推送，直接点击 **立即安装** 按钮进行更新即可。
 
 ## 设置
@@ -69,11 +69,11 @@
 - 菜单栏的「首选项 → WorkBuddy Code 设置」或「帮助 → 打开 WorkBuddy Code 设置」。
 - 按 `⌘ + Shift + P`（macOS）或 `Ctrl + Shift + P`（Windows / Linux）打开命令面板，搜索并执行「WorkBuddy Code: 打开设置」。
 
-![在命令面板中执行「WorkBuddy Code: 打开设置」](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/%E5%91%BD%E4%BB%A4%E9%9D%A2%E6%9D%BF%E6%89%93%E5%BC%80%E8%AE%BE%E7%BD%AE.BTWRRhSH.png)
+![在命令面板中执行「WorkBuddy Code: 打开设置」](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/%E5%91%BD%E4%BB%A4%E9%9D%A2%E6%9D%BF%E6%89%93%E5%BC%80%E8%AE%BE%E7%BD%AE.BTWRRhSH.png)
 
 在[工作台](./../User-guide/Agent-Mode/Overview)中，点击窗口**左下角**账号名右侧的设置图标（提示为「系统设置」），即可在工作台内打开设置中心；点击左上角「返回应用」回到任务列表。
 
-![工作台左下角的设置入口](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/%E5%B7%A5%E4%BD%9C%E5%8F%B0%E8%AE%BE%E7%BD%AE%E5%85%A5%E5%8F%A3.D33Zd0n3.png)
+![工作台左下角的设置入口](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/%E5%B7%A5%E4%BD%9C%E5%8F%B0%E8%AE%BE%E7%BD%AE%E5%85%A5%E5%8F%A3.D33Zd0n3.png)
 
 ### 设置分类
 
@@ -90,7 +90,7 @@
 
 部分页面会随操作系统、账号类型和产品功能开放情况显示：例如 AppShot 仅在 macOS 提供，未开放应用管理时不显示该页面。
 
-![WorkBuddy Code 设置中心](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/%E8%AE%BE%E7%BD%AE.BCtLrfBt.png)
+![WorkBuddy Code 设置中心](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/%E8%AE%BE%E7%BD%AE.BCtLrfBt.png)
 
 ### 常用设置
 

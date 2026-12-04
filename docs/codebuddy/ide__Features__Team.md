@@ -36,9 +36,9 @@
 3. 在想要使用的团队卡片上点击 `+` 安装。团队固定安装到用户级，不提供项目或本地作用域选择；**安装不会自动启用团队，也不会切换当前会话**。
 4. 安装完成后，市场卡片显示对勾。点击「我的已安装」可回到设置的「团队」页，查看和使用已安装的团队。
 
-![设置中的「团队」页](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/team-settings.B6kqzyJt.png)
+![设置中的「团队」页](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/team-settings.B6kqzyJt.png)
 
-![团队市场（已安装的团队显示对勾）](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/team-market.DlR9IHww.png)
+![团队市场（已安装的团队显示对勾）](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/team-market.DlR9IHww.png)
 
 没有所需来源时，点击市场来源标签行末尾的 `+` 添加团队来源。一个来源可以包含多支团队，添加一次即可，格式见 [声明团队](./Team-Declaration#添加为团队市场源)。来源旁的 `···` 菜单可「刷新」；自行添加的来源还可「删除」。第三方市场自动更新默认关闭，可在设置中开启。
 
@@ -52,7 +52,7 @@
 - 模式下拉只显示已安装的团队；安装后会更新列表，无需手动刷新。还没有打开会话时，先打开或新建会话再选择。
 - 也可以在设置的「团队」页点击已安装团队的「使用」，**新建一个启用该团队的会话**，不会切换原会话，也不会重复安装。
 
-![在模式下拉中选择已安装的团队](https://download.codebuddy.cn/web/docs/a3cd7dbc6877b6b619d98c42f69e03084d2339a1/docs/static/team-mode-select.Dv1xxiP-.png)
+![在模式下拉中选择已安装的团队](https://download.codebuddy.cn/web/docs/c54757287e103ee702e865f379f114b482c915b9/docs/static/team-mode-select.Dv1xxiP-.png)
 
 ### 3\. 查看团队进展
 
