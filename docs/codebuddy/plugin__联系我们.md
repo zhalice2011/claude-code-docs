@@ -8,6 +8,6 @@
 
 在IDE内点击右上角的头像图标，选择**帮助与反馈**：
 
-![](https://download.codebuddy.cn/web/docs/ec2c071887d0ba1d80caf4297b789da66ec305af/docs/static/contact-1.kmLLvOJY.png)在**意见反馈**处描述您的需求，建议上传图片并勾选上传日志，以便团队更准确地理解您的需求和问题:
+![](https://download.codebuddy.cn/web/docs/74682734b36df29a3a5b60cf4f11d8f7d4a8e194/docs/static/contact-1.kmLLvOJY.png)在**意见反馈**处描述您的需求，建议上传图片并勾选上传日志，以便团队更准确地理解您的需求和问题:
 
-![](https://download.codebuddy.cn/web/docs/ec2c071887d0ba1d80caf4297b789da66ec305af/docs/static/contact-2.DeC4EwWt.png)
+![](https://download.codebuddy.cn/web/docs/74682734b36df29a3a5b60cf4f11d8f7d4a8e194/docs/static/contact-2.DeC4EwWt.png)
