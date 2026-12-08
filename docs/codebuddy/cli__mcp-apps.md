@@ -11,7 +11,7 @@
 - 第一条「查看 Tokyo 的天气」调起 `show_weather`，对话气泡里直接渲染了一个**天气仪表盘**：可以点选城市牙牌切换、底部展示当前选中城市的温度与天气状况。
 - 第二条「查看有哪些 todo」调起 `show_todos`，气泡里出现了一个**Todo 列表 widget**：可以勾选已完成、在输入框里直接添加新条目。
 
-![MCP Apps 预览：天气与 Todo widget](https://download.codebuddy.cn/web/docs/74682734b36df29a3a5b60cf4f11d8f7d4a8e194/docs/static/preview-todo-weather.C4La9ewR.png)
+![MCP Apps 预览：天气与 Todo widget](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/preview-todo-weather.C4La9ewR.png)
 
 整个交互过程**不需要离开对话窗口**——widget 就是工具的"返回值"，用户在 widget 里的操作还能反向调起工具，让模型拿到更新后的状态继续往下走。
 

@@ -7,13 +7,13 @@
 1. **订阅套餐**：支持通过 WorkBuddy 官网或客户端进行订阅。
 - **官网订阅**：登录 [WorkBuddy 官网](https://www.workbuddy.cn/) 后，单击右上角头像，选择**个人中心**，在左侧导航栏选择**套餐与用量**，在订阅计划中点击**升级套餐**按钮。
 
-![官网个人中心-套餐与用量的升级套餐入口](https://download.codebuddy.cn/web/docs/74682734b36df29a3a5b60cf4f11d8f7d4a8e194/docs/static/plan-upgrade-website.FXpJx_Vg.png)
+![官网个人中心-套餐与用量的升级套餐入口](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/plan-upgrade-website.FXpJx_Vg.png)
 - **客户端订阅**：下载并安装 WorkBuddy 客户端，登录账号后，点击头像，在弹窗中点击用户名下方的**升级套餐**或进入**设置** \> **套餐与积分**，点击**升级套餐**。
 
-![客户端设置-套餐与积分的升级套餐入口](https://download.codebuddy.cn/web/docs/74682734b36df29a3a5b60cf4f11d8f7d4a8e194/docs/static/plan-upgrade-client.CyP_KxHk.png)
+![客户端设置-套餐与积分的升级套餐入口](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/plan-upgrade-client.CyP_KxHk.png)
 2. **选择套餐**：页面展示标准版、高级版、旗舰版套餐卡片（高级版为推荐版本），默认选中连续包月计费项，根据实际需求选择套餐及计费项。
 
-![选择套餐并生成支付二维码](https://download.codebuddy.cn/web/docs/74682734b36df29a3a5b60cf4f11d8f7d4a8e194/docs/static/plan-subscribe-payment.CxlutSfi.png)
+![选择套餐并生成支付二维码](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/plan-subscribe-payment.CxlutSfi.png)
 3. **支付套餐**：单击同意协议，或勾选二维码旁的同意服务协议，页面将直接生成支付二维码。使用微信扫码完成支付，支付成功后即可使用对应套餐权益。
 
 ## 升级后的计费方式
@@ -121,6 +121,12 @@ Apple 按天数退款，而你的积分按用量消耗，两者不一定同步�
 ## 续费套餐
 
 套餐到期前，您可以选择手动续费或开启自动续费。连续包月和连续包年套餐默认开启自动续费。
+
+若订阅即将到期且尚未开启自动续费，为避免套餐到期后影响正常使用，WorkBuddy 会在站内展示提醒你及时续费。点击**立即续费**可继续使用当前套餐，也可以暂时关闭提醒，后续会根据到期情况再次提醒。
+
+TIP
+
+该提醒仅面向未开启自动续费的个人付费用户，已开启自动续费的订阅、体验版及企业账号不展示。具体提醒时间和展示形式以页面实际情况为准。
 
 ### 开启续费
 

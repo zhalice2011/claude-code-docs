@@ -12,7 +12,7 @@
 
 WorkBuddy 提供三档模型模式，按任务复杂度选择：
 
-![模型三档](https://download.codebuddy.cn/web/docs/74682734b36df29a3a5b60cf4f11d8f7d4a8e194/docs/static/model-mode.9NY4y8fJ.png)
+![模型三档](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/model-mode.9NY4y8fJ.png)
 
 | 模式 | 适用场景 | 特点 |
 | --- | --- | --- |
@@ -26,11 +26,7 @@ WorkBuddy 提供三档模型模式，按任务复杂度选择：
 
 强度越高，模型会做更多的分析和自我检查，适合逻辑链条长、容易出错的任务；强度越低，模型倾向直接作答，响应更快。思考强度已默认选择适合绝大多数任务的强度，一般无需单独调整。
 
-![思考强度](https://download.codebuddy.cn/web/docs/74682734b36df29a3a5b60cf4f11d8f7d4a8e194/docs/static/model-thinking.B4oE7CN7.png)
-
-说明
-
-会话标题的自动生成是轻量的辅助调用，无论当前选用哪个模型，都不会开启思考模式，标题出现更快，也能减少这部分的 Token 消耗。这不影响你在对话中选择的思考强度。
+![思考强度](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/model-thinking.B4oE7CN7.png)
 
 ### 上下文窗口
 
@@ -44,7 +40,7 @@ WorkBuddy 提供三档模型模式，按任务复杂度选择：
 
 只有一个档位的模型不提供切换入口。建议保持默认档位，绝大多数场景都够用；只有在处理超长文档、或需要模型完整记住大量历史内容时，才需要调大。
 
-![「上下文用量」面板：上方为各部分占用，底部切换上下文档位](https://download.codebuddy.cn/web/docs/74682734b36df29a3a5b60cf4f11d8f7d4a8e194/docs/static/model-context.B_hqhlU2.png)
+![「上下文用量」面板：上方为各部分占用，底部切换上下文档位](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/model-context.B_hqhlU2.png)
 
 ### 模型繁忙程度
 
@@ -59,7 +55,7 @@ WorkBuddy 提供三档模型模式，按任务复杂度选择：
 
 处于「极度拥堵」的模型，在模型列表中名称旁还会显示一个红色图标，不用悬停也能看出来。
 
-![模型列表中名称旁的红色拥堵图标，以及悬停卡片中的「繁忙程度：极度拥堵」](https://download.codebuddy.cn/web/docs/74682734b36df29a3a5b60cf4f11d8f7d4a8e194/docs/static/model-busy-level.BYdAKqKZ.png)
+![模型列表中名称旁的红色拥堵图标，以及悬停卡片中的「繁忙程度：极度拥堵」](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/model-busy-level.BYdAKqKZ.png)
 
 繁忙程度仅供参考，不阻止你选择该模型；暂时获取不到负载信息时不显示。
 
@@ -67,7 +63,7 @@ WorkBuddy 提供三档模型模式，按任务复杂度选择：
 
 原模型选择面板中的「Max 模式」开关已移至 **设置 → 智能体 → 经济模式**（个人版默认开启）。
 
-![设置 → 智能体 → 经济模式](https://download.codebuddy.cn/web/docs/74682734b36df29a3a5b60cf4f11d8f7d4a8e194/docs/static/setting-economy-mode.BpxtJUky.png)
+![设置 → 智能体 → 经济模式](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/setting-economy-mode.BpxtJUky.png)
 
 开启经济模式时，系统会在合适的时机自动压缩上下文，减少长对话中重复传输的内容，降低积分消耗；关闭后全程保留完整上下文、不做压缩，细节不丢，但长对话的积分消耗会明显增加。
 
@@ -92,26 +88,29 @@ WorkBuddy 提供三档模型模式，按任务复杂度选择：
 
 ### 内置模型
 
-企业版说明
+说明
 
-企业管理员在后台**禁用**的模型，会在客户端的模型选择器中同步隐藏或置灰（含 auto），无法选择。若发现模型无法选择，请联系企业管理员确认该模型的启用状态。
+- 企业管理员在后台**禁用**的模型，会在客户端的模型选择器中同步隐藏或置灰（含 auto），无法选择。若发现模型无法选择，请联系企业管理员确认该模型的启用状态。
+- 内置模型请以 WorkBuddy 客户端实际展示为准。
 
-| 模型名称 | 简介 | 可用功能 |
-| --- | --- | --- |
-| Hy4 preview | 混元新一代模型 | √ 图片输入  √ 思考模式 |
-| Hy3 | 混元思考模型，具有增强的推理能力 | √ 图片输入  √ 思考模式 |
-| GLM\-5\.3 | GLM 新一代模型，支持 1M 上下文窗口 | √ 图片输入  √ 思考模式 |
-| GLM\-5\.3\-Flash | GLM 新一代模型的快速版本 | √ 思考模式 |
-| GLM\-5\.2 | 1M 上下文，擅长长程任务 | √ 图片输入  √ 思考模式 |
-| GLM\-5\.1 | 能力均衡，适合日常使用 | √ 推理模型 |
-| GLM\-5v\-Turbo | 原生多模态模型 | √ 图片输入  √ 推理模型 |
-| MiniMax\-M3 | 原生多模态，擅长代码、智能体任务 | √ 图片输入  √ 推理模型 |
-| MiniMax\-m2\.7 | 能力均衡，适合日常使用，性价比高 | √ 图片输入  √ 推理模型 |
-| Kimi\-K3 | 擅长处理复杂的长程自主任务，前端开发能力突出，同时在知识工作与科研推理上表现出色 | √ 图片输入  √ 推理模型 |
-| Kimi\-K2\.7\-Code | 多模态模型，面向编程场景优化 | √ 图片输入  √ 推理模型 |
-| Kimi\-K2\.6 | 多模态模型，适合日常任务 | √ 图片输入  √ 推理模型 |
-| Deepseek\-V4\-Flash | DeepSeek 旗舰模型，支持 1M 上下文窗口，速度优先 | √ 思考模式 |
-| Deepseek\-V4\-Pro | DeepSeek 旗舰模型，支持 1M 上下文窗口 | √ 思考模式 |
+| 模型名称 | 简介 |
+| --- | --- |
+| Hy4 | 最新旗舰模型，Agent与多模专长 |
+| Hy4 flash | 更轻量、更高效的日常主力模型。适合日常办公等高频、规模化场景 |
+| GLM\-5\.4 | 原生多模态模型，擅长视觉理解与专业任务 |
+| GLM\-5\.3 | 旗舰模型，擅长复杂软件工程与长程 Agent 任务 |
+| GLM\-5\.3\-Flash | 原生多模态模型，擅长视觉理解与专业任务 |
+| GLM\-5\.2 | 1M 上下文，擅长长程任务 |
+| Space\-Bunny | 推理速度极快，编码能力强劲，并支持原生多模态输入的匿名大模型 |
+| MiniMax\-M4 | MiniMax 全新旗舰模型，办公场景王者，支持长程编码，Coding to Everything |
+| MiniMax\-M3\.1\-Flash | 原生多模态，擅长office、agentic、编程任务，推理速度优异 |
+| Kimi\-K3\.1\-Pro | Kimi 全新旗舰模型，3万亿级参数。办公、代码、3D 创作与长程 Agent 能力全面升级 |
+| Kimi\-K3 | 擅长处理复杂的长程自主任务，前端开发能力突出，同时在知识工作与科研推理上表现出色 |
+| Kimi\-K2\.8\-Preview | 擅长处理复杂的长程自主任务，前端开发能力突出，同时在知识工作与科研推理上表现出色 |
+| Deepseek\-V4\.1\-Flash | 已更新至 V4\.1\-Flash\-1017 最新版，支持 1M 上下文窗口，原生多模态 |
+| Deepseek\-V4\-Pro | DeepSeek 旗舰模型，支持 1M 上下文窗口 |
+| Step\-5 | 阶跃星辰新一代旗舰模型，高效完成复杂任务，擅长软件工程、专业办公与创意设计 |
+| Xiaomi MiMo\-V2\.6\-Pro | 旗舰推理模型，面向专业、长程、复杂工作流，并兼顾科学研究、网络安全等高阶能力 |
 
 ### 自定义模型
 
@@ -124,7 +123,7 @@ WorkBuddy 提供三档模型模式，按任务复杂度选择：
 
 在设置页**模型**中可以通过图形界面管理自定义模型，无需操作配置文件：
 
-![](https://download.codebuddy.cn/web/docs/74682734b36df29a3a5b60cf4f11d8f7d4a8e194/docs/static/model-1.BuUbNA6x.png)配置在保存后自动持久化，选择标准供应商时，工具调用、图片输入等能力标记会自动写入，无需手动配置。
+![](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/model-1.BuUbNA6x.png)配置在保存后自动持久化，选择标准供应商时，工具调用、图片输入等能力标记会自动写入，无需手动配置。
 
 TIP
 
@@ -142,14 +141,14 @@ TIP
 
 如果您已经购买了腾讯云 Token Plan 套餐，可将套餐支持的模型添加到自定义模型配置中。
 
-![](https://download.codebuddy.cn/web/docs/74682734b36df29a3a5b60cf4f11d8f7d4a8e194/docs/static/model-2.CVISTIZP.png)第一步：在添加模型页面，根据您购买的套餐类型，选择对应的供应商，可选择如下：
+![](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/model-2.CVISTIZP.png)第一步：在添加模型页面，根据您购买的套餐类型，选择对应的供应商，可选择如下：
 
 - 腾讯云 Token Plan / Token Plan 企业版专业套餐
 - 腾讯云 Token Plan / Token Plan 企业版轻享套餐
 - 腾讯云 Token Plan / 通用 Token Plan（个人版）
 - 腾讯云 Token Plan / Hy Token Plan（个人版）
 
-![](https://download.codebuddy.cn/web/docs/74682734b36df29a3a5b60cf4f11d8f7d4a8e194/docs/static/model-3.BzdIKrh6.png)第二步：填入套餐对应的 API Key。不同套餐的 API Key 可查看如下指引获取：
+![](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/model-3.BzdIKrh6.png)第二步：填入套餐对应的 API Key。不同套餐的 API Key 可查看如下指引获取：
 
 - [Token Plan 企业版专业套餐 API Key 获取指引](https://cloud.tencent.com/document/product/1823/130660#c517dcb2-4a6d-4fbc-9793-a6fc05467143)
 - [Token Plan 企业版轻享套餐 API Key 获取指引](https://cloud.tencent.com/document/product/1823/130660#c517dcb2-4a6d-4fbc-9793-a6fc05467143)
@@ -160,19 +159,19 @@ TIP
 
 - **请勿将 API Key 分享给他人**。API Key 关联您的账户与套餐额度，泄露可能导致他人盗用您的配额、产生额外费用或造成数据安全风险。
 - **请确认供应商可信**。接入第三方模型前，建议阅读该模型服务方的服务协议与隐私政策，确保其符合您对数据安全与合规的要求。
-![](https://download.codebuddy.cn/web/docs/74682734b36df29a3a5b60cf4f11d8f7d4a8e194/docs/static/model-8.DcmeAm0t.png)第三步：选择套餐支持的模型，不同套餐的可用模型不一样。
+![](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/model-8.DcmeAm0t.png)第三步：选择套餐支持的模型，不同套餐的可用模型不一样。
 
 以下截图以通用 Token Plan（个人版）套餐：GLM\-5 模型为例。
 
-![](https://download.codebuddy.cn/web/docs/74682734b36df29a3a5b60cf4f11d8f7d4a8e194/docs/static/model-9.CdQU1hqz.png)- **Coding Plan**
+![](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/model-9.CdQU1hqz.png)- **Coding Plan**
 
 Coding Plan是为 AI Coding 场景推出的专属订阅套餐，支持接入腾讯云Coding Plan、智谱Coding Plan和Kimi Coding Plan。
 
-![](https://download.codebuddy.cn/web/docs/74682734b36df29a3a5b60cf4f11d8f7d4a8e194/docs/static/model-4.K2YW2_K_.png)- **自定义API**
+![](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/model-4.K2YW2_K_.png)- **自定义API**
 
 内置了主流厂商的预设入口，可一键完成接入：
 
-![](https://download.codebuddy.cn/web/docs/74682734b36df29a3a5b60cf4f11d8f7d4a8e194/docs/static/model-5.CPY-Gidd.png)#### 本地部署
+![](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/model-5.CPY-Gidd.png)#### 本地部署
 
 **Ollama** 是一个开源的本地大模型运行工具，安装后通过一行命令即可拉取并运行开源模型。Ollama 启动后会在本地监听 HTTP 端口（默认 11434），并自动提供兼容 OpenAI 协议的接口供WorkBuddy对接。
 
@@ -182,11 +181,11 @@ Coding Plan是为 AI Coding 场景推出的专属订阅套餐，支持接入腾�
 2. 零成本试用：不用消耗 Token、不用付费 API Key，把硬件当算力。
 3. 离线可用：飞机上、内网开发机、没网的环境也能用 WorkBuddy。
 
-![](https://download.codebuddy.cn/web/docs/74682734b36df29a3a5b60cf4f11d8f7d4a8e194/docs/static/model-6.B5r0YXGP.png)#### 自定义
+![](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/model-6.B5r0YXGP.png)#### 自定义
 
 如果你的模型服务不在上方列表中，可选择**自定义/Custom**，手动填写 URL、API Key 与模型名接入。
 
-![](https://download.codebuddy.cn/web/docs/74682734b36df29a3a5b60cf4f11d8f7d4a8e194/docs/static/model-7.Buzcl1Ob.png)### 自定义协议
+![](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/model-7.Buzcl1Ob.png)### 自定义协议
 
 当模型服务使用非标准 URL 路径（如经过网关或代理层封装）时，可在高级配置中开启**自定义协议**开关。开启后 WorkBuddy将直接按填写的 URL 发起请求，跳过路径校验与自动补全。
 
@@ -225,3 +224,7 @@ WorkBuddy 仅作通信链路，输入内容直达第三方模型；具体处理�
 ## 声明
 
 本节说明，构成[服务协议](https://rule.tencent.com/rule/202603180001)和[隐私保护](https://privacy.qq.com/document/preview/771d9a58551449e9a7e7445ebfe04966)指引的组成部分，具有同等法律效力。 如有不一致之处，以前述协议原文为准。
+
+## 辅助任务模型
+
+用于增强提示词、生成标题、会话摘要、记忆筛选等内部辅助任务的模型，可单独指定，不影响主对话所用模型。默认使用「默认（推荐）」，跟随产品的默认模型；也可从会话模型列表中选择内置模型、自定义模型或本地模型。所选模型失效或不可用时自动回退为「默认」，并提示「所选模型不可用，已回退为默认」。

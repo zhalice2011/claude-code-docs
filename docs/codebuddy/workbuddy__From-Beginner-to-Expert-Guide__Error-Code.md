@@ -112,13 +112,13 @@
 
 Workbuddy 内部从 5\.3\.0 版本之后，内置了网络代理切换的功能。
 
-![](https://download.codebuddy.cn/web/docs/74682734b36df29a3a5b60cf4f11d8f7d4a8e194/docs/static/setting-proxy.BeePFMya.png)
+![](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/setting-proxy.BeePFMya.png)
 > 注：如果您不了解这三者的区别，可以使用 **跟随系统**。
 
 下面将介绍 Windows 和 Mac 两个平台的系统代理配置如何关闭。
 
 ### Mac
 
-![](https://download.codebuddy.cn/web/docs/74682734b36df29a3a5b60cf4f11d8f7d4a8e194/docs/static/mac-proxy.SQtn0rkB.png)### Windows
+![](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/mac-proxy.SQtn0rkB.png)### Windows
 
-![](https://download.codebuddy.cn/web/docs/74682734b36df29a3a5b60cf4f11d8f7d4a8e194/docs/static/win-proxy.CDCaFTMK.png)
+![](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/win-proxy.CDCaFTMK.png)
