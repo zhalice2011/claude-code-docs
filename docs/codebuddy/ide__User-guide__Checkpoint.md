@@ -8,13 +8,13 @@ AI 每轮产生文件改动时，WorkBuddy Code 都会自动记录检查点，�
 
 1. 在对话中找到产生过文件改动的那条提问，点击提问气泡上的 **回退改动** 按钮；也可以在输入框上方的文件变更面板中，从「检查点」下拉中选择某一轮并点击「回退」。
 
-![回退入口](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/revert1.Dbi4jr_Q.png)
+![回退入口](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/revert1.Dbi4jr_Q.png)
 2. 确认弹窗会列出将要恢复或删除的文件，以及每个文件的 `+N / -N` 行数变化（相对该检查点的累计行数，即回退会撤销或恢复的行数，不是该轮新增的行数）。点击文件可以查看「检查点前 ↔ 当前」的完整差异。
 
-![回退确认](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/revert2.CKqGJdGt.png)
+![回退确认](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/revert2.CKqGJdGt.png)
 3. 确认后，文件恢复到该轮提问之前的状态，该轮及之后的对话会从当前会话中移除。之后可以在输入框中重新描述需求，继续任务。
 
-![回退完成](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/revert3.BmbCX3J7.png)
+![回退完成](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/revert3.BmbCX3J7.png)
 
 注意：
 

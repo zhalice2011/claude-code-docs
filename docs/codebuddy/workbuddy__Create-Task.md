@@ -22,7 +22,7 @@ WorkBuddy 首页按办公场景（创作文档、分析数据、代码开发、�
 - 切换悬停的模板，预览会随之更新；移开鼠标、失去焦点或切换场景胶囊后，预览自动清除。
 - 灰字仅供预览，不会进入草稿、撤销记录，也不会被发送；确认合适后点击模板，才会把内容真正填入输入框。
 
-![悬停推荐提示词时输入框显示灰色预览文案](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/createtask-template-preview-5110.vZ0OoTEg.png)
+![悬停推荐提示词时输入框显示灰色预览文案](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/createtask-template-preview-5110.vZ0OoTEg.png)
 
 TIP
 
@@ -36,7 +36,7 @@ TIP
 - 选择完成后，WorkBuddy 会基于该目录读取和处理文件。
 - 也可以直接开始任务，WorkBuddy 会在默认目录中生成结果。
 
-![点击「选择分组」展开下拉，可搜索分组、新建分组或选择本地文件夹](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/createtask-select-group.C3x2JSfP.png)
+![点击「选择分组」展开下拉，可搜索分组、新建分组或选择本地文件夹](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/createtask-select-group.C3x2JSfP.png)
 
 ## 添加上下文
 
@@ -65,7 +65,7 @@ TIP
 3. 右侧结果区会根据任务类型展示产物、全部文件、变更和预览等结果
 4. 您可以继续补充消息，或同时创建其他任务并行推进
 
-![任务创建成功后的界面](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/createtask-1.DztwVzQn.png)
+![任务创建成功后的界面](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/createtask-1.DztwVzQn.png)
 
 ## 声明
 

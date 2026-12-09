@@ -17,7 +17,7 @@
 
 界面和设置里把右侧边栏称为**右侧面板**，两者是同一个面板，本文统一称作右侧边栏。
 
-![对话页右上角圈出的是「打开右侧面板」图标](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/right-sidebar-open-panel.8jkNa56p.png)
+![对话页右上角圈出的是「打开右侧面板」图标](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/right-sidebar-open-panel.8jkNa56p.png)
 
 - **打开**：点击窗口右上角的**打开右侧面板**图标。首页和对话页都有这个入口；
 - **快捷键**：按 `⌘ + Shift + B`（macOS）或 `Ctrl + Shift + B`（Windows）打开或收起。把鼠标悬停在右上角的图标上，提示里会显示当前的快捷键。快捷键可以在**设置** \> **快捷键**中修改，对应的操作名称是「切换右侧面板」；
@@ -41,27 +41,27 @@
 
 点击浮层中的任一产物，会在右侧边栏以新标签页打开。对话流中的「查看所有产物」也会打开这个浮层。
 
-![点击对话区右上角的任务概览，展开产物列表](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/right-sidebar-task-overview.BESuO9Z6.png)
+![图片说明](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/right-sidebar-4.Cb6aqU9R.png)
 
-## 标签页
+## 标签页管理
 
-右侧边栏顶部是标签栏：已打开的标签页后面是新增标签页的「\+」，最右侧是全屏和关闭按钮。
+右侧边栏顶部为标签栏，已打开的标签页依次展示。点击标签栏中的「\+」新建标签页，再选择需要打开的内容或工具。标签栏最右侧提供全屏和关闭按钮。
 
-| 标签页 | 可打开数量 | 打开方式 |
+| 标签页类型 | 可打开数量 | 打开方式 |
 | --- | --- | --- |
-| **产物** | 多个 | 点击对话流中的产物卡片，或任务概览中的文件 |
-| **文件夹** | 1 个 | 新标签页 → 查看文件夹 |
-| **变更** | 1 个 | 新标签页 → 查看变更 |
-| **浏览器** | 多个 | 新标签页 → 打开浏览器，或点击对话中的链接 |
-| **终端** | 多个 | 新标签页 → 打开终端 |
+| **产物** | 多个 | 选择对话流中的产物卡片，或任务概览中的文件。 |
+| **浏览器** | 多个 | 选择**打开浏览器**，也可以点击对话中的链接打开。 |
+| **文件夹** | 1 个 | 选择**查看文件夹**。 |
+| **变更** | 1 个 | 选择**查看变更**。 |
+| **终端** | 多个 | 选择**打开终端**。 |
 
 文件夹和变更各只能打开一个，已经打开时再次选择会直接切换到该标签页。
 
 ### 新标签页
 
-点击标签栏的「\+」，会新开一个「新标签页」：
+点击标签栏的「\+」，会新开一个「新标签页」。
 
-![点击标签栏的「+」新开标签页](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/right-sidebar-new-tab.Cx3dNKql.png)
+![点击标签栏的「+」新开标签页](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/right-sidebar-new-tab.Cx3dNKql.png)
 
 新标签页中列出可选的入口，入口下方是本次对话的产物列表，点击即可打开：
 
@@ -113,7 +113,7 @@
 
 菜单项之间用分隔线分为几组，依次是打开类、引用类、保存类。部分操作取决于当前的客户端环境，没有对应能力时不会显示。
 
-![对话流产物卡片的 ⋯ 菜单（本地产物）](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/right-sidebar-artifact-card-menu.FW3d9e4Y.png)
+![对话流产物卡片的 ⋯ 菜单（本地产物）](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/right-sidebar-artifact-card-menu.FW3d9e4Y.png)
 
 **上传到云端** 会展开二级菜单，列出当前账号可以上传的位置，例如 **我的云端网盘** 或 **资料库**、**腾讯文档**、**ima**、**乐享知识库**。具体显示哪些，取决于账号类型和已开通的能力；ima、乐享不支持当前文件类型时，对应选项会置灰。各位置的使用方法见 [资料库](./Library)、[腾讯文档](./Knowledge-Base/Tencent-Doc)、[ima 知识库](./Knowledge-Base/IMA Knowledge Base/01-Workbuddy-IMA-Basic-Guide)、[乐享知识库](./Knowledge-Base/Lexiang)。
 
@@ -123,19 +123,19 @@
 
 无论在哪里打开产物，标题栏都分成左右两块，常用操作的位置保持一致：
 
-![标题栏：左侧显示文件名，右侧是编辑、上传、分享等常用操作，其余收进「更多」](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/titlebar-layout-more-menu.CpEUbcM8.png)
+![标题栏：左侧显示文件名，右侧是编辑、上传、分享等常用操作，其余收进「更多」](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/titlebar-layout-more-menu.CpEUbcM8.png)
 
 - **左侧是信息区**：显示文件名，以及保存状态等辅助信息，例如编辑后显示「未保存」，保存成功后显示「已保存」；
 - **右侧是操作区**：最多直接显示 3 个常用操作，其余操作统一收进 **更多（⋯）**，不用在不同场景里重新寻找；
 - **进入或退出编辑时有即时反馈**：在 HTML 产物上点击 **编辑**，按钮会变成高亮的选中状态，提示文字变为「退出编辑」，并弹出「已进入编辑态」；退出编辑后回到预览，弹出「已进入预览态」。
 
-![点击编辑后，标题栏的编辑按钮高亮，并弹出「已进入编辑态」](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/titlebar-entered-edit-mode.B8gguw6Q.png)
+![点击编辑后，标题栏的编辑按钮高亮，并弹出「已进入编辑态」](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/titlebar-entered-edit-mode.B8gguw6Q.png)
 
 ### 重命名产物
 
 双击标题栏里的文件名，文件名会变成输入框，原名称自动全选，直接输入新名称即可。
 
-![双击标题栏中的文件名后变为输入框，原名称自动全选，扩展名 .pdf 显示在输入框右侧](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/right-sidebar-rename-artifact.C_rjyh-t.png)
+![双击标题栏中的文件名后变为输入框，原名称自动全选，扩展名 .pdf 显示在输入框右侧](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/right-sidebar-rename-artifact.C_rjyh-t.png)
 
 - **只改文件名，扩展名不变**：扩展名（如 `.md`）显示在输入框右侧，不能修改；
 - **确认与取消**：按 `Enter` 或点击输入框以外的位置确认，按 `Esc` 取消并恢复原名称；使用中文输入法时，输入过程中的第一次 `Enter` 只用于确认候选词，不会提交；
@@ -154,7 +154,7 @@
 
 以渲染后的样子查看 `.md` 文件时，点击标题栏的**更多（⋯）→ 复制 Markdown**，会把当前文档完整的 Markdown 源码复制到剪贴板，复制成功后提示「已复制 Markdown」，没有成功时提示「复制失败」。
 
-![Markdown 产物标题栏「更多」菜单中的「复制 Markdown」](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/copy-markdown-menu.COY5qYpU.png)
+![Markdown 产物标题栏「更多」菜单中的「复制 Markdown」](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/copy-markdown-menu.COY5qYpU.png)
 
 - 剪贴板里只有 Markdown 源码这一种格式：粘贴到会话输入框得到可读的 Markdown 文本，粘贴到代码编辑器也原样保留；
 - 与直接「全选 \+ 复制」不同，后者会按粘贴位置的不同，得到渲染后的文字或源码；
@@ -168,7 +168,7 @@
 
 在右侧栏打开**本地 Excel** 后，选中单元格区域并**右键**，菜单第一行提供**「AI 编辑」**：点击即可直接对选中区域发起 AI 修改，不必再翻到选区右下角找入口（原入口仍然保留）。
 
-![本地 Excel 的右键菜单第一行「AI 编辑」](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/right-sidebar-excel-ai-edit.Bl-lmRkH.png)
+![本地 Excel 的右键菜单第一行「AI 编辑」](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/right-sidebar-excel-ai-edit.Bl-lmRkH.png)
 
 ## 变更
 
@@ -178,101 +178,108 @@
 
 WorkBuddy 的内置浏览器既支持手动操作，也支持 Agent 自动操作；Agent 还可操作你自行安装的 Chrome、Edge、QQ 浏览器等独立浏览器。
 
-### 默认浏览器多标签浏览
+### 内置浏览器与多标签浏览
 
 WorkBuddy 提供内置浏览器，你可以在右侧面板打开浏览器，点击标签栏的「\+」，在新标签页中选择**打开浏览器**，输入网址即可访问。支持同时打开多个浏览器标签页，方便在不同网页之间切换。
 
-![多标签浏览](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/browser-multitab.sf_Mas5P.png)
+![多标签浏览](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/browser-multitab.sf_Mas5P.png)
 
 首次使用前，进入**设置 \> 智能体 \> 浏览器操控**，点击**安装**，安装完成后，Agent 即可使用 WorkBuddy 内置浏览器执行网页任务。
 
 除了手动访问网页，你还可以让 Agent 自动使用内置浏览器完成网页操作。例如，让 Agent 打开指定网址、点击页面元素、输入内容、滚动页面或截取屏幕，也可以读取网页的标题、URL 和 DOM 信息。执行过程中，右侧面板会实时展示 Agent 当前操作的网页，对话流中也会显示相应的操作结果。
 
-### 网址栏访问与搜索
+### 网址访问与搜索
 
 浏览器顶部的网址栏既能输入网址，也能直接输入关键词，按 `Enter` 后：
 
 - 输入的是网址（如 `example.com`、`localhost:3000`）：直接访问；
 - 输入的是其他内容：使用搜狗搜索，并打开搜索结果页。
 
-![在网址栏输入关键词后，下方出现搜索入口](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/browser-omnibox-search.qfQFlqXh.png)
+![在网址栏输入关键词后，下方出现搜索入口](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/browser-omnibox-search.qfQFlqXh.png)
 
 输入过程中，网址栏下方首行是「搜索网页」，选择后即用搜狗搜索当前输入；使用一段时间后，下方还会列出匹配的**浏览历史**和**搜索历史**。可用鼠标点选，或用 `↑` `↓` 选择后按 `Enter`：选择浏览历史会直接打开该页面，选择搜索历史会用该关键词重新搜索。
 
-### 独立浏览器使用
+### 独立浏览器连接与使用
 
 除了内置浏览器，Agent 还支持操作你电脑上安装的 Chrome、Edge、QQ 浏览器等独立浏览器。与内置浏览器不同，独立浏览器使用的是对应浏览器的 WorkBuddy 扩展程序，安装后即可让 Agent 操作你自己的浏览器。
 
 进入**设置 \> 智能体 \> 浏览器操控**，在下方的多浏览器列表中找到需要使用的浏览器，点击右侧的**前往安装**。
 
-![在设置 > 智能体 > 浏览器操控中，点击浏览器右侧的前往安装](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/browser-extension-install.GIaGVUc2.png)
+![在设置 > 智能体 > 浏览器操控中，点击浏览器右侧的前往安装](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/browser-extension-install.GIaGVUc2.png)
 
 对应的扩展程序安装完成后，在浏览器工具栏中点击 WorkBuddy 扩展图标，确认扩展已连接。
 
-![浏览器工具栏 WorkBuddy 扩展图标弹窗，显示已连接状态与活跃会话](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/browser-extension-connected.VW9__Znr.png)
+![浏览器工具栏 WorkBuddy 扩展图标弹窗，显示已连接状态与活跃会话](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/browser-extension-connected.VW9__Znr.png)
 
 随后，你只需在对话中描述需要执行的网页任务，Agent 就会在独立浏览器中新建一个受控标签页，或接管你当前已经打开的标签页。你可以在设置页面的浏览器会话列表中查看本次会话及受控标签页，点击对应条目即可切换回相应页面。
 
 受控标签页仍然可以由你手动操作，Agent 的操作不会限制你正常使用浏览器。如果希望 Agent 处理已经手动打开的网页，直接在对话中说明即可，无需重新打开。会话结束后，受控标签页会从设置页的列表中移除，不影响浏览器本身的正常使用。
 
-### 登录态持久复用
+### 登录状态保持与账号隔离
 
-访问需要登录的页面（企业内网、SaaS 后台、社交 / 电商网站等）并登录后，登录态会**持续保留**：切换会话、新建标签页都不会丢失，便于持续操作。
+访问需要登录的页面（企业内网、SaaS 后台、社交 / 电商网站等）并登录后，浏览器会持续保留登录状态。切换会话或新建标签页时，登录状态不会丢失，无需重复登录，方便持续操作。
 
-### 账号隔离与数据清除
+浏览器登录状态按 WorkBuddy 账号隔离。同一台电脑切换不同 WorkBuddy 账号时，各账号的网站登录状态相互独立，不会串用。
 
-- 登录态**按账号隔离**：同一台电脑切换不同 WorkBuddy 账号，不会串用彼此的网站登录态；
-- 支持**主动清除**登录 Cookie 与缓存，清除后相关网站的登录状态将失效。
+### 页面操作与辅助工具
 
-点击浏览器右上角的**更多（⋯）**，将鼠标移到 **清除浏览数据** 上，会展开二级菜单：
+点击浏览器右上角的更多（⋯），可以对当前网页进行打开、链接复制、对话引用和页面显示等操作。
 
-![清除浏览数据](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/browser-clear-data.DOAynEE1.png)
-
-| 选项 | 作用 |
-| --- | --- |
-| **清除 Cookie** | 清除网站的 Cookie，相关网站的登录状态将失效，需要重新登录 |
-| **清除缓存** | 清除网站缓存的页面数据和本地存储，网站可能需要重新加载内容 |
-
-点击任一选项即可直接清除，清除成功后会提示「已清除浏览器 Cookies」或「已清除缓存」，失败时提示「清除失败，请重试」。
-
-提示
-
-**清除浏览数据** 只在浏览网页时出现；查看本地 HTML 产物时没有需要清理的网站数据，菜单中不会显示这一项。
-
-### 页面查找、缩放与截图
-
-点击浏览器右上角的**更多（⋯）**，菜单中提供以下页面工具：
-
-![浏览器右上角「更多」菜单](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/browser-more-menu.kuwScFtl.png)
+![图片说明](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/right-sidebar-1.CPauTGv3.png)
 
 | 菜单项 | 说明 |
 | --- | --- |
-| **查找页面内容** | 在当前网页中查找关键词，也可在浏览器页面内按 `Cmd+F` / `Ctrl+F` 打开 |
-| **缩放** | 点击 **−** / **\+** 缩小或放大页面，点击重置按钮恢复原始大小 |
-| **显示设备工具栏** | 打开设备调试工具栏，详见下方[设备调试工具栏](#设备调试工具栏) |
-| **截取屏幕截图** | 截取当前页面可视区域，并复制到剪贴板 |
+| **在独立窗口打开** | 在独立浏览器窗口中打开当前网页，方便单独查看和操作。 |
+| **在外部浏览器打开** | 使用系统外部浏览器打开当前网页。 |
+| **复制链接** | 复制当前网页的网址，方便分享或粘贴使用。 |
+| **添加到对话** | 将当前网页添加到对话中，作为后续提问和任务执行的参考内容。 |
+| **查找页面内容** | 在当前网页中查找关键词，也可按 `Cmd+F` / `Ctrl+F` 打开。 |
+| **缩放** | 点击 − / \+ 缩小或放大页面，点击重置按钮恢复原始大小。 |
+| **截取屏幕截图** | 截取当前页面可视区域，并自动复制到剪贴板，可直接粘贴使用。 |
+| **显示设备工具栏** | 打开设备调试工具栏，详见下方[设备调试工具栏](#设备调试工具栏)。 |
+| **清除浏览数据** | 展开二级菜单，可分别清除网站 Cookie 或缓存，详见下方[清除浏览数据](#清除浏览数据)。 |
 
-**查找**：输入关键词后，可通过上一个 / 下一个按钮在匹配项之间跳转，按 `Esc` 关闭查找条。
+#### 设备调试工具栏
+
+设备调试工具栏用于模拟不同设备的页面视口，方便开发和文档人员检查网页在不同设备尺寸下的布局、元素排列和显示效果，辅助进行响应式页面调试。
+
+![图片说明](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/right-sidebar-2.BrdEpJ-J.png)
+
+在设备下拉列表中，支持切换**手机 / 平板 / 桌面**视口，查看对应的视口宽高，也可以自定义视口宽度和高度。
+
+注意
+
+设备视口模拟主要用于检查不同屏幕尺寸下的页面表现，不能完全替代真实设备上的兼容性和交互测试。
+
+#### 清除浏览数据
+
+支持主动清除浏览器中的网站 Cookie 和缓存，可用于解决登录状态异常、页面缓存导致的内容显示不一致等问题。
+
+![图片说明](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/right-sidebar-3.BNzgvNaY.png)
+
+| 选项 | 说明 |
+| --- | --- |
+| **清除 Cookie** | 清除网站的 Cookie，相关网站的登录状态将失效，需要重新登录。 |
+| **清除缓存** | 清除网站缓存的页面数据和本地存储，网站可能需要重新加载内容。 |
+
+点击任一选项即可直接清除。清除成功后，会提示「已清除浏览器 Cookies」或「已清除缓存」；清除失败时，会提示「清除失败，请重试」。
 
 提示
 
-对话区顶部的 `Cmd+F` / `Ctrl+F` 搜索的是对话内容；焦点在浏览器页面里时，同样的快捷键查找的是当前网页。
+- 清除 Cookie 后，相关网站需要重新登录，请谨慎操作。
+- **清除浏览数据**仅在浏览网页时出现；查看本地 HTML 产物时，菜单中不会显示这一项。本地 HTML 产物的「更多」菜单提供同样的工具，详见[查看 HTML 产物](./Library/Content-Management)。
+### 浏览器刷新
 
-**缩放**：也可使用 `Cmd` / `Ctrl` 加 `+`、`-`、`0` 放大、缩小和重置。使用触控板时，还可以双指捏合放大查看页面局部细节。
+点击地址栏右侧的刷新按钮，或使用快捷键重新加载当前网页：
 
-**截图**：截图完成后会提示「截图已复制到剪贴板」，可直接粘贴使用。
+- **普通刷新**：按 `Cmd+R`（macOS）/ `Ctrl+R`（Windows）/ `F5`（Windows），重新加载当前网页。
+- **忽略缓存刷新**：按 `Cmd+Shift+R`（macOS）/ `Ctrl+Shift+R`（Windows），忽略缓存重新加载页面资源，以获取最新内容。
 
-本地 HTML 产物的「更多」菜单提供同样的工具，详见[查看 HTML 产物](./Library/Content-Management)。
+提示
 
-### 设备调试工具栏
-
-点击浏览器右上角的**更多（⋯）→ 显示设备工具栏**，即可在浏览器顶部打开设备工具栏，一键切换**手机 / 平板 / 桌面**视口，或自定义宽高，方便验证页面在不同设备下的响应式表现。
-
-![设备调试工具栏](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/browser-device-toolbar.CW3QxART.png)
-
-在设备下拉列表中，每个设备只显示名称，将鼠标悬停在某个设备上，可以查看它的视图宽高，例如 `2560×1440`。
-
-### 元素选择与截图标注
+- 刷新仅作用于当前标签页，不影响其他标签页。
+- 刷新快捷键仅在焦点位于内置浏览器区域时生效，不会重新加载整个应用窗口。
+### 页面元素选择与截图标注
 
 浏览网页时，可以把选中的页面元素或圈画区域作为上下文加入对话，无需反复截图、复制和解释位置。
 
@@ -284,19 +291,6 @@ WorkBuddy 提供内置浏览器，你可以在右侧面板打开浏览器，点�
 ## 终端
 
 在新标签页选择**打开终端**，即可在右侧边栏中执行命令。可以同时打开多个终端标签页，标签标题显示当前所用的命令行或正在运行的程序名。
-
-## 消息中心
-
-点击左侧边栏底部的**铃铛**图标，唤起**消息中心**：消息中心以整页形式平铺展示（替代旧版弹框样式），可呈现更多消息内容。点击右上角 **×** 或再次点击铃铛即可退出；没有消息时显示「暂无消息」。
-
-**消息类型与交互**：
-
-| 消息 | 说明 | 点击行为 |
-| --- | --- | --- |
-| **任务操作待您确认** | 任务有操作需要你的确认，请点击查看 | 点击直接跳转到对应任务 |
-| **任务已成功完成** | 任务执行完成，请点击查看结果 | 点击直接跳转到对应任务 |
-
-![消息中心](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/right-sidebar-notification.B0am2Q5Q.png)
 
 ## 声明
 

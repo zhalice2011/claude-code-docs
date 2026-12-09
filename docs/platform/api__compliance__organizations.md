@@ -290,7 +290,7 @@ the work it does per request. Follow `next_page` until it is `null`.
 
   Opaque pagination token from a previous response's `next_page` field. Pass this to retrieve the next page of results. Clients should treat this value as an opaque string and not attempt to parse or interpret its contents, as the format may change without notice.
 
-- `user_ids: optional array of string`
+- `"user_ids[]": optional array of string`
 
   Restrict the list to these users (max 10 per request). An entry that does not name a current member of the organization matches nothing. Omit to list every eligible member. Enumerate IDs via `GET /v1/compliance/organizations/{org_uuid}/users`.
 
@@ -731,7 +731,7 @@ restricted to a single organization.
 
       default: boolean
 
-    - `name: "access_transparency_enabled" or "ai_powered_artifacts_enabled" or "api_workbench_feedback_collection_enabled" or 71 more`
+    - `name: "access_transparency_enabled" or "ai_powered_artifacts_enabled" or "api_workbench_feedback_collection_enabled" or 76 more`
 
       - `"access_transparency_enabled"`
 
@@ -831,6 +831,14 @@ restricted to a single organization.
 
       - `"content_redaction_enabled"`
 
+      - `"cowork_act_without_asking_mode_enabled"`
+
+      - `"cowork_auto_mode_enabled"`
+
+      - `"cowork_mcp_always_allow_enabled"`
+
+      - `"cowork_otlp_export_configured"`
+
       - `"desktop_extension_allowlist_enabled"`
 
       - `"directory_sync_enabled"`
@@ -852,6 +860,8 @@ restricted to a single organization.
       - `"member_usage_dashboard_visible"`
 
       - `"memory_enabled"`
+
+      - `"office_agents_otlp_export_configured"`
 
       - `"org_wide_skill_sharing_enabled"`
 

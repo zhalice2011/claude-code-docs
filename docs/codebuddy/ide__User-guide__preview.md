@@ -18,7 +18,7 @@ text
 
 **修改代码不等于已经打开预览。** 需要服务正常运行、地址正确，并完成打开预览的操作。计划模式即使能选择 `/preview` 技能，也不能启动服务或调用该预览工具；仅回答模式不提供该技能与工具。两种模式下仍可手动打开网页。小程序工程使用专门的编译预览卡片，见 [小程序预览](./MiniProgram)。
 
-![AI 打开预览](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/Pasted%20image%2020260112184935.DbwYX4_O.png)
+![AI 打开预览](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/Pasted%20image%2020260112184935.DbwYX4_O.png)
 
 ### 手动打开
 
@@ -28,9 +28,9 @@ text
 
 打开浏览器不会安装依赖或启动开发服务。服务停止后，浏览器标签仍可能保留，但页面无法正常加载。
 
-![手动打开预览](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/preview-1.7CWlMXQy.png)
+![手动打开预览](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/preview-1.7CWlMXQy.png)
 
-![预览效果](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/Pasted%20image%2020260112194052.C4oJcsqS.png)
+![预览效果](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/Pasted%20image%2020260112194052.C4oJcsqS.png)
 
 ## 选中元素，反馈问题
 
@@ -56,9 +56,9 @@ text
 
 打开标注框中的「批量编辑」后，`Enter` 变为**加入堆栈**，不会立即发送。可以继续标注其他位置，再从堆栈统一「发送」；每次最多保留 20 条。发送失败时检查标注是否仍在堆栈或输入框中，不要误以为已经交给 AI。
 
-![选中元素](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/Pasted%20image%2020260112194510.DZCOryYq.png)
+![选中元素](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/Pasted%20image%2020260112194510.DZCOryYq.png)
 
-![调整效果](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/Pasted%20image%2020260112193338.CJ-3FldS.png)
+![调整效果](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/Pasted%20image%2020260112193338.CJ-3FldS.png)
 
 ## 查看控制台，把错误交给 AI
 
@@ -68,7 +68,7 @@ text
 
 点击按钮只把错误作为 **Web Error 上下文加入聊天输入框**，不是立即发送或自动修复。补充问题说明并发送消息后，AI 才会结合错误排查；服务启动失败等终端错误，需要另行提供。
 
-![发送错误](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/Pasted%20image%2020260112214932.CzAEWut_.png)
+![发送错误](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/Pasted%20image%2020260112214932.CzAEWut_.png)
 
 ## 让 AI 检查页面（@Browser）
 

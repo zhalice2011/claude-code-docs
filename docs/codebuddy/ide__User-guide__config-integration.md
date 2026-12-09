@@ -38,13 +38,13 @@ Supabase 是一个开源的后端服务平台，主要提供：
 
 1. 在集成入口中找到 **Supabase**，点击连接。
 
-![连接 Supabase](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/config-integration-connect-supabase.DiQaKvk-.png)
+![连接 Supabase](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/config-integration-connect-supabase.DiQaKvk-.png)
 2. 在浏览器中登录或注册 Supabase 账号，完成授权。
 
-![登录 Supabase](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/Pasted%20image%2020260112204630.4gkNjt-Z.png)
+![登录 Supabase](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/Pasted%20image%2020260112204630.4gkNjt-Z.png)
 3. 选择要使用的组织与项目，完成连接。
 
-![选择项目](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/Pasted%20image%2020260112204855.CJ8f6lOY.png)
+![选择项目](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/Pasted%20image%2020260112204855.CJ8f6lOY.png)
 
 连接后：
 
@@ -57,10 +57,10 @@ Supabase 是一个开源的后端服务平台，主要提供：
 
 1. 打开 WorkBuddy Code 设置，切换到「集成」页。
 
-![集成页](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/config-integration-disconnect-tcb-2.BAlJ66KY.png)
+![集成页](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/config-integration-disconnect-tcb-2.BAlJ66KY.png)
 2. 在 Supabase 项目右侧点击「禁用」。
 
-![禁用 Supabase](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/config-integration-disconnect-supabase-3.Dz2KlVie.png)
+![禁用 Supabase](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/config-integration-disconnect-supabase-3.Dz2KlVie.png)
 
 ## Tencent CloudBase
 
@@ -77,7 +77,7 @@ Tencent CloudBase（简称 TCB）是腾讯云的云原生一体化开发平台�
 
 1. 在集成入口中找到 **Tencent CloudBase**，点击连接。
 
-![连接 CloudBase](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/config-integration-tcb-1.UBi5X3TM.png)
+![连接 CloudBase](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/config-integration-tcb-1.UBi5X3TM.png)
 2. 登录腾讯云账号并完成授权。
 
 | 登录授权 | 选择环境 |
@@ -85,15 +85,15 @@ Tencent CloudBase（简称 TCB）是腾讯云的云原生一体化开发平台�
 | 登录授权 | 选择环境 |
 3. 连接成功后，在对话中描述需求即可，例如「用 CloudBase 为这个应用添加用户注册登录」。
 
-![使用 CloudBase](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/config-integration-use-tcb-1.DlQ-D54I.png)
+![使用 CloudBase](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/config-integration-use-tcb-1.DlQ-D54I.png)
 
-![CloudBase](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/cloudbase.DjnO-MXB.png)
+![CloudBase](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/cloudbase.DjnO-MXB.png)
 
 ### 断开 CloudBase
 
 在 WorkBuddy Code 设置的「集成」页中，点击 CloudBase 右侧的「禁用」。
 
-![断开 CloudBase](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/config-integration-disconnect-tcb-3.Dr-47v8x.png)
+![断开 CloudBase](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/config-integration-disconnect-tcb-3.Dr-47v8x.png)
 
 ## 集成与 MCP 的关系
 

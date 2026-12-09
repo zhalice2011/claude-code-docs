@@ -19,9 +19,9 @@ WorkBuddy 可以根据需求生成网站应用，按需接入云数据库、身�
 
 你可以通过以下三种方式创建：
 
-1. 在 WorkBuddy 首页办公场景选择 **代码开发** 胶囊，在输入框描述你的网站需求即可开始创建；也可以直接选用首页给出的推荐提示词。
+1. 在 WorkBuddy 首页选择**代码开发**胶囊，在输入框描述你的网站需求即可开始创建；也可以直接选用首页给出的推荐提示词。
 
-![在首页选中代码开发胶囊并描述网站需求](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/webapp-create-scene-5110.CpQk8L3K.png)
+![图片说明](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/web-app-5.DIdglQlv.png)
 
 2. 直接用自然语言描述需求，并明确说明要制作网站应用。
 
@@ -45,7 +45,7 @@ WorkBuddy 可以根据需求生成网站应用，按需接入云数据库、身�
 
 ## 开启云服务
 
-当应用需要保存数据、用户登录或上传文件时，WorkBuddy 会在生成过程中询问是否开启对应云服务。确认后 WorkBuddy 会继续完成相关配置，无需手动填写技术参数。具体的功能介绍和使用方式请参见[云服务](./Cloud-Services)。
+当应用需要保存数据、用户登录或上传文件时，WorkBuddy 会在生成过程中询问是否开启对应云服务。确认后 WorkBuddy 会继续完成相关配置，无需手动填写技术参数。
 
 | 对应能力 | 使用场景 |
 | --- | --- |
@@ -54,35 +54,64 @@ WorkBuddy 可以根据需求生成网站应用，按需接入云数据库、身�
 | 文件存储 | 上传并保存图片或附件 |
 | 数据统计 | 查看用户数量和注册趋势 |
 
-你可以点击应用标题旁的「云服务」进行管理。
+点击应用标题旁的**云服务**。
 
-![点击应用标题旁的云服务](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/webapp-cloud-entry.BYkfGfvj.png)
+![点击应用标题旁的云服务](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/webapp-cloud-entry.BYkfGfvj.png)
 
-![云服务管理面板](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/webapp-cloud-panel.Cccy6ONU.png)
+进入云服务页面进行管理，具体的功能介绍和使用方式请参见[云服务](./Cloud-Services)。
+
+![云服务管理面板](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/webapp-cloud-panel.Cccy6ONU.png)
 
 ## 发布网站应用
 
-![点击预览区工具栏中的分享](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/webapp-publish-share.CYsjb0rG.png)
+应用制作完成后，点击预览区工具栏中的**分享**。
 
-![网站应用分享面板](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/webapp-publish-panel.CigFdgNM.png)
+![点击预览区工具栏中的分享](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/webapp-publish-share.CYsjb0rG.png)
 
-应用制作完成后，点击预览区工具栏中的「分享」，也可以直接在对话中说「发布」、「上线」，即可获得独立的网站链接。发布后，任何获得链接的人都可以访问应用。
+出现分享弹窗，点击**发布**。发布前，建议检查用户能否正常登录、提交的数据是否成功保存，以及不同角色看到的内容是否符合权限设置。同时确认页面及其中展示的数据适合对外公开，避免敏感信息随应用一同发布。
 
-发布前，建议检查用户能否正常登录、提交的数据是否成功保存，以及不同角色看到的内容是否符合权限设置。同时确认页面及其中展示的数据适合对外公开，避免敏感信息随应用一同发布。
+![网站应用分享面板](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/webapp-publish-panel.CigFdgNM.png)
 
+也可以直接在对话中说**发布**、**上线**，即可获得独立的网站链接。发布后，任何获得链接的人都可以访问应用。
+
+### 修改平台发布链接
+
+发布应用后，平台会生成专属链接。如果希望链接更容易识别和分享，可以修改其中的**应用标识段**。环境标识和平台根域名由平台固定，不支持修改。
+
+以下两个入口均可修改应用标识，操作结果保持一致：
+
+- 在发布后分享面板的**网站链接**右侧点击**域名设置**，进入修改页面。
+
+![图片说明](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/web-app-1.p5SFvdLB.png)
+
+![图片说明](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/web-app-2.iAxT7lVR.png)
+
+- 进入**设置** \> **数据管理** \> **应用**，在对应应用卡片的「…」菜单中点击**域名设置**。
+
+![图片说明](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/web-app-4.DB7dOPdi.png)
+
+应用标识需符合平台格式和可用性要求，输入及保存时平台会进行校验，不符合要求时按页面提示调整。每个应用的修改次数有限，剩余次数、下次刷新时间和近期修改记录可在**域名设置**面板查看。
+
+注意事项
+
+修改应用标识需要二次确认，确认后将产生以下影响：
+
+- **原链接立即失效：** 修改确认后，新链接立即生效，请提前通知旧链接的使用者，并更新已分享的链接。
+- **原标识暂时无法使用：** 修改后进入释放冷却期，约 3 天后才可能重新使用，最长 5 天。期间任何账号均无法申请使用，期满后自动释放，不另行通知。删除应用时，标识段同样按此规则释放。
+- **重新发布应用不会改变现有链接：** 只有主动修改应用标识才会更换链接。
 ### 更新和下线应用
 
-修改应用后，线上版本不会自动变化。重新打开分享面板点击「更新」，或者直接在对话中说“更新发布”，即可同步修改。更新后访问链接保持不变，已经分享出去的链接会直接打开新版本。
+修改应用后，线上版本不会自动变化。重新打开分享面板点击**更新**，或者直接在对话中说“更新发布”，即可同步修改。更新后访问链接保持不变，已经分享出去的链接会直接打开新版本。
 
-![已发布应用的分享面板，支持更新和下线](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/webapp-publish-update.Bjh1cc-s.png)
+![图片说明](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/web-app-3.Clnkkaf1.png)
 
-如果暂时不希望别人继续访问，可以在分享面板中点击「下线」，或者直接在对话中说“下线这个应用”。下线后，原链接将无法打开，但应用和云服务中的数据仍会保留。
+如果暂时不希望别人继续访问，可以在分享面板中点击**下线**，或者直接在对话中说“下线这个应用”。下线后，原链接将无法打开，但应用和云服务中的数据仍会保留。
 
 ## 管理已发布的应用
 
-![在设置的数据管理中查看已发布的应用](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/webapp-manage-apps.Db7zSTYT.png)
+![在设置的数据管理中查看已发布的应用](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/webapp-manage-apps.Db7zSTYT.png)
 
-进入「设置 \> 数据管理 \> 应用」，可以集中查看所有应用、查看发布链接，并管理云服务和发布状态。需要继续修改时，可以点击对应的任务名回到对话中提出修改要求。
+进入**设置** \> **数据管理** \> **应用**，可以集中查看所有应用、查看发布链接，并管理云服务和发布状态。需要继续修改时，可以点击对应的任务名回到对话中提出修改要求。
 
 如果只是暂时不想公开，请选择下线，应用和数据仍会保留。只有确定不再需要时再删除应用，删除后应用和云服务数据无法恢复，请提前导出需要保留的内容。
 
