@@ -34,8 +34,8 @@
 
 ### PPT
 
-![办公文档套件效果示意](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/pptskill-1.Df_mo19q.png)
+![办公文档套件效果示意](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/pptskill-1.Df_mo19q.png)
 
 ### 图表
 
-![图片说明](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/office-document-suite-2.BtJvC-n3.png)
+![图片说明](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/office-document-suite-2.BtJvC-n3.png)

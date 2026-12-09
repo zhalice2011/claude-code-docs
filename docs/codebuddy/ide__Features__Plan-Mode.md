@@ -18,7 +18,7 @@
 - 你配置的 MCP、Skill、Subagent 没有按预期使用
 - 最关键的是，它漏掉了优惠券功能
 
-![AI开发痛点场景图](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/AI%E5%BC%80%E5%8F%91%E7%97%9B%E7%82%B9%E5%9C%BA%E6%99%AF%E5%9B%BE.B2vs2hm8.png)
+![AI开发痛点场景图](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/AI%E5%BC%80%E5%8F%91%E7%97%9B%E7%82%B9%E5%9C%BA%E6%99%AF%E5%9B%BE.B2vs2hm8.png)
 
 **问题的根源**：AI 收到指令就立即动手，缺少对齐需求、拆解任务、确认方向的**规划**环节。
 
@@ -45,7 +45,7 @@
 
 计划模式下 AI 只调研、不修改项目代码。为此，权限档会固定为「默认权限」，退出计划模式后恢复你原来的选择。
 
-![选择计划模式](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/newplan-planmode.B4SGfXbZ.png)
+![选择计划模式](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/newplan-planmode.B4SGfXbZ.png)
 
 ### 2\. 调研与澄清
 
@@ -76,7 +76,7 @@ AI 会先阅读相关代码、文档和配置，必要时把调研工作交给�
 | **验证方式** | 如何确认改动正确，如需要运行的测试 |
 | **风险与取舍** | 需要你知晓或确认的地方 |
 
-![计划内容](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/newplan-overview.wtrz3iQs.png)
+![计划内容](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/newplan-overview.wtrz3iQs.png)
 
 **审阅时建议检查：**
 
@@ -103,7 +103,7 @@ AI 会先阅读相关代码、文档和配置，必要时把调研工作交给�
 
 执行过程中仍可以随时补充要求或纠正方向，见 [对话协作](./../User-guide/Collaboration)。
 
-![执行状态](https://download.codebuddy.cn/web/docs/ec01b97ba9c893084998934c98e50a844236d050/docs/static/newplan-build._j7rL8xO.png)
+![执行状态](https://download.codebuddy.cn/web/docs/588608e8df519fd780d384beffd673bc9e136952/docs/static/newplan-build._j7rL8xO.png)
 
 | 执行中 | 任务进度 |
 | --- | --- |

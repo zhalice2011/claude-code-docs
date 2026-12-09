@@ -101,15 +101,15 @@
     "agents-and-tools__agent-skills__best-practices.md": {
       "original_url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices",
       "original_md_url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices.md",
-      "hash": "cb3f49125d6716342b369145655ec8a129a2baeaff3dd56b3087758f9674bd54",
-      "last_updated": "2026-10-27T21:38:27.625514",
+      "hash": "ffc4f3747f0928f4f73b3582b3ab145c7bf80e171bf90bc42f0ba4d035aa0d3a",
+      "last_updated": "2026-12-09T03:03:53.419371",
       "source": "platform"
     },
     "agents-and-tools__agent-skills__claude-api-skill.md": {
       "original_url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/claude-api-skill",
       "original_md_url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/claude-api-skill.md",
-      "hash": "63892cbfeba8857d034b4286683458478d9ebd5726d6c7a20ea41a9cdefb2257",
-      "last_updated": "2026-11-20T19:27:41.457178",
+      "hash": "31c9db572d83020cb3840a9710cb4ec3044f969a38ece67064a791f05397e2c6",
+      "last_updated": "2026-12-09T03:03:54.113540",
       "source": "platform"
     },
     "agents-and-tools__agent-skills__enterprise.md": {
@@ -122,8 +122,8 @@
     "agents-and-tools__agent-skills__overview.md": {
       "original_url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview",
       "original_md_url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview.md",
-      "hash": "29342e76285612e3c962022c23580b0e08981f604703a20aaf21d72ebf15e160",
-      "last_updated": "2026-12-02T00:44:41.396381",
+      "hash": "a136d153bec979c2d7ad0acd6997f0278729ad889fe6d78c3d6acfc0bfea3cd3",
+      "last_updated": "2026-12-09T03:03:55.483240",
       "source": "platform"
     },
     "agents-and-tools__agent-skills__quickstart.md": {
@@ -262,8 +262,8 @@
     "agents-and-tools__tool-use__define-tools.md": {
       "original_url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools",
       "original_md_url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools.md",
-      "hash": "589657c0ed125f3f3a21f2a12d4d3ed65cd774c065e6595bd045d2f43f6f90b8",
-      "last_updated": "2026-12-02T00:44:54.003461",
+      "hash": "01e7f034b89a34e1931448cdc417ed73be2da8325bfb9d9570a86993a933a011",
+      "last_updated": "2026-12-09T03:04:09.559485",
       "source": "platform"
     },
     "agents-and-tools__tool-use__fine-grained-tool-streaming.md": {
@@ -402,8 +402,8 @@
     "api__beta.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta.md",
-      "hash": "7eecab0ed5e549e8fd8c449d24cf0b9152318301bab6d8ef54a6322d6d949834",
-      "last_updated": "2026-12-08T17:29:28.781713",
+      "hash": "e86dbb473798354df64af8ea24484bf5436ee6c647fc70bdb098b020cd3f44e7",
+      "last_updated": "2026-12-09T03:04:23.440731",
       "source": "platform"
     },
     "api__beta-headers.md": {
@@ -472,57 +472,57 @@
     "api__beta__compliance.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/compliance",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/compliance.md",
-      "hash": "77d7d8b15282bb077ca399ad9955f1b1af55149a925d5415b577b3fc576129e6",
-      "last_updated": "2026-12-08T17:29:34.444049",
+      "hash": "fa4fd4171daaf931019796896597f3fd5614d32f28952c13d8ac27d71754b82c",
+      "last_updated": "2026-12-09T03:04:30.237441",
       "source": "platform"
     },
     "api__beta__compliance__review.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/compliance/review",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/compliance/review.md",
-      "hash": "407115354328e6a70af31432b0dc45fc58be1d24c0711064c6b73518a9aa65c4",
-      "last_updated": "2026-12-08T17:29:35.016900",
+      "hash": "1ee1ed31b9a0d79206d3ee25e97df2281bc58f556ea05b518f909c26d05a9f93",
+      "last_updated": "2026-12-09T03:04:30.913246",
       "source": "platform"
     },
     "api__beta__compliance__review__cases.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/compliance/review/cases",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/compliance/review/cases.md",
-      "hash": "9f02f1b4635c6a7624e9a775bb39dfc6955cfdb2ee89b62d8d484f8e9a57da72",
-      "last_updated": "2026-12-08T17:29:35.595880",
+      "hash": "524cedad96bb0d82e73c748412c141fde8512464c80616d68f69613f1c1b78ad",
+      "last_updated": "2026-12-09T03:04:31.568383",
       "source": "platform"
     },
     "api__beta__compliance__review__cases__list.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/compliance/review/cases/list",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/compliance/review/cases/list.md",
-      "hash": "02e047b11d4daee7547ed0fd9a0b03ed299dd5d0e02cfa12ee8fd2fc639ca077",
-      "last_updated": "2026-12-08T17:29:36.143526",
+      "hash": "1a54709e45e8d4f6540ebae0d94c7b570403c1de38e4f21cdd0668d62d91d2c1",
+      "last_updated": "2026-12-09T03:04:32.227292",
       "source": "platform"
     },
     "api__beta__compliance__review__cases__respond.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/compliance/review/cases/respond",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/compliance/review/cases/respond.md",
-      "hash": "190fd533b743b19b8bdcd37d67e525263f7b2551fafaa8cf82ff16312e5e517c",
-      "last_updated": "2026-12-08T17:29:36.687317",
+      "hash": "f954906c97cdf2b5642f9f1ee5e9acd95fa24c0aa9bf9900f11948233fe99dfc",
+      "last_updated": "2026-12-09T03:04:32.921007",
       "source": "platform"
     },
     "api__beta__compliance__review__cases__retrieve.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/compliance/review/cases/retrieve",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/compliance/review/cases/retrieve.md",
-      "hash": "34417aee76a14972e1778aa4df2bcb80bdbeed4da7028bb141b6372b8e480217",
-      "last_updated": "2026-12-08T17:29:37.232074",
+      "hash": "8db69a89a8c68ea815fd269cfd1839d398cb142bc1eb423cade5327eed0a7526",
+      "last_updated": "2026-12-09T03:04:33.589579",
       "source": "platform"
     },
     "api__beta__compliance__review__items.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/compliance/review/items",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/compliance/review/items.md",
-      "hash": "976c36b228ca68f96380cc4c3e14d67ac60f6d1e7f133ca8caf00e54445f0554",
-      "last_updated": "2026-12-08T17:29:37.859202",
+      "hash": "24432d1b8c2e1dd6a3c796c0f648d8d29036c5dffc656e0a877e937d31944c40",
+      "last_updated": "2026-12-09T03:04:34.379772",
       "source": "platform"
     },
     "api__beta__compliance__review__items__retrieve.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/compliance/review/items/retrieve",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/compliance/review/items/retrieve.md",
-      "hash": "5776cb93111e9b89035b809fd7b64346a21afefc661eb76cac54f9f86d834aa7",
-      "last_updated": "2026-12-08T17:29:38.449994",
+      "hash": "6f6feb6ec8724ad05f19b017e83b96e7cd75890dd2d72de4a76fd26a815cbfa1",
+      "last_updated": "2026-12-09T03:04:35.061265",
       "source": "platform"
     },
     "api__beta__compliance__review__notices.md": {
@@ -941,15 +941,15 @@
     "api__beta__messages.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/messages",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/messages.md",
-      "hash": "c196a1436c106a9c36b09a69edded81e102e3ac0067dd5a2515d7a4b4213bbef",
-      "last_updated": "2026-12-08T17:30:12.057585",
+      "hash": "a89d7d57a7684bc8ad1064c3936b0b21ebfeddee2538cc6f287342aed8c6cec0",
+      "last_updated": "2026-12-09T03:05:15.108008",
       "source": "platform"
     },
     "api__beta__messages__batches.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/messages/batches",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/messages/batches.md",
-      "hash": "b785f4d1a75ebc4eb98ffa708e5f11abb4c54137d848fe34f68c704aebd03e70",
-      "last_updated": "2026-12-08T17:30:12.699511",
+      "hash": "b2d0a0ec29d1fff5a494dfaecf2af103b2716f87c6a5e2dde76dcf558e15f50e",
+      "last_updated": "2026-12-09T03:05:15.850956",
       "source": "platform"
     },
     "api__beta__messages__batches__cancel.md": {
@@ -962,8 +962,8 @@
     "api__beta__messages__batches__create.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/messages/batches/create",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/messages/batches/create.md",
-      "hash": "09edf738036fc33f6bc5c8c4e6aba7520150f02f3e6116397cb2ff67ef352c72",
-      "last_updated": "2026-12-08T17:30:13.832415",
+      "hash": "873d7aa4dc9ce9082d465b652f0531332956e35a81aceadf7e66a80cd54150a3",
+      "last_updated": "2026-12-09T03:05:17.180901",
       "source": "platform"
     },
     "api__beta__messages__batches__delete.md": {
@@ -983,8 +983,8 @@
     "api__beta__messages__batches__results.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/messages/batches/results",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/messages/batches/results.md",
-      "hash": "60657dbc734d18adedb43df128ef6feafd8b3230058304ab2f11b3050cf1cd20",
-      "last_updated": "2026-12-08T17:30:15.540483",
+      "hash": "606f22ff11b310046fefdbf192f10cfd795e09c4abc42bfffcd372acc7fed3a6",
+      "last_updated": "2026-12-09T03:05:19.217146",
       "source": "platform"
     },
     "api__beta__messages__batches__retrieve.md": {
@@ -997,15 +997,15 @@
     "api__beta__messages__count_tokens.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/messages/count_tokens",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/messages/count_tokens.md",
-      "hash": "6da7450f4df818ee25762d54f032af3238b6905ab65382355dfb3c9ff9a686b4",
-      "last_updated": "2026-12-08T17:30:16.672793",
+      "hash": "c47a5121e96f6484e03b762de797bf28eb8d46a0a30492b4f863f59ae6e056d1",
+      "last_updated": "2026-12-09T03:05:20.495672",
       "source": "platform"
     },
     "api__beta__messages__create.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/messages/create",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/messages/create.md",
-      "hash": "66519126de21b88a73c84a3ed947e8d9a99cac2ec162966d17e338919799244e",
-      "last_updated": "2026-12-08T17:30:17.276188",
+      "hash": "7f78e708e4c54154f42e5878c9bd7b6f8243712e7a398887f99cfe4999de6248",
+      "last_updated": "2026-12-09T03:05:21.196663",
       "source": "platform"
     },
     "api__beta__models.md": {
@@ -1032,8 +1032,8 @@
     "api__beta__organization.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/organization",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/organization.md",
-      "hash": "dcce3b962f685f5597fa59418a61fd531e01f9d54d24a6e7af708155dff0c7ed",
-      "last_updated": "2026-12-08T17:30:19.612601",
+      "hash": "f11dc025400ccc1cabe98995900836c0f698e7752555d2efc3f0ea324cede006",
+      "last_updated": "2026-12-09T03:05:24.001922",
       "source": "platform"
     },
     "api__beta__organization__analytics.md": {
@@ -1515,8 +1515,8 @@
     "api__beta__organization__compliance_settings.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/organization/compliance_settings",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/organization/compliance_settings.md",
-      "hash": "93a1822ae7cfe9d91ab03f65644920c21e3fee9d15fc298c7a973f40d4148a5c",
-      "last_updated": "2026-12-08T17:30:58.612621",
+      "hash": "00d8b101d60b83515a6d5b6eeaa37f3a29bdb519eaaf647d26b453a88da86ce5",
+      "last_updated": "2026-12-09T03:06:09.775668",
       "source": "platform"
     },
     "api__beta__organization__compliance_settings__retrieve.md": {
@@ -1529,8 +1529,8 @@
     "api__beta__organization__compliance_settings__update.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/organization/compliance_settings/update",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/organization/compliance_settings/update.md",
-      "hash": "4963c779161647d2de0c48bc4acaa0e6ee08a75f5499d891f540f6d0214cac96",
-      "last_updated": "2026-12-08T17:30:59.706105",
+      "hash": "ac25cdbfc5aa6f7f5a9904b34ee910d24b509370023815045de610b985ec663b",
+      "last_updated": "2026-12-09T03:06:11.110037",
       "source": "platform"
     },
     "api__beta__organization__cost_report.md": {
@@ -1921,15 +1921,15 @@
     "api__beta__organization__plugins.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/organization/plugins",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/organization/plugins.md",
-      "hash": "60a46d8df53921c5663519b448f9b88c4e692190edb4fc32210dee9da8ad0ff6",
-      "last_updated": "2026-12-08T17:31:30.631017",
+      "hash": "26a90fada376ec9510193b40eb80afe92f10c2a34e0369a62e2f9fb425ea4d9a",
+      "last_updated": "2026-12-09T03:06:47.735627",
       "source": "platform"
     },
     "api__beta__organization__plugins__create.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/organization/plugins/create",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/organization/plugins/create.md",
-      "hash": "a4a02af1d368ebcc9fbb5d5b449bb6b00a7a20452480459472dd4793db6a3d53",
-      "last_updated": "2026-12-08T17:31:31.177481",
+      "hash": "ef151e3e24e93752ab0c91d01370c805b600448cd2a403956b345fdbf2633487",
+      "last_updated": "2026-12-09T03:06:48.404728",
       "source": "platform"
     },
     "api__beta__organization__plugins__delete.md": {
@@ -1998,22 +1998,22 @@
     "api__beta__organization__plugins__update.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/organization/plugins/update",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/organization/plugins/update.md",
-      "hash": "ef771574490e16f39550749f5c806fa00aeca762f73ff4d1af73668afbdfcc2b",
-      "last_updated": "2026-12-08T17:31:36.745476",
+      "hash": "abb17ea7bc4d31d9b339709fd137c267d97b5a2db63c0a1aecebade637499e9a",
+      "last_updated": "2026-12-09T03:06:54.996971",
       "source": "platform"
     },
     "api__beta__organization__plugins__versions.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/organization/plugins/versions",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/organization/plugins/versions.md",
-      "hash": "9aeca4eedaaaf3b533a9c646bf610a5e509ed8b0292e12b99e06038169334e2a",
-      "last_updated": "2026-12-08T17:31:37.310481",
+      "hash": "54f7c4d1f7c9ac470f08eadb88c2cc5c896aacb953b096e478b9fa1dcdcaabd8",
+      "last_updated": "2026-12-09T03:06:55.664527",
       "source": "platform"
     },
     "api__beta__organization__plugins__versions__create.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/organization/plugins/versions/create",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/organization/plugins/versions/create.md",
-      "hash": "7be60cdbc152935795c263730a7f4cfd583ff4b53248034a9032d3bdfa3c8512",
-      "last_updated": "2026-12-08T17:31:37.868130",
+      "hash": "38d112e75694ec5ce901c410ec9de8ef873c1c2fa733074fad687fff997be1d1",
+      "last_updated": "2026-12-09T03:06:56.316708",
       "source": "platform"
     },
     "api__beta__organization__plugins__versions__download.md": {
@@ -2362,36 +2362,36 @@
     "api__beta__organization__telemetry_destinations.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/organization/telemetry_destinations",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/organization/telemetry_destinations.md",
-      "hash": "d17585f280fd75ef1fa28bee8ed0a3a80370ac8756caeaf369c0e758f222d2b2",
-      "last_updated": "2026-12-08T17:32:05.591277",
+      "hash": "ffb8f4abf2fda4022b0aaf423071a8580de2a6e08ae573a2711c85435c6fdf16",
+      "last_updated": "2026-12-09T03:07:29.109916",
       "source": "platform"
     },
     "api__beta__organization__telemetry_destinations__create.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/organization/telemetry_destinations/create",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/organization/telemetry_destinations/create.md",
-      "hash": "6f7b2fe901b25947f000c1016e264ef445a9c0e41a0757531f9abc318251d4c0",
-      "last_updated": "2026-12-08T17:32:06.147266",
+      "hash": "e9d2fc1a87165f38cf6800a99858432432d43d5f3ae919094c34cb913c09ff3e",
+      "last_updated": "2026-12-09T03:07:29.784510",
       "source": "platform"
     },
     "api__beta__organization__telemetry_destinations__delete.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/organization/telemetry_destinations/delete",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/organization/telemetry_destinations/delete.md",
-      "hash": "89a0bf5140b6ebdb9748e236f43c265ecf6578df26a3e1c45e1281a3b9c002c4",
-      "last_updated": "2026-12-08T17:32:06.688533",
+      "hash": "cdea7a476847e8d1f2042147a742d9895f306ecdd6edca6398d73589aa3f2760",
+      "last_updated": "2026-12-09T03:07:30.406814",
       "source": "platform"
     },
     "api__beta__organization__telemetry_destinations__list.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/organization/telemetry_destinations/list",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/organization/telemetry_destinations/list.md",
-      "hash": "cf93bfd49c22b8c45b01bb145324af79d17a4dc1e6fa67815ef1cb035860bd09",
-      "last_updated": "2026-12-08T17:32:07.240512",
+      "hash": "04c4ec5d4d1937469475504017f6bd70fe367f9947f0c058e66cde5c53410ac3",
+      "last_updated": "2026-12-09T03:07:31.064455",
       "source": "platform"
     },
     "api__beta__organization__telemetry_destinations__retrieve.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/organization/telemetry_destinations/retrieve",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/organization/telemetry_destinations/retrieve.md",
-      "hash": "99e36996e9cf083993ec68abf9967c62d76f19b2c88e3922cb09a07621404301",
-      "last_updated": "2026-12-08T17:32:07.784219",
+      "hash": "aea6a94f1c5d1d60a70443574e9e3cd0e515c8db5dd01cc100f68177faca1519",
+      "last_updated": "2026-12-09T03:07:31.743397",
       "source": "platform"
     },
     "api__beta__organization__telemetry_destinations__test.md": {
@@ -2404,36 +2404,36 @@
     "api__beta__organization__telemetry_destinations__update.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/organization/telemetry_destinations/update",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/organization/telemetry_destinations/update.md",
-      "hash": "ae334cf054064061735caffe52526d8a87a63eac88826d737b4a63944df90c51",
-      "last_updated": "2026-12-08T17:32:08.879233",
+      "hash": "1233101926ec82666fcb05de166d26516c92a0a3268c6d452c9f8f25a34a596d",
+      "last_updated": "2026-12-09T03:07:33.073779",
       "source": "platform"
     },
     "api__beta__organization__telemetry_destinations__workspaces.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/organization/telemetry_destinations/workspaces",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/organization/telemetry_destinations/workspaces.md",
-      "hash": "35c9af5c6305fe5eddf1cf9fa5aadc86b5129ab64ff0b2a374659514a0f99e50",
-      "last_updated": "2026-12-08T17:32:09.438551",
+      "hash": "aafec670512203476d692e93676e8fde580b2a802f10fc2e446622145eea33a9",
+      "last_updated": "2026-12-09T03:07:33.785372",
       "source": "platform"
     },
     "api__beta__organization__telemetry_destinations__workspaces__add.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/organization/telemetry_destinations/workspaces/add",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/organization/telemetry_destinations/workspaces/add.md",
-      "hash": "c8c69f6c25f798424996abdb366cff170fe517ea0f0cde1f148ac5c801e07b04",
-      "last_updated": "2026-12-08T17:32:09.983874",
+      "hash": "2920e994de6b09ca167940bc793ab6444acd35eddc0750d8618bd26c3d39fc0f",
+      "last_updated": "2026-12-09T03:07:34.462267",
       "source": "platform"
     },
     "api__beta__organization__telemetry_destinations__workspaces__list.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/organization/telemetry_destinations/workspaces/list",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/organization/telemetry_destinations/workspaces/list.md",
-      "hash": "7568f3a86fb24ca1290ab0d0db56d6dac99676f49b6ddfee178523d01199e977",
-      "last_updated": "2026-12-08T17:32:10.530544",
+      "hash": "bc7df1942ca03e187ccff145d70d6ee2666ce4b66af4d8eccdd811a780474b50",
+      "last_updated": "2026-12-09T03:07:35.093438",
       "source": "platform"
     },
     "api__beta__organization__telemetry_destinations__workspaces__remove.md": {
       "original_url": "https://platform.claude.com/docs/en/api/beta/organization/telemetry_destinations/workspaces/remove",
       "original_md_url": "https://platform.claude.com/docs/en/api/beta/organization/telemetry_destinations/workspaces/remove.md",
-      "hash": "a6e7e53a5853a5be74ed3046243a294097d1ea0107f9562d742b34a82e255401",
-      "last_updated": "2026-12-08T17:32:11.069983",
+      "hash": "bc6b743ff7456a69c9ddfd10ac46eba69950d98b8da7169e908eeb020288680e",
+      "last_updated": "2026-12-09T03:07:35.747340",
       "source": "platform"
     },
     "api__beta__organization__usage_report.md": {
@@ -3286,29 +3286,29 @@
     "api__compliance.md": {
       "original_url": "https://platform.claude.com/docs/en/api/compliance",
       "original_md_url": "https://platform.claude.com/docs/en/api/compliance.md",
-      "hash": "1e71fc5a7aded5d2878723ee2cca4ce85c48a8f8c7102a10c3c0df19e7fe45e0",
-      "last_updated": "2026-12-08T17:33:19.099844",
+      "hash": "45da281e748ae038c46209fca64dcb35d6db5873e69615c044b49f2e7b4a5e26",
+      "last_updated": "2026-12-09T03:08:56.787170",
       "source": "platform"
     },
     "api__compliance__activities.md": {
       "original_url": "https://platform.claude.com/docs/en/api/compliance/activities",
       "original_md_url": "https://platform.claude.com/docs/en/api/compliance/activities.md",
-      "hash": "41e2a7a2a89c0cd128f803f57d817cfc29b90d3af51ef8b8c50a76a6ac8c1e8c",
-      "last_updated": "2026-12-08T17:33:19.867107",
+      "hash": "19b8236d5be52a167ed4b9a6b35ec40e9f91f5633eec6c30b035272551b1f989",
+      "last_updated": "2026-12-09T03:08:57.686934",
       "source": "platform"
     },
     "api__compliance__activities__list.md": {
       "original_url": "https://platform.claude.com/docs/en/api/compliance/activities/list",
       "original_md_url": "https://platform.claude.com/docs/en/api/compliance/activities/list.md",
-      "hash": "3705069cbe59e8cbc016c5facc99dc3e3e798a5c73b9a2ed0502d19fc44eaf24",
-      "last_updated": "2026-12-08T17:33:20.562809",
+      "hash": "08baff8e351f3edebeffede52aac710fbaabba2c4ca4c38178ad0ba45ed5e953",
+      "last_updated": "2026-12-09T03:08:58.481113",
       "source": "platform"
     },
     "api__compliance__apps.md": {
       "original_url": "https://platform.claude.com/docs/en/api/compliance/apps",
       "original_md_url": "https://platform.claude.com/docs/en/api/compliance/apps.md",
-      "hash": "1283d9a67e5fc3a8503f460216055294d3417b6c23640403dbde4e56a97e9d07",
-      "last_updated": "2026-12-08T17:33:21.161970",
+      "hash": "710c529b6df6594caeba9d83222a3b6aa5fcaa6c6440e7f8c0054a0f3cf936e4",
+      "last_updated": "2026-12-09T03:08:59.174548",
       "source": "platform"
     },
     "api__compliance__apps__artifacts.md": {
@@ -3419,22 +3419,22 @@
     "api__compliance__apps__code.md": {
       "original_url": "https://platform.claude.com/docs/en/api/compliance/apps/code",
       "original_md_url": "https://platform.claude.com/docs/en/api/compliance/apps/code.md",
-      "hash": "e2266d3a60371ca13eb8c2d84e4c96bdf1383ba8a2193d8f68317d1cc3218d08",
-      "last_updated": "2026-12-08T17:33:29.957289",
+      "hash": "abbf3acf30231c25ab6bfa673f55e00bf117ba6b2ba0adb2b6dd967c9baf538e",
+      "last_updated": "2026-12-09T03:09:09.754213",
       "source": "platform"
     },
     "api__compliance__apps__code__artifacts.md": {
       "original_url": "https://platform.claude.com/docs/en/api/compliance/apps/code/artifacts",
       "original_md_url": "https://platform.claude.com/docs/en/api/compliance/apps/code/artifacts.md",
-      "hash": "16752131002a01a41185f37495057a605e983a300f927db3ceba6b2c2a3de6b5",
-      "last_updated": "2026-12-08T17:33:30.507061",
+      "hash": "be8ac42152a925181b760109b3e048f7f7ff6f628176d7253ce144880b8225e0",
+      "last_updated": "2026-12-09T03:09:10.393439",
       "source": "platform"
     },
     "api__compliance__apps__code__artifacts__delete.md": {
       "original_url": "https://platform.claude.com/docs/en/api/compliance/apps/code/artifacts/delete",
       "original_md_url": "https://platform.claude.com/docs/en/api/compliance/apps/code/artifacts/delete.md",
-      "hash": "e23701dd5aabe339e20b8b6dd83fb00adb8114b4c082868e8dedbf2a78956301",
-      "last_updated": "2026-11-13T04:12:27.623743",
+      "hash": "d4712a89e21ce9bf959901565380797593fd7c54b466754ebe05489f7f00c1dc",
+      "last_updated": "2026-12-09T03:09:11.078368",
       "source": "platform"
     },
     "api__compliance__apps__code__artifacts__download.md": {
@@ -3818,15 +3818,15 @@
     "api__messages.md": {
       "original_url": "https://platform.claude.com/docs/en/api/messages",
       "original_md_url": "https://platform.claude.com/docs/en/api/messages.md",
-      "hash": "7a10180ea9d7717c4d4fcf17c77475fdde556d2a0135bd3d2e54c75ff7392b8d",
-      "last_updated": "2026-12-05T22:12:36.210277",
+      "hash": "91ed818186453700cb878aac52c5a73006390fb1f97715c29cfaab714d0e672f",
+      "last_updated": "2026-12-09T03:09:47.448904",
       "source": "platform"
     },
     "api__messages__batches.md": {
       "original_url": "https://platform.claude.com/docs/en/api/messages/batches",
       "original_md_url": "https://platform.claude.com/docs/en/api/messages/batches.md",
-      "hash": "b03ba9112300e0349179b6efd9bad66a18a78fd762349908a5633db1285bf68d",
-      "last_updated": "2026-12-04T22:22:01.849710",
+      "hash": "ab8e5386becd0c6b7935bcc9f48dcf68e97437d791f4855ff51cc8577c9cfb75",
+      "last_updated": "2026-12-09T03:09:48.157994",
       "source": "platform"
     },
     "api__messages__batches__cancel.md": {
@@ -3839,8 +3839,8 @@
     "api__messages__batches__create.md": {
       "original_url": "https://platform.claude.com/docs/en/api/messages/batches/create",
       "original_md_url": "https://platform.claude.com/docs/en/api/messages/batches/create.md",
-      "hash": "d29bb9d8bda0d47b323ec7facd4d4598d5d57e6cff98436188b24aa93ebdbd4b",
-      "last_updated": "2026-12-04T22:22:02.985812",
+      "hash": "b5470a3843d59efbd0020fd23c8141bc89f1749af57fc054549ba87e68eecf7a",
+      "last_updated": "2026-12-09T03:09:49.484145",
       "source": "platform"
     },
     "api__messages__batches__delete.md": {
@@ -3860,8 +3860,8 @@
     "api__messages__batches__results.md": {
       "original_url": "https://platform.claude.com/docs/en/api/messages/batches/results",
       "original_md_url": "https://platform.claude.com/docs/en/api/messages/batches/results.md",
-      "hash": "a84e6e871feff6836a494f63111cee585930eb0236dd81e930ebbe13a74f122a",
-      "last_updated": "2026-12-02T00:49:55.101616",
+      "hash": "f39f8d3ece960801c4af7fe44de998c57506c4c82184826a777a2192b010e84e",
+      "last_updated": "2026-12-09T03:09:51.466213",
       "source": "platform"
     },
     "api__messages__batches__retrieve.md": {
@@ -3874,15 +3874,15 @@
     "api__messages__count_tokens.md": {
       "original_url": "https://platform.claude.com/docs/en/api/messages/count_tokens",
       "original_md_url": "https://platform.claude.com/docs/en/api/messages/count_tokens.md",
-      "hash": "f5df1b2b2e9e0f48be76a83f8a59d8d4dae78710d311bb37644bf6408cc18f72",
-      "last_updated": "2026-12-04T22:22:05.804296",
+      "hash": "4346ae4a27efa565675a8cef882de5d41e7c3d4a9cbde1c691cefb3cec855236",
+      "last_updated": "2026-12-09T03:09:52.785543",
       "source": "platform"
     },
     "api__messages__create.md": {
       "original_url": "https://platform.claude.com/docs/en/api/messages/create",
       "original_md_url": "https://platform.claude.com/docs/en/api/messages/create.md",
-      "hash": "422475bffca10744a67a7359830713b9a9cf1a034f112b68f40ac81d7ac2126b",
-      "last_updated": "2026-12-04T22:22:06.390811",
+      "hash": "c5da49288f226332ce3d436ecfaf9bdb1248385b585196adc0c74d4544322033",
+      "last_updated": "2026-12-09T03:09:53.449303",
       "source": "platform"
     },
     "api__migration-2026-10-21.md": {
@@ -3923,8 +3923,8 @@
     "api__organization.md": {
       "original_url": "https://platform.claude.com/docs/en/api/organization",
       "original_md_url": "https://platform.claude.com/docs/en/api/organization.md",
-      "hash": "d0cb684032b756066fd2fedb0fed3d0fc369f76f8aabd4c5a69435e325668fba",
-      "last_updated": "2026-12-08T06:01:38.652178",
+      "hash": "9d2cd8c831b7fa33565cba3a54babc2b90eaf72dc7e6bd730eff8c422be8643a",
+      "last_updated": "2026-12-09T03:09:57.768574",
       "source": "platform"
     },
     "api__organization__analytics.md": {
@@ -4077,8 +4077,8 @@
     "api__organization__compliance_settings.md": {
       "original_url": "https://platform.claude.com/docs/en/api/organization/compliance_settings",
       "original_md_url": "https://platform.claude.com/docs/en/api/organization/compliance_settings.md",
-      "hash": "84816ed826b85539f6a38f163b3f437e7fca43fb2ecd94ca7587834ddfef218e",
-      "last_updated": "2026-11-20T19:33:17.798188",
+      "hash": "dbbbfcb6d7c70e0578ad8bc56c8e1a931b23d31213ef15996eb942eb70719f36",
+      "last_updated": "2026-12-09T03:10:12.376922",
       "source": "platform"
     },
     "api__organization__compliance_settings__retrieve.md": {
@@ -4091,8 +4091,8 @@
     "api__organization__compliance_settings__update.md": {
       "original_url": "https://platform.claude.com/docs/en/api/organization/compliance_settings/update",
       "original_md_url": "https://platform.claude.com/docs/en/api/organization/compliance_settings/update.md",
-      "hash": "be6e710646ab225aabfcba41d638677991ec76ab58e596ec1f9564c6bb6c7a1f",
-      "last_updated": "2026-11-20T19:33:19.003967",
+      "hash": "8d50583f871a86927299a9f1015c8bcdf138588501a36a4426451352accddc44",
+      "last_updated": "2026-12-09T03:10:13.733276",
       "source": "platform"
     },
     "api__organization__external_keys.md": {
@@ -4973,8 +4973,8 @@
     "build-with-claude__compaction-background.md": {
       "original_url": "https://platform.claude.com/docs/en/build-with-claude/compaction-background",
       "original_md_url": "https://platform.claude.com/docs/en/build-with-claude/compaction-background.md",
-      "hash": "dcb87b3fb7906b799f06e4d31b90968fcef0c10e53c8f7a61c27b899b3405aef",
-      "last_updated": "2026-11-20T19:34:37.267139",
+      "hash": "bdd172b802174d778bfa52807caf4b9d9e0eb36d0bdf6cd81dce409f3a90f1d1",
+      "last_updated": "2026-12-09T03:11:36.378894",
       "source": "platform"
     },
     "build-with-claude__compaction-keep-recent-turns.md": {
@@ -4987,8 +4987,8 @@
     "build-with-claude__compaction-on-demand.md": {
       "original_url": "https://platform.claude.com/docs/en/build-with-claude/compaction-on-demand",
       "original_md_url": "https://platform.claude.com/docs/en/build-with-claude/compaction-on-demand.md",
-      "hash": "9c4d98e8f0be265cd856200f27cbd69534d7aad1e0e6bd701833a70a50384d89",
-      "last_updated": "2026-12-01T05:27:48.733201",
+      "hash": "caa13f80213b8608c210277790ac0316562b128a3ce13c6cea2fc36a8e3d6388",
+      "last_updated": "2026-12-09T03:11:37.730894",
       "source": "platform"
     },
     "build-with-claude__compaction-thinking-blocks.md": {
@@ -5001,8 +5001,8 @@
     "build-with-claude__compaction-threshold.md": {
       "original_url": "https://platform.claude.com/docs/en/build-with-claude/compaction-threshold",
       "original_md_url": "https://platform.claude.com/docs/en/build-with-claude/compaction-threshold.md",
-      "hash": "0b00ad5ca45f1d70bf6fb953381caf3576ce1817314dbaf7fc9d6f2740d3b936",
-      "last_updated": "2026-12-01T05:27:50.096179",
+      "hash": "08c9ce2c875d6425330565422d1f4f3895b1c12aaee1bf48b1cb99fb5287e307",
+      "last_updated": "2026-12-09T03:11:39.174572",
       "source": "platform"
     },
     "build-with-claude__context-editing.md": {
@@ -5015,8 +5015,8 @@
     "build-with-claude__context-windows.md": {
       "original_url": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
       "original_md_url": "https://platform.claude.com/docs/en/build-with-claude/context-windows.md",
-      "hash": "b43ffac7aabea5b6a515c77e80358bf9b03de09e09721a14aba3692cffa4a898",
-      "last_updated": "2026-12-01T05:27:51.452472",
+      "hash": "a25df732990f8a8c0193120366b30eb2b463684961e0fd3734d58fd221083dee",
+      "last_updated": "2026-12-09T03:11:40.520698",
       "source": "platform"
     },
     "build-with-claude__effort.md": {
@@ -5120,8 +5120,8 @@
     "build-with-claude__preserved-thinking.md": {
       "original_url": "https://platform.claude.com/docs/en/build-with-claude/preserved-thinking",
       "original_md_url": "https://platform.claude.com/docs/en/build-with-claude/preserved-thinking.md",
-      "hash": "ac483eec4aa6d1647d3f21e9260022da688ce2415350fd760ad8669069364c9d",
-      "last_updated": "2026-12-03T01:27:26.536177",
+      "hash": "290e2ee163e0b333f13157eea7f2a2d1f4ef51f1c0cff1c63161d51c75827e5a",
+      "last_updated": "2026-12-09T03:11:50.762452",
       "source": "platform"
     },
     "build-with-claude__preserved-thinking__change-tools-or-instructions.md": {
@@ -5134,22 +5134,22 @@
     "build-with-claude__preserved-thinking__fix-bound-to-a-different-conversation.md": {
       "original_url": "https://platform.claude.com/docs/en/build-with-claude/preserved-thinking/fix-bound-to-a-different-conversation",
       "original_md_url": "https://platform.claude.com/docs/en/build-with-claude/preserved-thinking/fix-bound-to-a-different-conversation.md",
-      "hash": "4435fed150feb9c0fbbec71ee9531f42e9b6521911836c8d4de05380afea3178",
-      "last_updated": "2026-11-22T00:56:09.615226",
+      "hash": "7937c95af634307bfaddd99a9c8db73df258363307f947a9df8440cf765ce160",
+      "last_updated": "2026-12-09T03:11:52.073038",
       "source": "platform"
     },
     "build-with-claude__preserved-thinking__prefix-checks.md": {
       "original_url": "https://platform.claude.com/docs/en/build-with-claude/preserved-thinking/prefix-checks",
       "original_md_url": "https://platform.claude.com/docs/en/build-with-claude/preserved-thinking/prefix-checks.md",
-      "hash": "9306fef298bf08618b723d2254348420bec6cbf33d9482f707be632218ffb7b2",
-      "last_updated": "2026-12-03T01:27:28.579853",
+      "hash": "7f665497c9e3c2675216ab991bf8ec4fee7f8126d1b8e651b1ed13b497d8868a",
+      "last_updated": "2026-12-09T03:11:52.753274",
       "source": "platform"
     },
     "build-with-claude__prompt-caching.md": {
       "original_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
       "original_md_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching.md",
-      "hash": "5f5b4b7e5d81d6f132860b1a943ac0b5640a2a1f790d06036ca2e337acb115d7",
-      "last_updated": "2026-12-04T22:23:56.904856",
+      "hash": "6b01da11f46aeda93b1d21016a1561a09d480632e5a3dfb23c8db4ad665e700d",
+      "last_updated": "2026-12-09T03:11:53.444762",
       "source": "platform"
     },
     "build-with-claude__prompt-engineering__claude-prompting-best-practices.md": {
@@ -5281,8 +5281,8 @@
     "build-with-claude__thinking.md": {
       "original_url": "https://platform.claude.com/docs/en/build-with-claude/thinking",
       "original_md_url": "https://platform.claude.com/docs/en/build-with-claude/thinking.md",
-      "hash": "2779e873061697542b1b6dc80dea48489d5b8e0bc0b6e89467721f77af6deee1",
-      "last_updated": "2026-12-02T00:51:56.773770",
+      "hash": "ad010d1283b274d19baec9a2587bf031f4d1c2d8aba7a69d94a7969b1dfc882b",
+      "last_updated": "2026-12-09T03:12:06.161830",
       "source": "platform"
     },
     "build-with-claude__thinking-steering-and-cost.md": {
@@ -5505,8 +5505,8 @@
     "home.md": {
       "original_url": "https://platform.claude.com/docs/en/home",
       "original_md_url": "https://platform.claude.com/docs/en/home.md",
-      "hash": "b64fbcb0ab9d1abeb22335101cdf12016fcbffa0c46191312f57ea55d369ec0b",
-      "last_updated": "2026-12-08T17:36:18.271616",
+      "hash": "7a358a901a87319b5dc4a967bf3cc0cad76b41048d6429e1ddea9be38e16b943",
+      "last_updated": "2026-12-09T03:12:27.479524",
       "source": "platform"
     },
     "manage-claude__access-transparency.md": {
@@ -5540,8 +5540,8 @@
     "manage-claude__administering-claude.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/administering-claude",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/administering-claude.md",
-      "hash": "6495bab40ca7ee6bfbcf2b8abcf8698c44f8e6679e325c9952b5fe5e6a319842",
-      "last_updated": "2026-12-04T03:53:29.782317",
+      "hash": "871edfb69af4f5b5c33d298979ba7e70961ecea6dc58423c7efd519fefb6ec64",
+      "last_updated": "2026-12-09T03:12:30.827187",
       "source": "platform"
     },
     "manage-claude__analytics-api.md": {
@@ -5554,8 +5554,8 @@
     "manage-claude__api-and-data-retention.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention.md",
-      "hash": "ca3e8546ef9fbf9239685f82763c728ed24050b3706f3ca77e75222d8e54799e",
-      "last_updated": "2026-12-04T03:53:31.093425",
+      "hash": "668f68f8f45b36305778f8906ff94d0d8cd6bf6693b79f640dda4fb35fe4960c",
+      "last_updated": "2026-12-09T03:12:32.227471",
       "source": "platform"
     },
     "manage-claude__api-keys.md": {
@@ -5666,15 +5666,15 @@
     "manage-claude__cmek-how-it-works.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/cmek-how-it-works",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/cmek-how-it-works.md",
-      "hash": "0bcb3546f4aaf0b54b2c7fbafdbe02dcc868eaa01129e3fbe7a3c34b75c69115",
-      "last_updated": "2026-11-24T19:57:41.560728",
+      "hash": "0ccf631e1b65e7cf2574e637eb7bf50185ede59486e9ce64232201ce65c01b0b",
+      "last_updated": "2026-12-09T03:12:42.733949",
       "source": "platform"
     },
     "manage-claude__cmek-key-lifecycle.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/cmek-key-lifecycle",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/cmek-key-lifecycle.md",
-      "hash": "ef9c70d0498648feef647ce10c196d4c8164fb40b2fa12434c4e0f318382d85e",
-      "last_updated": "2026-11-22T00:56:56.655955",
+      "hash": "bc360fcf79d32157c68ebfc1d20e8ce7554a64999e56088d5203454b6f2c90c7",
+      "last_updated": "2026-12-09T03:12:43.382425",
       "source": "platform"
     },
     "manage-claude__cmek-troubleshooting.md": {
@@ -5701,29 +5701,29 @@
     "manage-claude__compliance-api-access.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/compliance-api-access",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/compliance-api-access.md",
-      "hash": "28e914f50990b99abcd2359fba48d07817b29546536a927d8f6065bbc64b90c6",
-      "last_updated": "2026-12-04T03:53:44.664997",
+      "hash": "ad86007097b0b0560127f9f5f0581e86e382b490f16822898e8437f392a44c3c",
+      "last_updated": "2026-12-09T03:12:46.107196",
       "source": "platform"
     },
     "manage-claude__compliance-content-data.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/compliance-content-data",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/compliance-content-data.md",
-      "hash": "18366a36b4854c574f7e1e4a7e3dfb12dc09da0c109ff03546ed34bd6c472b7e",
-      "last_updated": "2026-12-01T05:28:54.841374",
+      "hash": "dd21a1fbb472568ec0f93e26c429f40fb81fba21223e7c1b2b7124503c849c51",
+      "last_updated": "2026-12-09T03:12:46.914802",
       "source": "platform"
     },
     "manage-claude__compliance-errors.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/compliance-errors",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/compliance-errors.md",
-      "hash": "92c91b119c29c4f35da91e0855eab2d8766e1e4d295b964f8ee8a217c686252d",
-      "last_updated": "2026-12-04T03:53:45.993947",
+      "hash": "3b61ebc87e28e496d2a15176d61661a2fe04af029861a9f00a3c7d0f9af12ebb",
+      "last_updated": "2026-12-09T03:12:47.619807",
       "source": "platform"
     },
     "manage-claude__compliance-faq.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/compliance-faq",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/compliance-faq.md",
-      "hash": "de6c31dc8abbeabd9fe9f7b7cf3791e38f2e031d3311b10940545ba3702b10b2",
-      "last_updated": "2026-12-08T17:36:36.041012",
+      "hash": "9ccc965bb548504d16ac8ce552f78bf007f72099f2d34000de706de799aa7ec5",
+      "last_updated": "2026-12-09T03:12:48.289156",
       "source": "platform"
     },
     "manage-claude__compliance-integration-patterns.md": {
@@ -5827,8 +5827,8 @@
     "manage-claude__enterprise-frontier-safeguards__external-storage.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage.md",
-      "hash": "ec8d4cac910701691a66329e79e79715079bf71bb70b60523e17831dfae72f67",
-      "last_updated": "2026-12-05T05:23:22.531479",
+      "hash": "1ccfc610a50fb769b395119394f45a94eec4e35cfa74c7be423196aa9f47a099",
+      "last_updated": "2026-12-09T03:12:58.293937",
       "source": "platform"
     },
     "manage-claude__enterprise-frontier-safeguards__external-storage-manage.md": {
@@ -5841,8 +5841,8 @@
     "manage-claude__enterprise-frontier-safeguards__faq.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/faq",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/faq.md",
-      "hash": "416f5c5e23df9f5d503805821422b58e57b901f2a74d01bc535f24f04e28a050",
-      "last_updated": "2026-12-08T17:36:45.772097",
+      "hash": "485e2c51ea30527c228221117e1dc8995cdcab010546171e179c686bb699f0b9",
+      "last_updated": "2026-12-09T03:12:59.635174",
       "source": "platform"
     },
     "manage-claude__enterprise-frontier-safeguards__flagged-cases.md": {
@@ -5862,8 +5862,8 @@
     "manage-claude__enterprise-frontier-safeguards__overview.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/overview",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/overview.md",
-      "hash": "30088c7980a043cdd34367ecbbb347a68eeb60bd683cda4c28e21e222a96299a",
-      "last_updated": "2026-11-25T04:02:07.642438",
+      "hash": "19d71cff75b4a0d59a811681c3a6ee9995ee304ac127e76b174294a677589e9a",
+      "last_updated": "2026-12-09T03:13:01.575562",
       "source": "platform"
     },
     "manage-claude__enterprise-frontier-safeguards__safety-case-files.md": {
@@ -5883,29 +5883,29 @@
     "manage-claude__enterprise-frontier-safeguards__setup-claude-models-on-google-cloud-anthropic-managed.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/setup-claude-models-on-google-cloud-anthropic-managed",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/setup-claude-models-on-google-cloud-anthropic-managed.md",
-      "hash": "dee2cebb0568a34e9b5fcf19f4719a917dc3483c0733e8f40a0d3b84097815d4",
-      "last_updated": "2026-12-08T17:36:49.165914",
+      "hash": "8cb52541637a54c6a894db565f63275ccaf8b32271baa12b4e97b2adbdaf7b16",
+      "last_updated": "2026-12-09T03:13:03.737173",
       "source": "platform"
     },
     "manage-claude__enterprise-frontier-safeguards__setup-claude-platform-on-aws.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/setup-claude-platform-on-aws",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/setup-claude-platform-on-aws.md",
-      "hash": "185d60ba56d9d5200a71d74fa4d3770b8186da11fc33a98eb6257be0f696df28",
-      "last_updated": "2026-12-08T17:36:49.739191",
+      "hash": "e91e96c59124e4958e7212bb96c1b0441d013ead769669944775a93bd36ead85",
+      "last_updated": "2026-12-09T03:13:04.433646",
       "source": "platform"
     },
     "manage-claude__enterprise-frontier-safeguards__setup-console.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/setup-console",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/setup-console.md",
-      "hash": "97a8ce162bc3c3e717ed8cfbf3daeb4958efcd199c6c3231d04cc358bca75d6b",
-      "last_updated": "2026-12-08T17:36:50.290725",
+      "hash": "48280a525389f30af42bac7fc2cdcdf6d0eed4adda569cfb23d0ca6cb61ca007",
+      "last_updated": "2026-12-09T03:13:05.075156",
       "source": "platform"
     },
     "manage-claude__inference-hooks.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/inference-hooks",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/inference-hooks.md",
-      "hash": "4c090a1bf1ddf5c1972e289d4feb80f186edae248a133467d309a42315aa1aa3",
-      "last_updated": "2026-12-08T17:36:50.923620",
+      "hash": "6e86eaec27f14e5d3e7f61d30359d7cde21aa883829317b417967d0b65ab5c8e",
+      "last_updated": "2026-12-09T03:13:05.901053",
       "source": "platform"
     },
     "manage-claude__inference-hooks-configuration.md": {
@@ -5967,8 +5967,8 @@
     "manage-claude__oauth-apps__linked-billing__link-and-bill-a-customer.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing/link-and-bill-a-customer",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing/link-and-bill-a-customer.md",
-      "hash": "492e8c711094dbd6445a580a694e94a07e6f1f2499f763b53387b7b9325e331a",
-      "last_updated": "2026-12-04T03:54:09.519925",
+      "hash": "662852849c8fc70ef2f084f92c0ec2a3b8743784493c55d0b360b90353fa01d0",
+      "last_updated": "2026-12-09T03:13:11.937468",
       "source": "platform"
     },
     "manage-claude__oauth-apps__linked-billing__link-button.md": {
@@ -6009,15 +6009,15 @@
     "manage-claude__oauth-apps__overview.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/overview",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/overview.md",
-      "hash": "192e7de0f672082ff0541ff537f9ac159d26b2b029454ce9881225c0b454b96d",
-      "last_updated": "2026-11-25T04:02:20.538887",
+      "hash": "a701a68fe26265a71c85894de816061e8cf7dc8536599e941b2f5ad93f45e187",
+      "last_updated": "2026-12-09T03:13:15.881584",
       "source": "platform"
     },
     "manage-claude__opentelemetry.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/opentelemetry",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/opentelemetry.md",
-      "hash": "a3157a2d73d457dba9760714bcc37d1349e1f6d8cda122c38b9b3a6f2badd7cb",
-      "last_updated": "2026-12-01T05:29:23.297314",
+      "hash": "6ec4b8e998f156651ed3ca85c380648c535230ac764f5840ecbcf14bec7956a8",
+      "last_updated": "2026-12-09T03:13:16.554655",
       "source": "platform"
     },
     "manage-claude__opentelemetry__api.md": {
@@ -6086,43 +6086,50 @@
     "manage-claude__user-profiles.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/user-profiles",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/user-profiles.md",
-      "hash": "c5638b1348b74cd1bb4548af2dee98036b6887eac3d2c8e166861bc01000e5bb",
-      "last_updated": "2026-12-01T05:29:30.299457",
+      "hash": "adc1f387bbba3eb1bac4431198f552d742adce5212b23f2fb9bf75c11cb82491",
+      "last_updated": "2026-12-09T03:13:23.583199",
       "source": "platform"
     },
     "manage-claude__user-profiles-verification-portal.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/user-profiles-verification-portal",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/user-profiles-verification-portal.md",
-      "hash": "571c2f947297704686c8522ae8312b4f1130c0bd01a19f0d060c21ec108e677b",
-      "last_updated": "2026-12-01T05:29:30.928534",
+      "hash": "b0b0f4b4e0388c9e40a6fdbf84338205a3942e332d915119d699292707874228",
+      "last_updated": "2026-12-09T03:13:24.412565",
       "source": "platform"
     },
     "manage-claude__user-profiles__attribute-requests.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/attribute-requests",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/attribute-requests.md",
-      "hash": "231700bb5f81edb5dff42e109bb58a7ec28472c5b1cabf7331601d0077bab285",
-      "last_updated": "2026-12-08T17:37:07.142504",
+      "hash": "c6f54cf42ad003e6c597d7bad7d2eb435ef9c987949c8d7ad78821ef123343ef",
+      "last_updated": "2026-12-09T03:13:25.066946",
+      "source": "platform"
+    },
+    "manage-claude__user-profiles__check-eligibility.md": {
+      "original_url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/check-eligibility",
+      "original_md_url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/check-eligibility.md",
+      "hash": "e549870f05eac6fe38cdb88d7192e73cf266394cf560f1d25fb83994ae045039",
+      "last_updated": "2026-12-09T03:13:25.732308",
       "source": "platform"
     },
     "manage-claude__user-profiles__how-user-profiles-work.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/how-user-profiles-work",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/how-user-profiles-work.md",
-      "hash": "d8c0a991d5711ae48574c5df9e0f59b39b676bfa4b7b52abde60ba150c65d6a7",
-      "last_updated": "2026-12-08T17:37:07.689012",
+      "hash": "ed9a343cee8b74af7e46de80c09cf3c7c01a0218fac3c11ad1ab56a6870d72a8",
+      "last_updated": "2026-12-09T03:13:26.393431",
       "source": "platform"
     },
     "manage-claude__user-profiles__manage-profiles.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/manage-profiles",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/manage-profiles.md",
-      "hash": "ce40f0ebc901c768007ade465f8a008089ef4cfe3ca2780e7600b0b207cf650a",
-      "last_updated": "2026-12-08T17:37:08.256932",
+      "hash": "1b42c79eab75e9edee891f166fec58af151b8c371a52a2ddbea2dcf762f9ab1e",
+      "last_updated": "2026-12-09T03:13:27.068671",
       "source": "platform"
     },
     "manage-claude__user-profiles__platforms.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/platforms",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/platforms.md",
-      "hash": "f9a675d5e447efdba661c9d70957bd001adff55d6680d4c4249c1f237cb8c2c6",
-      "last_updated": "2026-12-03T01:28:58.272894",
+      "hash": "3bdb4632a28af90602339b0e8a6ae858fce68f8a545a1cadaa8e843f24b5dadb",
+      "last_updated": "2026-12-09T03:13:27.765036",
       "source": "platform"
     },
     "manage-claude__wif-admin-api.md": {
@@ -6200,6 +6207,13 @@
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/workspaces.md",
       "hash": "e5eb6221975a1e31608740ed087062585f757870d94afb7caa94e48a53e8d9fb",
       "last_updated": "2026-12-04T03:54:32.023880",
+      "source": "platform"
+    },
+    "managed-agents__accept-workload-authorization-grants.md": {
+      "original_url": "https://platform.claude.com/docs/en/managed-agents/accept-workload-authorization-grants",
+      "original_md_url": "https://platform.claude.com/docs/en/managed-agents/accept-workload-authorization-grants.md",
+      "hash": "4dc1b06d8ec42b58a35af618d241bd50029e04b2dd58289ba1ff99d49a3b19ad",
+      "last_updated": "2026-12-09T03:13:35.976789",
       "source": "platform"
     },
     "managed-agents__agent-setup.md": {
@@ -6583,8 +6597,15 @@
     "managed-agents__workflow-runs.md": {
       "original_url": "https://platform.claude.com/docs/en/managed-agents/workflow-runs",
       "original_md_url": "https://platform.claude.com/docs/en/managed-agents/workflow-runs.md",
-      "hash": "1489ca604b7a453a5877e987edcfbfadcdb581565a2d2d717b652d05c02dee5e",
-      "last_updated": "2026-12-03T01:29:41.804633",
+      "hash": "26f2b590278ff5adc85e1e0d09ea442adcd45eb8a91eca7dbc472469aaf9b23a",
+      "last_updated": "2026-12-09T03:14:13.045006",
+      "source": "platform"
+    },
+    "managed-agents__workload-authorization-grants.md": {
+      "original_url": "https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants",
+      "original_md_url": "https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants.md",
+      "hash": "1f72ec86e5832912b5b873354e55dd7c4ff353e4b9a2c9de4387f44dc4911668",
+      "last_updated": "2026-12-09T03:14:13.696743",
       "source": "platform"
     },
     "models__fable-5-1__overview.md": {
@@ -6940,8 +6961,8 @@
     "test-and-evaluate__develop-tests.md": {
       "original_url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests",
       "original_md_url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests.md",
-      "hash": "92abea25783fdb5b4dc7c2703a0b5704ca9e69155b8896903e2096eb8d28980f",
-      "last_updated": "2026-12-04T22:26:28.213137",
+      "hash": "2d12346e7cdccb045ca9af5d9d6947a9ed08a769d82d6f1f7c1eb9c6db313be9",
+      "last_updated": "2026-12-09T03:14:48.017928",
       "source": "platform"
     },
     "test-and-evaluate__strengthen-guardrails__handle-streaming-refusals.md": {
@@ -6989,11 +7010,11 @@
   },
   "fetch_metadata": {
     "source_name": "platform",
-    "last_fetch_completed": "2026-12-08T17:38:18.861278",
+    "last_fetch_completed": "2026-12-09T03:14:52.057236",
     "sitemap_url": "https://platform.claude.com/sitemap.xml",
     "base_url": "https://platform.claude.com",
-    "pages_discovered": 1003,
-    "pages_fetched_successfully": 998,
+    "pages_discovered": 1006,
+    "pages_fetched_successfully": 1001,
     "pages_failed": 5,
     "failed_pages": [
       "/docs/en/about-claude/use-case-guides/overview",
@@ -7002,10 +7023,10 @@
       "/docs/en/release-notes/system-prompts/overview",
       "/docs/en/resources/overview"
     ],
-    "total_files": 998,
+    "total_files": 1001,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-08T17:38:18.861300",
+  "last_updated": "2026-12-09T03:14:52.057270",
   "base_url": "https://raw.githubusercontent.com/zhalice2011/claude-code-docs/main/docs/platform/",
   "github_repository": "zhalice2011/claude-code-docs",
   "github_ref": "main",
