@@ -10,7 +10,7 @@
 
 为了让 `AI` 更好地完成应用开发工作，建议在首页办公场景选择 **代码开发** 胶囊开启新的对话。
 
-![在首页选中代码开发胶囊发起任务](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/practice-code-dev-entry-5110.CpQk8L3K.png)
+![在首页选中代码开发胶囊发起任务](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/practice-code-dev-entry-5110.CpQk8L3K.png)
 
 ### 2）示例指令
 
@@ -20,7 +20,7 @@
 
 `WorkBuddy` 会理解需求，自动生成完整代码并尝试运行，最终效果如下：
 
-![](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/image-12.ebzuuDIW.png)## 三、让 `AI` 帮你解决报错
+![](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/image-12.ebzuuDIW.png)## 三、让 `AI` 帮你解决报错
 
 ### 1）操作说明
 

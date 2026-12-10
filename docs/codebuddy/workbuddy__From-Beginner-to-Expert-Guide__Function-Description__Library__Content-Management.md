@@ -26,7 +26,7 @@
 
 适合整理已有资料或直接在资料库中创建内容。进入资料库后，点击我的资料右侧「\+」。
 
-![图片说明](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/content-management-2.ixrJZ1WT.png)
+![图片说明](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/content-management-2.ixrJZ1WT.png)
 
 可选择以下操作:
 
@@ -72,14 +72,14 @@ AI 产物、本地文件和多媒体文件都能放进资料库，不需要在�
 
 **转为在线网页**：如果压缩包里包含网页内容（如 `index.html` 及配套的静态资源），详情页会在「该文件类型暂不支持预览」下方提示「检测到内容包含HTML网页，可转为在线网页后预览、协作」，并提供 **转为在线网页** 按钮；只想下载查看时，点下方的 **下载文件查看** 即可。
 
-![压缩包包含网页内容时，详情页提供「转为在线网页」](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/library-zip-convert-guide.p6EjOeYj.png)
+![压缩包包含网页内容时，详情页提供「转为在线网页」](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/library-zip-convert-guide.p6EjOeYj.png)
 
 是否转换由你决定：
 
 1. 点击 **转为在线网页**，在确认弹窗中确认：转换会生成一个独立的在线网页，原压缩包仍然保留；
 2. 转换完成后，压缩包节点下会出现一个同名的 `.html` 网页，点击即可在线预览、协作；原压缩包仍保留在目录中，可继续下载或删除。
 
-![转换完成后，压缩包下新增可预览的 .html 网页](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/library-zip-converted-tree.PL2E9j2Z.png)
+![转换完成后，压缩包下新增可预览的 .html 网页](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/library-zip-converted-tree.PL2E9j2Z.png)
 
 说明
 
@@ -94,7 +94,7 @@ AI 产物、本地文件和多媒体文件都能放进资料库，不需要在�
 2. 名称变成输入框并自动全选，输入新名称；
 3. 按 `Enter` 或点击输入框以外的位置确认，按 `Esc` 取消。
 
-![双击页面顶部路径中的当前名称，名称变为输入框并自动全选](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/library-rename-file.Dc4lD-Y2.png)
+![双击页面顶部路径中的当前名称，名称变为输入框并自动全选](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/library-rename-file.Dc4lD-Y2.png)
 
 使用中文输入法时，输入过程中的第一次 `Enter` 只用于确认候选词，不会提交。名称不能为空，也不能包含文件名中不允许的符号；同一目录下已有同名文件时会提示重名，需要换一个名称。也可以像以前一样，在目录里点击 **···** 打开菜单，选择**重命名**。
 
@@ -110,23 +110,23 @@ AI 产物、本地文件和多媒体文件都能放进资料库，不需要在�
 
 - **文件详情页：** 点击所需文档查看详情，在详情页右上方点击 **···** 打开更多菜单，选择**添加到任务**。同一菜单中还可以选择用浏览器打开、投屏展示和查看文档信息。评论的显示与隐藏在评论面板中设置，详见[查看与管理评论](./Collaboration#查看与管理评论)。
 
-![在详情页菜单中选择「添加到任务」](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/add-to-task.Cm81svAS.png)
+![在详情页菜单中选择「添加到任务」](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/add-to-task.Cm81svAS.png)
 
 - **资料库侧边栏：** 在资料库目录中选中空间或文档，点击 **···** 打开菜单，选择**添加到任务**。同一菜单中还可以重命名、复制链接、邀请和管理成员。
 
-![在资料库目录菜单中选择「添加到任务」](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/task-add-to-task.ZmtLAs8j.png)
+![在资料库目录菜单中选择「添加到任务」](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/task-add-to-task.ZmtLAs8j.png)
 
 ### 基于资料提问，让 Agent 执行
 
 所选空间进入任务上下文后，直接基于其中的资料提问，让 Agent 执行。因为背景已在上下文中，不必反复解释项目情况。
 
-![所选空间进入任务上下文后直接提问](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/task-run-with-space.DJ9ZA9AU.png)
+![所选空间进入任务上下文后直接提问](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/task-run-with-space.DJ9ZA9AU.png)
 
 ### 把成果保存回资料库
 
 任务完成后，把新的分析成果直接保存回资料库，后续可以继续查找和调用。
 
-![把任务成果保存回资料库](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/task-save-to-library.DTsNhJKl.png)
+![把任务成果保存回资料库](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/task-save-to-library.DTsNhJKl.png)
 
 > 这个闭环让历史成果可以被后续任务反复利用：下一次分析时 Agent 直接读取已沉淀的资料，沿着已有结论继续，而不必从零开始，也不需要翻找历史会话。
 
@@ -142,13 +142,13 @@ AI 产物、本地文件和多媒体文件都能放进资料库，不需要在�
 
 在资料库中打开在线 HTML 产物，在该产物的工具栏中点击**更多（…）**，选择**刷新**。
 
-![在线 HTML 产物的更多菜单中选择刷新](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/html-refresh-online.A4PW1LM5.png)
+![在线 HTML 产物的更多菜单中选择刷新](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/html-refresh-online.A4PW1LM5.png)
 
 #### 本地 HTML 文件
 
 预览本地 HTML 文件时，在预览界面的工具栏中点击**更多（…）**，选择**刷新**。
 
-![本地 HTML 预览的更多菜单中选择刷新](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/html-refresh-local.DDCmIQrk.png)
+![本地 HTML 预览的更多菜单中选择刷新](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/html-refresh-local.DDCmIQrk.png)
 
 刷新后页面会回到该 HTML 的入口页顶部，已进入的子页面及打开的弹层等会一并重置。刷新只作用于当前 HTML，不会返回 WorkBuddy 首页，也不会切换到其他标签页。
 
@@ -185,7 +185,7 @@ HTML 产物的**更多（…）**菜单中，还提供以下页面工具，用�
 
 **撤销与重做**：连续编辑操作可逐步撤销、重做，放心试改。
 
-![本地 HTML 可视化编辑](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/html-visual-editor.co2vInlt.png)
+![本地 HTML 可视化编辑](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/html-visual-editor.co2vInlt.png)
 
 ## 本地 Markdown 编辑器
 
@@ -195,11 +195,11 @@ HTML 产物的**更多（…）**菜单中，还提供以下页面工具，用�
 
 - **划词编辑**：选中文本后，可快速设置加粗、斜体、下划线、删除线、链接、行内代码，也可以直接调用 AI 编辑。
 
-![图片说明](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/content-management-1.-s0DJdMA.png)
+![图片说明](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/content-management-1.-s0DJdMA.png)
 
 - **内容块操作**：鼠标悬停在列表、表格、代码块、图片等内容上，可使用对应的快捷操作，如调整表格、编辑代码、复制或下载内容。
 
-![图片说明](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/content-management-3.B5nPmrnP.png)
+![图片说明](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/content-management-3.B5nPmrnP.png)
 
 鼠标悬停在不同内容块上，可使用对应的快捷操作：
 
@@ -219,7 +219,7 @@ HTML 产物的**更多（…）**菜单中，还提供以下页面工具，用�
 
 - **插入与转换**：在空行输入 `/` 或点击 `+` 号，可唤起插入菜单，选择文本、图片、标题、列表、引用、代码块、表格等内容块插入文档。选中已有内容后，也可通过菜单中的相关选项调整内容块类型，同时保留原有文字和行内格式。
 
-![图片说明](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/content-management-4.CvOyWHXN.png)
+![图片说明](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/content-management-4.CvOyWHXN.png)
 
 - **插入图片**：支持通过 AI 插入、粘贴图片或输入图片 Markdown 链接添加图片。
 - **撤销与重做**：支持通过快捷键 `Ctrl / Cmd + Z` 撤销操作，`Ctrl / Cmd + Shift + Z` 重做操作。
@@ -228,11 +228,11 @@ HTML 产物的**更多（…）**菜单中，还提供以下页面工具，用�
 
 - **目录导航**：根据文档标题自动生成层级目录，支持点击跳转、随正文滚动高亮当前位置。鼠标悬停正文右侧即可展开目录浮层，标题增删改后实时同步；文档没有标题时不显示目录入口。
 
-![图片说明](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/content-management-9.Cj6oIS8C.png)
+![图片说明](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/content-management-9.Cj6oIS8C.png)
 
 - **查找与替换**：按 `Ctrl / Cmd + F` 打开查找面板，按 `Ctrl / Cmd + H` 进入查找与替换。支持关键词查找、匹配项逐处跳转、区分大小写、单处或全部替换，并显示命中位置及总数。只读状态下仅支持查找，按 `Esc` 或点击关闭按钮收起面板。
 
-![图片说明](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/content-management-10.Hg8TROZY.png)
+![图片说明](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/content-management-10.Hg8TROZY.png)
 
 提示
 
@@ -251,7 +251,7 @@ HTML 产物的**更多（…）**菜单中，还提供以下页面工具，用�
 
 点击编辑器右上角的「...」按钮。
 
-![图片说明](https://download.codebuddy.cn/web/docs/894ec1e220aaddba813dec20daf6f8199d7a3349/docs/static/content-management-5.DH8Xwmcc.png)
+![图片说明](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/content-management-5.DH8Xwmcc.png)
 
 可使用以下功能：
 
