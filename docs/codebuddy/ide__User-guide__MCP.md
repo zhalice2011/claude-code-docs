@@ -27,7 +27,7 @@ MCP（Model Context Protocol，模型上下文协议）是一个开放协议，�
 
 这里是聊天面板的设置页，不是 IDE 的统一设置中心。
 
-![MCP 管理](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/mcp1.P02BDPgc.png)
+![MCP 管理](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/mcp1.P02BDPgc.png)
 
 ### 在输入框中快速连接
 

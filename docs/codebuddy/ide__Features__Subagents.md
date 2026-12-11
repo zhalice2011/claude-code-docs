@@ -30,7 +30,7 @@ IDE 的 Agent 管理中提供 `agentic` 和 `manual` 两种模式，但它们解
 
 **`manual` 不是“手动启动一次子任务”**，而是切换当前对话的角色。例如，希望一个助手持续与你澄清需求，选 `manual`；希望代码审查助手完成检查后把结果交回主 Agent，选 `agentic`。
 
-![Agent 模式展示](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/subagents_1.EOQztYE4.png)
+![Agent 模式展示](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/subagents_1.EOQztYE4.png)
 
 ## 创建你的第一个子代理
 
@@ -42,7 +42,7 @@ IDE 的 Agent 管理中提供 `agentic` 和 `manual` 两种模式，但它们解
 4. 在 System Prompt 中写清审查步骤、边界和输出格式；工具先只选择 `Read`、`Grep`、`Glob`。完整配置见后面的示例。
 5. 保存后，回到主对话，选择「标准」，请求使用这个子代理检查指定文件。委派需要当前 Agent 具有 `Agent` 工具；不能仅凭子代理已创建，就认为任意主对话模式都能调用它。
 
-![创建 Agent](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/subagents_3.DVxM9ZtP.png)
+![创建 Agent](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/subagents_3.DVxM9ZtP.png)
 
 ### 如何让它开始工作
 
@@ -57,7 +57,7 @@ text
 
 子代理通常不会拿到主对话的完整历史，不要只说“按刚才的要求处理”，应把关键要求一并写明。
 
-![子代理调用与返回结果示意](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/subagents_6.BWHE0N3V.png)
+![子代理调用与返回结果示意](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/subagents_6.BWHE0N3V.png)
 
 ### 如果想直接与专业助手对话
 
@@ -65,7 +65,7 @@ text
 
 例如，创建一个需求分析助手，与它持续讨论用户场景、边界条件和验收标准，而不是让主 Agent 委派一次分析任务。
 
-![手动智能体选择示意](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/subagents_2.B3NcyScn.png)
+![手动智能体选择示意](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/subagents_2.B3NcyScn.png)
 
 ## 配置时重点看什么
 
@@ -216,7 +216,7 @@ text
 ```
 保存后选中这个智能体，再告诉它：“我想做一个待办清单，先帮我把需求澄清清楚。”你可以持续回答问题、调整范围，这与子代理完成一次任务后返回结果的方式不同。
 
-![手动智能体对话示意](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/subagents_7.BxX2yAXL.png)
+![手动智能体对话示意](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/subagents_7.BxX2yAXL.png)
 
 ## 常见问题
 

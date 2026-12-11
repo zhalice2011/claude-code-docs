@@ -1,6 +1,6 @@
-# WorkBuddy Code CLI 开发容器
+# CodeBuddy Code 开发容器
 
-WorkBuddy Code CLI 开发容器提供了一个预配置、安全的开发环境，适合需要一致性和隔离性工作空间的团队使用。它与 Visual Studio Code 的 Dev Containers 扩展以及类似工具无缝集成。
+CodeBuddy Code 开发容器提供了一个预配置、安全的开发环境，适合需要一致性和隔离性工作空间的团队使用。它与 Visual Studio Code 的 Dev Containers 扩展以及类似工具无缝集成。
 
 ---
 
@@ -40,11 +40,11 @@ your-project/
 
 ---
 
-### 🚀 安装 WorkBuddy Code CLI（推荐方案）
+### 🚀 安装 CodeBuddy Code（推荐方案）
 
 #### 方案 1：使用 Dev Containers Feature（推荐）
 
-**Dev Containers Feature** 是在 Dev Container 中安装 WorkBuddy Code CLI 的**推荐方式**。它提供自动版本管理、与其他特性配置一致、简化维护等优势。
+**Dev Containers Feature** 是在 Dev Container 中安装 CodeBuddy Code 的**推荐方式**。它提供自动版本管理、与其他特性配置一致、简化维护等优势。
 
 **优势：**
 
@@ -60,7 +60,7 @@ your-project/
 json
 ```
 {
-    "name": "WorkBuddy Code CLI Sandbox",
+    "name": "CodeBuddy Code Sandbox",
     "features": {
         "ghcr.io/devcontainers-contrib/features/codebuddy-code:1": {
             "version": "latest"
@@ -106,7 +106,7 @@ json
 json
 ```
 {
-    "name": "WorkBuddy Code CLI Sandbox",
+    "name": "CodeBuddy Code Sandbox",
     "build": {
         "dockerfile": "Dockerfile",
         "args": {
@@ -168,7 +168,7 @@ json
 ```
 **关键配置说明：**
 
-- `features` \- 声明使用 WorkBuddy Code CLI Dev Containers Feature，支持版本管理
+- `features` \- 声明使用 CodeBuddy Code Dev Containers Feature，支持版本管理
 - `version: "latest"` \- 使用最新版本（可替换为具体版本号如 "2\.16\.0"）
 - 注意：使用 Feature 方式时，Dockerfile 中无需 `CODEBUDDY_CODE_VERSION` 参数
 
@@ -178,7 +178,7 @@ json
 
 #### 使用 Feature 时的简化 Dockerfile
 
-如使用上方 Dev Containers Feature 安装 WorkBuddy Code CLI，Dockerfile 可以更简洁（无需 `CODEBUDDY_CODE_VERSION` 参数和手动安装命令）：
+如使用上方 Dev Containers Feature 安装 CodeBuddy Code，Dockerfile 可以更简洁（无需 `CODEBUDDY_CODE_VERSION` 参数和手动安装命令）：
 
 > 如果你选择使用 Dev Containers Feature 方式（推荐），可以参考下方"简化版 Dockerfile"。如需在 Dockerfile 中手动安装，可参考"完整版 Dockerfile"。
 
@@ -264,7 +264,7 @@ RUN sh -c "$(wget -O- https://github.com/deluan/zsh-in-docker/releases/download/
   -a "export PROMPT_COMMAND='history -a' && export HISTFILE=/commandhistory/.bash_history" \
   -x
 
-# WorkBuddy Code CLI will be installed via Dev Containers Feature
+# CodeBuddy Code will be installed via Dev Containers Feature
 
 # Copy and set up firewall script
 COPY init-firewall.sh /usr/local/bin/
@@ -276,7 +276,7 @@ USER node
 ```
 #### 手动安装方式的完整 Dockerfile
 
-如需完全控制安装过程，可在 Dockerfile 中手动安装 WorkBuddy Code CLI（此方案不使用 Dev Containers Feature）：
+如需完全控制安装过程，可在 Dockerfile 中手动安装 CodeBuddy Code（此方案不使用 Dev Containers Feature）：
 
 dockerfile
 ```
@@ -360,7 +360,7 @@ RUN sh -c "$(wget -O- https://github.com/deluan/zsh-in-docker/releases/download/
   -a "export PROMPT_COMMAND='history -a' && export HISTFILE=/commandhistory/.bash_history" \
   -x
 
-# Install WorkBuddy Code CLI (manual installation method - only if not using Dev Containers Feature)
+# Install CodeBuddy Code (manual installation method - only if not using Dev Containers Feature)
 RUN npm install -g @tencent-ai/codebuddy-code@${CODEBUDDY_CODE_VERSION}
 
 # Copy and set up firewall script
@@ -372,7 +372,7 @@ RUN chmod +x /usr/local/bin/init-firewall.sh && \
 USER node
 ```
 
-> **注意：** 若使用此方式，devcontainer.json 中的 `build.args` 需包含 `"CODEBUDDY_CODE_VERSION"` 参数,且 `features` 字段中不应包含 WorkBuddy Code CLI Feature。
+> **注意：** 若使用此方式，devcontainer.json 中的 `build.args` 需包含 `"CODEBUDDY_CODE_VERSION"` 参数,且 `features` 字段中不应包含 CodeBuddy Code Feature。
 
 ### 3\. init\-firewall.sh
 
@@ -523,7 +523,7 @@ fi
 
 容器实现了**多层安全防护**：
 
-- **精确访问控制**：限制出站连接到白名单域名（npm registry、GitHub、WorkBuddy Code API 等）
+- **精确访问控制**：限制出站连接到白名单域名（npm registry、GitHub、CodeBuddy API 等）
 - **允许的出站连接**：防火墙允许出站 DNS 和 SSH 连接
 - **默认拒绝策略**：阻止所有其他外部网络访问
 - **启动验证**：容器初始化时验证防火墙规则
@@ -531,7 +531,7 @@ fi
 
 ### 重要安全提示
 
-> 虽然开发容器提供了实质性的保护，但没有系统能够完全免疫所有攻击。当使用 `-y` （或 `--dangerously-skip-permissions`) 执行时，开发容器无法阻止恶意项目窃取容器内可访问的任何内容，包括 WorkBuddy Code CLI 凭证。**我们建议仅在处理可信仓库时使用开发容器。** 始终保持良好的安全实践并监控 WorkBuddy Code 的活动。
+> 虽然开发容器提供了实质性的保护，但没有系统能够完全免疫所有攻击。当使用 `-y` （或 `--dangerously-skip-permissions`) 执行时，开发容器无法阻止恶意项目窃取容器内可访问的任何内容，包括 CodeBuddy Code 凭证。**我们建议仅在处理可信仓库时使用开发容器。** 始终保持良好的安全实践并监控 CodeBuddy 的活动。
 
 ### 无人值守操作
 

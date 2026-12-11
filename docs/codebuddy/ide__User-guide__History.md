@@ -11,7 +11,7 @@
 - 列表与对话之间的分隔条可以拖动调宽，也可以一键占满整个面板浏览；调过的宽度和占满状态都会被记住。
 - 占满面板时，选中对话、新建对话或打开会话轨迹后列表会自动收起；并排时列表一直保留，不打断浏览。
 
-![历史列表](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/history1.DpmYh1Dm.png)
+![历史列表](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/history1.DpmYh1Dm.png)
 
 没有发送过任何消息的空对话不会出现在历史中。
 
@@ -23,7 +23,7 @@
 - 点击结果会跳转到对应对话中命中的那条消息。
 - 只发送过图片或附件的提问，也能在历史提问中找到。
 
-![搜索历史](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/history2.jyt7JORo.png)
+![搜索历史](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/history2.jyt7JORo.png)
 
 > **智能历史搜索（实验功能）**：在设置「对话 → 实验功能」中开启后，搜索会先用模型改写检索词，再在本地检索；只发送搜索框里的这句话，消耗少量 token。
 
@@ -43,7 +43,7 @@
 
 在一个长对话中想快速回到之前的某个问题，点击消息区右下角的「提问历史」按钮，列表会列出本对话中的所有提问，点击即可跳转。按钮可以上下拖动调整位置。
 
-![提问历史](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/history-questions.BnfZWxkX.png)
+![提问历史](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/history-questions.BnfZWxkX.png)
 
 浏览较早的内容时，当前正在阅读的回复所对应的提问会固定在消息区顶部，方便确认「这段回复在答哪个问题」。
 
@@ -55,7 +55,7 @@
 - **批量操作**：选择多个对话后批量导出或批量删除。
 - **在新窗格打开**：按住 `Alt`／`Option` 点击对话，会在右侧新窗格中打开，与当前对话并排查看。
 
-![管理历史对话](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/history3.Btakz4yX.png)
+![管理历史对话](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/history3.Btakz4yX.png)
 
 ## 导入与导出
 

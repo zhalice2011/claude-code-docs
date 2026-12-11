@@ -1,12 +1,12 @@
 # Hooks 入门指南
 
-学习如何通过注册 shell 命令来自定义和扩展 WorkBuddy Code CLI 的行为
+学习如何通过注册 shell 命令来自定义和扩展 CodeBuddy Code 的行为
 
-> 建议先阅读 [Hook 参考指南](./hooks)，了解所有事件、输入输出结构与安全要求。本指南聚焦于实际操作演练与常见示例，帮助你迅速在 WorkBuddy Code CLI 项目中启用 Hooks 功能。 **注意**：Hook 功能目前处于 **Beta** 阶段，仍在持续打磨，请留意后续版本更新。
+> 建议先阅读 [Hook 参考指南](./hooks)，了解所有事件、输入输出结构与安全要求。本指南聚焦于实际操作演练与常见示例，帮助你迅速在 CodeBuddy Code 项目中启用 Hooks 功能。 **注意**：Hook 功能目前处于 **Beta** 阶段，仍在持续打磨，请留意后续版本更新。
 
 ---
 
-WorkBuddy Code CLI hooks 是用户定义的 shell 命令，在 WorkBuddy Code CLI 生命周期的不同阶段执行。Hooks 提供了对 WorkBuddy Code CLI 行为的确定性控制，确保特定操作始终发生，而不是依赖 LLM 选择执行它们。
+CodeBuddy Code hooks 是用户定义的 shell 命令，在 CodeBuddy Code 生命周期的不同阶段执行。Hooks 提供了对 CodeBuddy Code 行为的确定性控制，确保特定操作始终发生，而不是依赖 LLM 选择执行它们。
 
 > **执行环境**：Hook 命令在 macOS/Linux 上使用用户默认 shell（`$SHELL`）执行，在 **Windows 上强制使用 Git Bash** 执行（不支持 cmd.exe 或 PowerShell）。因此请确保你的 hook 命令兼容 bash 语法。Windows 用户需要安装 [Git for Windows](https://git-scm.com/download/win)。详见 [Hook 参考指南](./hooks) 中的执行详情。
 
@@ -14,10 +14,10 @@ WorkBuddy Code CLI hooks 是用户定义的 shell 命令，在 WorkBuddy Code CL
 
 Hooks 的示例用例包括：
 
-- **通知**：自定义 WorkBuddy Code CLI 等待你的输入或权限时如何通知你。
+- **通知**：自定义 CodeBuddy Code 等待你的输入或权限时如何通知你。
 - **自动格式化**：在每次文件编辑后对 `.ts` 文件运行 prettier,对 `.go` 文件运行 gofmt 等。
 - **日志记录**：跟踪和统计所有执行的命令，用于合规或调试。
-- **反馈**：当 WorkBuddy Code CLI 生成的代码不符合你的代码库规范时提供自动反馈。
+- **反馈**：当 CodeBuddy Code 生成的代码不符合你的代码库规范时提供自动反馈。
 - **自定义权限**：阻止对生产文件或敏感目录的修改。
 
 通过将这些规则编码为 hooks 而不是提示指令，你可以将建议转变为应用级代码，每次都按预期执行。
@@ -26,26 +26,26 @@ Hooks 的示例用例包括：
 
 ## Hook 事件概述
 
-WorkBuddy Code CLI 提供了在工作流程不同阶段运行的多个 hook 事件：
+CodeBuddy Code 提供了在工作流程不同阶段运行的多个 hook 事件：
 
 | 事件名称 | 说明 |
 | --- | --- |
 | PreToolUse | 在工具调用之前运行（可以阻止它们） |
 | PostToolUse | 在工具调用完成后运行 |
-| UserPromptSubmit | 在用户提交提示词后、WorkBuddy Code 处理之前运行 |
-| Notification | 在 WorkBuddy Code CLI 发送通知时运行 |
-| Stop | 在 WorkBuddy Code CLI 完成响应时运行 |
+| UserPromptSubmit | 在用户提交提示词后、CodeBuddy 处理之前运行 |
+| Notification | 在 CodeBuddy Code 发送通知时运行 |
+| Stop | 在 CodeBuddy Code 完成响应时运行 |
 | SubagentStop | 在子代理任务完成时运行 |
-| PreCompact | 在 WorkBuddy Code CLI 即将运行压缩操作之前运行 |
-| PostCompact | 在 WorkBuddy Code CLI 成功完成压缩操作后运行 |
-| SessionStart | 在 WorkBuddy Code CLI 启动新会话或恢复现有会话时运行 |
-| SessionEnd | 在 WorkBuddy Code CLI 会话结束时运行 |
+| PreCompact | 在 CodeBuddy Code 即将运行压缩操作之前运行 |
+| PostCompact | 在 CodeBuddy Code 成功完成压缩操作后运行 |
+| SessionStart | 在 CodeBuddy Code 启动新会话或恢复现有会话时运行 |
+| SessionEnd | 在 CodeBuddy Code 会话结束时运行 |
 
-每个事件接收不同的数据，可以以不同方式控制 WorkBuddy Code 的行为。
+每个事件接收不同的数据，可以以不同方式控制 CodeBuddy 的行为。
 
 ## 快速开始
 
-在本快速开始中，你将添加一个 hook 来记录 WorkBuddy Code CLI 运行的 shell 命令。
+在本快速开始中，你将添加一个 hook 来记录 CodeBuddy Code 运行的 shell 命令。
 
 ### 前置条件
 
@@ -53,7 +53,7 @@ WorkBuddy Code CLI 提供了在工作流程不同阶段运行的多个 hook 事�
 
 ### 步骤 1：打开 hooks 配置
 
-运行 `/hooks` 斜杠命令并选择 PreToolUse hook 事件。PreToolUse hooks 在工具调用之前运行，可以阻止它们并向 WorkBuddy Code 反馈应该如何做不同的操作。
+运行 `/hooks` 斜杠命令并选择 PreToolUse hook 事件。PreToolUse hooks 在工具调用之前运行，可以阻止它们并向 CodeBuddy 反馈应该如何做不同的操作。
 
 ### 步骤 2：添加匹配器
 
@@ -97,7 +97,7 @@ json
 ```
 ### 步骤 6：测试 hook
 
-让 WorkBuddy Code 运行一个简单的命令，如 `ls`，然后检查你的日志文件：
+让 CodeBuddy 运行一个简单的命令，如 `ls`，然后检查你的日志文件：
 
 bash
 ```
@@ -162,7 +162,7 @@ python
 ```
 #!/usr/bin/env python3
 """
-WorkBuddy Code CLI 输出的 Markdown 格式化器。
+CodeBuddy Code 输出的 Markdown 格式化器。
 修复缺失的语言标签和间距问题，同时保留代码内容。
 """
 import json
@@ -262,7 +262,7 @@ chmod +x .codebuddy/hooks/markdown_formatter.py
 
 ### 自定义通知 Hook
 
-当 WorkBuddy Code 需要输入时获取桌面通知：
+当 CodeBuddy 需要输入时获取桌面通知：
 
 json
 ```
@@ -274,7 +274,7 @@ json
         "hooks": [
           {
             "type": "command",
-            "command": "notify-send 'WorkBuddy Code CLI' 'Awaiting your input'"
+            "command": "notify-send 'CodeBuddy Code' 'Awaiting your input'"
           }
         ]
       }
@@ -367,4 +367,4 @@ json
 
 ---
 
-现在你已掌握在 WorkBuddy Code CLI 中启用 hooks 的核心流程。更多事件字段细节、决策控制和安全注意事项请查阅 [Hook 参考指南](./hooks)。祝你构建出既强大又安全的自动化工作流！
+现在你已掌握在 CodeBuddy Code 中启用 hooks 的核心流程。更多事件字段细节、决策控制和安全注意事项请查阅 [Hook 参考指南](./hooks)。祝你构建出既强大又安全的自动化工作流！

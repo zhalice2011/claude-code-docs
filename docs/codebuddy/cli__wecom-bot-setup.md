@@ -1,11 +1,11 @@
 # 企业微信智能机器人接入指南
 
-通过 `/remote-control` 命令，您可以将 WorkBuddy Code CLI 快速接入企业微信智能机器人，实现远程消息驱动。采用 **WebSocket 长连接** 主动连接方式，无需公网 IP，配置最为简洁。
+通过 `/remote-control` 命令，您可以将 CodeBuddy Code 快速接入企业微信智能机器人，实现远程消息驱动。采用 **WebSocket 长连接** 主动连接方式，无需公网 IP，配置最为简洁。
 
 ## 前置条件
 
 - 已注册企业微信账户
-- WorkBuddy Code CLI 已安装：`codebuddy --version`
+- CodeBuddy Code 已安装：`codebuddy --version`
 - 已完成登录认证：`codebuddy` 后执行 `/login`
 
 ---
@@ -23,19 +23,19 @@
 
 输入机器人名称、头像、应用简介等基本信息。
 
-![填写基本信息](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/wecom_create_bot_1.D5tSjnJQ.png)
+![填写基本信息](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/wecom_create_bot_1.D5tSjnJQ.png)
 
 ### 1\.3 切换到 API 模式
 
 在页面底部点击「API 模式创建」。
 
-![切换 API 模式](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/wecom_create_bot_2.D6BjqJJ6.png)
+![切换 API 模式](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/wecom_create_bot_2.D6BjqJJ6.png)
 
 ### 1\.4 选择长连接方式
 
 在 API 模式创建页面，找到「API 配置」区域，将连接方式选择为「使用长连接」。
 
-![API 模式创建页面](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/wecom_create_bot_3.DRlXQpTS.png)
+![API 模式创建页面](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/wecom_create_bot_3.DRlXQpTS.png)
 
 ### 1\.5 获取 Bot ID 和 Secret
 
@@ -44,7 +44,7 @@
 - **Bot ID**：机器人的唯一标识（示例：`aibVGv7I...`）
 - **Secret**：点击「获取」或「点击获取」获取访问密钥
 
-![API 配置 - 获取 Bot ID 和 Secret](https://download.codebuddy.cn/web/docs/7b66a4e8be18201bbe68851a96b9c0bd8fd9c31f/docs/static/wecom_create_bot_4.mRGxr9uD.png)
+![API 配置 - 获取 Bot ID 和 Secret](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/wecom_create_bot_4.mRGxr9uD.png)
 
 > ⚠️ **重要**：Secret 仅显示一次。如丢失可在机器人详情页重新生成。
 
@@ -62,7 +62,7 @@
 
 ## 2\.1 配置环境变量
 
-在启动 WorkBuddy Code CLI 前，设置以下环境变量：
+在启动 CodeBuddy CLI 前，设置以下环境变量：
 
 bash
 ```
@@ -94,7 +94,7 @@ export CODEBUDDY_WECOM_BOT_SECRET="<你的 Bot Secret>"
 
 ---
 
-## 3\. 启动 WorkBuddy Code 并连接
+## 3\. 启动 CodeBuddy 并连接
 
 ### 3\.1 启动交互模式
 
@@ -179,7 +179,7 @@ Web UI 远程控制页也有同样的流式、卡片开关。
 ```
 用户在企业微信发送消息
         ↓ WebSocket 长连接实时推送消息
-WorkBuddy Code CLI 接收消息
+CodeBuddy CLI 接收消息
         ↓ 5 秒内回复（满足企微回调超时要求）
 流式开：立即建流（同一回调 req_id），边生成边全量替换当前气泡
 流式关：整段生成完再推一条回复，不刷工具进度和子代理感知
@@ -228,9 +228,9 @@ WorkBuddy Code CLI 接收消息
         ↓
 企业微信服务器（WebSocket 连接池）
         ↓ WebSocket 长连接实时推送
-WorkBuddy Code CLI（WecomBotClient）
+CodeBuddy CLI（WecomBotClient）
         ↓
-WorkBuddy Code Agent 处理消息，生成回复
+CodeBuddy Agent 处理消息，生成回复
         ↓
 通过同一 WebSocket 连接回复消息
         ↓
@@ -261,7 +261,7 @@ Missing environment variables: CODEBUDDY_WECOM_BOT_ID, CODEBUDDY_WECOM_BOT_SECRE
 
 1. 确认已设置 `CODEBUDDY_WECOM_BOT_ID` 和 `CODEBUDDY_WECOM_BOT_SECRET`
 2. 执行 `echo $CODEBUDDY_WECOM_BOT_ID` 验证环境变量是否生效
-3. 重新启动 WorkBuddy Code CLI
+3. 重新启动 CodeBuddy CLI
 4. 再次执行 `/remote-control` 尝试连接
 
 ### 连接失败
@@ -289,11 +289,11 @@ Missing environment variables: CODEBUDDY_WECOM_BOT_ID, CODEBUDDY_WECOM_BOT_SECRE
 1. 执行 `/remote-control` 确认 `wecom-bot` 状态为 `connected`
 2. 如状态为 `disconnected`，重新连接
 3. 检查 CLI 终端日志是否有错误信息
-4. 确认 WorkBuddy Code CLI 进程仍在运行（未被中断或退出）
+4. 确认 CodeBuddy CLI 进程仍在运行（未被中断或退出）
 
 ### CLI 重启后需要重新连接
 
-`/remote-control` 连接状态是临时的，不会持久化。每次重启 WorkBuddy Code CLI 后，需要重新执行 `/remote-control` 并选择 `wecom-bot` 建立连接。
+`/remote-control` 连接状态是临时的，不会持久化。每次重启 CodeBuddy CLI 后，需要重新执行 `/remote-control` 并选择 `wecom-bot` 建立连接。
 
 **自动连接方案**（如需每次启动自动连接）：
 
@@ -318,7 +318,7 @@ alias cbc-wecom='codebuddy -c "/remote-control"'
 1. 登录企业微信管理后台，进入 Bot 详情页
 2. 在「API 配置」区域重新生成 Secret
 3. 更新环境变量 `CODEBUDDY_WECOM_BOT_SECRET`
-4. 重启 WorkBuddy Code CLI 并重新连接
+4. 重启 CodeBuddy CLI 并重新连接
 
 ---
 
@@ -326,4 +326,4 @@ alias cbc-wecom='codebuddy -c "/remote-control"'
 
 - [Remote Control（远程控制）](./remote-control) \- 了解 Remote Control 的完整功能和其他客户端
 - [斜杠命令](./slash-commands) \- 掌握所有内置命令
-- [设置配置](./settings) \- 了解 WorkBuddy Code 配置选项
+- [设置配置](./settings) \- 了解 CodeBuddy 配置选项

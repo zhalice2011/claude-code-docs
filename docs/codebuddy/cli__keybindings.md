@@ -1,8 +1,8 @@
 # 自定义快捷键
 
-> 通过 keybindings 配置文件自定义 WorkBuddy Code CLI 的键盘快捷键。
+> 通过 keybindings 配置文件自定义 CodeBuddy Code 的键盘快捷键。
 
-WorkBuddy Code CLI 支持自定义键盘快捷键。运行 `/keybindings` 命令创建或打开位于 `~/.codebuddy/keybindings.json` 的配置文件。
+CodeBuddy Code 支持自定义键盘快捷键。运行 `/keybindings` 命令创建或打开位于 `~/.codebuddy/keybindings.json` 的配置文件。
 
 ---
 
@@ -10,7 +10,7 @@ WorkBuddy Code CLI 支持自定义键盘快捷键。运行 `/keybindings` 命令
 
 keybindings 配置文件是一个包含 `bindings` 数组的对象。每个 block 指定一个上下文（context）和按键到动作的映射。
 
-> 对 keybindings 文件的更改会自动检测并应用，无需重启 WorkBuddy Code CLI。
+> 对 keybindings 文件的更改会自动检测并应用，无需重启 CodeBuddy Code。
 
 | 字段 | 说明 |
 | --- | --- |
@@ -75,7 +75,7 @@ json
 | 动作 | 默认按键 | 说明 |
 | --- | --- | --- |
 | `app:interrupt` | Ctrl\+C | 中断当前操作 |
-| `app:exit` | Ctrl\+D | 退出 WorkBuddy Code CLI |
+| `app:exit` | Ctrl\+D | 退出 CodeBuddy Code |
 | `app:clearScreen` | Ctrl\+L | 清除终端屏幕，保留当前会话 |
 | `app:redraw` | — | 重绘终端屏幕（重新输出全部历史） |
 | `app:toggleTodos` | Ctrl\+T | 切换待办事项列表 |
@@ -104,7 +104,7 @@ json
 
 | 动作 | 默认按键 | 说明 |
 | --- | --- | --- |
-| `chat:cancel` | Escape | 取消当前输入，或中断当前前台请求 |
+| `chat:cancel` | Escape | 任务进行中：3 秒内再按一次才中断，单击不取消。空闲且输入为空时，双击仍是回退 |
 | `chat:submit` | Enter | 发送消息 |
 | `chat:killAgents` | Ctrl\+X Ctrl\+K | 终止所有后台代理 |
 | `chat:cycleMode` | Shift\+Tab (Windows 同时支持 Alt\+M) | 切换权限模式；在 Bash 模式（`!`）下改为在普通 Bash 与本地 shell 子模式间切换 |
@@ -371,7 +371,7 @@ Web UI 通过 REST API 管理快捷键：
 
 ## 验证
 
-WorkBuddy Code CLI 会验证你的快捷键配置并对以下情况显示警告：
+CodeBuddy Code 会验证你的快捷键配置并对以下情况显示警告：
 
 - 解析错误（无效的 JSON 或结构）
 - 无效的上下文名称
