@@ -19,7 +19,7 @@
 
 1. 打开 WorkBuddy 首页，在**办公**场景的胶囊中选择 **设计创意**，即可发起 Ardot 设计任务；若要生成图片、视频或品牌素材，选择 **生图生视频**。
 
-![首页办公场景的设计创意入口](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/ardot-home-entry-5110.CNV6_L0t.png)
+![首页办公场景的设计创意入口](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/ardot-home-entry-5110.CNV6_L0t.png)
 
 2. 首次使用时，需要完成 Ardot 授权连接。系统会弹出授权确认窗口，WorkBuddy 通过登录手机号自动完成与 Ardot 的身份关联，无需单独注册腾讯设计账号。
 3. 点击**确认**完成授权，即可开始使用 Ardot 画布。授权后，WorkBuddy 获得当前登录用户的 Ardot 画布操作权限，可以读取、编辑并同步当前 Ardot 画布中的设计内容，所有设计稿存储在云端，换设备或重新登录后仍可继续编辑。
@@ -52,7 +52,7 @@
 - 「帮我设计一张产品发布会的宣传海报，主题是 XX」
 - 「帮我制作一份 AI 硬件产品发布会 PPT，风格是XX」
 
-![对话生成设计稿示例](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/ardot-01.bMnnRA1n.png)
+![对话生成设计稿示例](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/ardot-01.bMnnRA1n.png)
 
 支持的设计类型包括：移动端 App 界面、网站页面/Landing Page、品牌 Logo、海报/Banner、PPT 演示文稿等。
 
@@ -72,7 +72,7 @@
 - 「首页背景改成渐变蓝色」
 - 「参考这个网页链接的视觉风格进行优化」
 
-![通过对话修改设计稿](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/ardot-04.BZk9STbI.png)
+![通过对话修改设计稿](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/ardot-04.BZk9STbI.png)
 
 每轮修改后，Agent 会告知本轮具体改动内容，过程可追溯。
 
@@ -105,17 +105,17 @@ AI 对话擅长快速出稿和批量调整，但设计落地的"最后一公里"
 
 1. 点击画布 Tab 顶部的「用浏览器打开进行编辑」按钮
 
-![画布 Tab 顶部的用浏览器打开进行编辑按钮](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/ardot-05.D2s06LTu.png)
+![画布 Tab 顶部的用浏览器打开进行编辑按钮](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/ardot-05.D2s06LTu.png)
 
 2. 跳转后进入 Ardot 完整编辑器，体验专业设计工具的编辑能力
 
-![Ardot 完整编辑器](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/ardot-06.Didz9awO.png)
+![Ardot 完整编辑器](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/ardot-06.Didz9awO.png)
 
 双向实时同步：在 Ardot 浏览器端做的任何修改会实时回流 WorkBuddy 画布 Tab，无需手动刷新。回到 WorkBuddy 后 Agent 也能读取浏览器端的最新状态继续对话修改。改完回来继续对话，Agent 能接着你的最新版本往下走。
 
 **PPT 导出下载：** 对于 PPT 类设计产物，Ardot 编辑器右上角提供**下载**入口，可导出为 **PPTX**（可用 PowerPoint / WPS 继续编辑）或 **PDF**（适合分享与打印），打通生成 → 精修 → 交付的完整链路。
 
-![PPT 导出下载](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/design-ppt-export.CPaQlnD2.png)
+![PPT 导出下载](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/design-ppt-export.CPaQlnD2.png)
 
 **推荐工作流：** 对话快速出稿（3 分钟）→ 跳转 Ardot 精修交付（5 分钟）→ 回到 WorkBuddy 生成代码（1 分钟）
 
@@ -130,7 +130,7 @@ AI 对话擅长快速出稿和批量调整，但设计落地的"最后一公里"
 - 在对话中说「将当前画布中的设计稿生成应用」
 - 或点击画布 Tab 顶部的「生成应用」按钮
 
-![画布 Tab 顶部的生成应用按钮](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/ardot-07.BOVE09ca.png)
+![画布 Tab 顶部的生成应用按钮](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/ardot-07.BOVE09ca.png)
 
 生成后可继续用对话调整代码细节：「用 React 重写」「加一个 dark mode」「改成 Tailwind 样式」等。
 

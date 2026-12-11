@@ -36,7 +36,7 @@ Windows:
 	2. 设置默认浏览器为 Chrome 或 Safari。
 	3. 重启应用后重新登录。
 
-![](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/%E7%99%BB%E5%BD%95%E5%A2%9E%E5%BC%BAwork.DWixAFfl.png)- **常见原因(2\)**：用户没有WorkBuddy账号文件夹操作权限。
+![](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/%E7%99%BB%E5%BD%95%E5%A2%9E%E5%BC%BAwork.DWixAFfl.png)- **常见原因(2\)**：用户没有WorkBuddy账号文件夹操作权限。
 - **建议处理**
 
 	1. 确认目录权限
@@ -176,13 +176,13 @@ TIP
 - 个人账号与海外版仅展示「网络」分组；企业账号及内网版 / 专享版展示全部检查项。
 - 报告已脱敏（IP 仅保留前两段、用户名替换为 \*\*\*），可安全提供给支持团队。
 - 检测到安全软件拦截时，会展示需要加入白名单的路径；失败项会给出方向性修复建议。
-![诊断工具](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/self-check.zbT-hAIU.png)
+![诊断工具](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/self-check.zbT-hAIU.png)
 
 ### 日志在哪里查看
 
 - **建议处理**：
-	- **MAC：** 打开 **WorkBuddy**，点击顶部**帮助 \-\> 打开日志文件夹**，找到对应的日志 （.zip） 包。 ![](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/logmac.C9iZYyhZ.png)
-	- **Windows：** 打开 **WorkBuddy**，在左上角**帮助**的下拉框中找到**打开日志目录**，其中的压缩包就是日志文件。 ![](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/logwin.afumbHyx.png)
+	- **MAC：** 打开 **WorkBuddy**，点击顶部**帮助 \-\> 打开日志文件夹**，找到对应的日志 （.zip） 包。 ![](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/logmac.C9iZYyhZ.png)
+	- **Windows：** 打开 **WorkBuddy**，在左上角**帮助**的下拉框中找到**打开日志目录**，其中的压缩包就是日志文件。 ![](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/logwin.afumbHyx.png)
 
 ### 在日志中发现产品问题或使用时出现产品功能异常在哪里反馈
 
@@ -194,7 +194,7 @@ TIP
 
 日志仅于排查问题，可能包含对话记录、设备信息等数据。详情请查阅[隐私保护声明](https://privacy.qq.com/document/preview/771d9a58551449e9a7e7445ebfe04966)
 
-![](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/%E6%84%8F%E8%A7%81%E5%8F%8D%E9%A6%88.B70drvin.png)## Bot 连接问题
+![](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/%E6%84%8F%E8%A7%81%E5%8F%8D%E9%A6%88.B70drvin.png)## Bot 连接问题
 
 ### 已完成接入，但发送消息后没有响应
 
@@ -305,13 +305,13 @@ TIP
 
 入口一（设置页按品类批量设置）：打开 WorkBuddy，点击左下角头像或顶部菜单进入“设置”，选择“通用”，找到“文件打开方式”并点击右侧按钮展开“设置文件默认打开方式”列表，点击对应品类右侧的“设为默认”。
 
-![图 1 进入“设置”页面（头像菜单中的“设置”，红框标注），素材为归档.zip 内 faq-01-open-settings.png，需先放入仓库 img/faq/ 目录](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/faq-1.C1sN6ykX.png)
+![图 1 进入“设置”页面（头像菜单中的“设置”，红框标注），素材为归档.zip 内 faq-01-open-settings.png，需先放入仓库 img/faq/ 目录](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/faq-1.C1sN6ykX.png)
 
-![图 2 设置页“通用”中的“文件打开方式”及品类列表，素材为归档.zip 内 faq-02-settings-default-open.png，需先放入仓库 img/faq/ 目录](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/faq-2.DsJi3x9i.webp)
+![图 2 设置页“通用”中的“文件打开方式”及品类列表，素材为归档.zip 内 faq-02-settings-default-open.png，需先放入仓库 img/faq/ 目录](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/faq-2.DsJi3x9i.webp)
 
 入口二（预览文件时快捷设置）：首次在 WorkBuddy 中打开某类文件时，可点击顶部提示条的“设为默认”；或在独立文件浏览器右上角点击“更多（`...`）”，选择“设置默认打开方式”直接绑定当前文件格式，设置成功后可点击提示中的“设置更多”进入完整列表继续配置其他品类。
 
-![图 3 预览文件时通过右上角“更多（...）”选择“设置默认打开方式”，素材为归档.zip 内 faq-03-preview-quick-set.png，需先放入仓库 img/faq/ 目录](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/faq-3.DMEakAei.png)
+![图 3 预览文件时通过右上角“更多（...）”选择“设置默认打开方式”，素材为归档.zip 内 faq-03-preview-quick-set.png，需先放入仓库 img/faq/ 目录](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/faq-3.DMEakAei.png)
 
 #### Mac 端设置流程
 
@@ -327,7 +327,7 @@ TIP
 2. 在应用列表中找到并选中 **WorkBuddy**（通常位于“建议的应用”或“更多选项”区域；如未直接看到，可向下滚动列表查找）。
 3. 点击窗口底部的 **“设为默认”**（英文系统为 **“Set default”**），确认将该后缀绑定至 WorkBuddy。如未点击“设为默认”而直接关闭窗口，该后缀将不会保存为默认打开方式。
 
-![图 4 Windows“选择默认应用”弹窗中选中 WorkBuddy 并点击底部“设为默认”，素材为归档.zip 内 faq-04-windows-set-default.png，需先放入仓库 img/faq/ 目录](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/faq-4.Cs7AGijD.webp)
+![图 4 Windows“选择默认应用”弹窗中选中 WorkBuddy 并点击底部“设为默认”，素材为归档.zip 内 faq-04-windows-set-default.png，需先放入仓库 img/faq/ 目录](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/faq-4.Cs7AGijD.webp)
 4. 若该品类包含多个文件格式，前一个弹窗确认完成后，系统会自动弹出下一个格式的确认窗口，重复第 2、3 步即可。例如：设置“Word”需连续确认 2 次（`.doc`、`.docx`）；设置“图片”需连续确认 4 次（`.jpg`、`.jpeg`、`.png`、`.webp`）。
 5. 全部弹窗结束后，WorkBuddy 会统一刷新状态并弹出提示。全部完成则提示设置成功；若有部分后缀未完成，提示会明确告知具体未完成的格式名称。
 

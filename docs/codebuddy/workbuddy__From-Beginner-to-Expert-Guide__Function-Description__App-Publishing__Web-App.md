@@ -21,7 +21,7 @@ WorkBuddy 可以根据需求生成网站应用，按需接入云数据库、身�
 
 1. 在 WorkBuddy 首页选择**代码开发**胶囊，在输入框描述你的网站需求即可开始创建；也可以直接选用首页给出的推荐提示词。
 
-![图片说明](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/web-app-5.DIdglQlv.png)
+![图片说明](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/web-app-5.DIdglQlv.png)
 
 2. 直接用自然语言描述需求，并明确说明要制作网站应用。
 
@@ -56,21 +56,21 @@ WorkBuddy 可以根据需求生成网站应用，按需接入云数据库、身�
 
 点击应用标题旁的**云服务**。
 
-![点击应用标题旁的云服务](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/webapp-cloud-entry.BYkfGfvj.png)
+![点击应用标题旁的云服务](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/webapp-cloud-entry.BYkfGfvj.png)
 
 进入云服务页面进行管理，具体的功能介绍和使用方式请参见[云服务](./Cloud-Services)。
 
-![云服务管理面板](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/webapp-cloud-panel.Cccy6ONU.png)
+![云服务管理面板](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/webapp-cloud-panel.Cccy6ONU.png)
 
 ## 发布网站应用
 
 应用制作完成后，点击预览区工具栏中的**分享**。
 
-![点击预览区工具栏中的分享](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/webapp-publish-share.CYsjb0rG.png)
+![点击预览区工具栏中的分享](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/webapp-publish-share.CYsjb0rG.png)
 
 出现分享弹窗，点击**发布**。发布前，建议检查用户能否正常登录、提交的数据是否成功保存，以及不同角色看到的内容是否符合权限设置。同时确认页面及其中展示的数据适合对外公开，避免敏感信息随应用一同发布。
 
-![网站应用分享面板](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/webapp-publish-panel.CigFdgNM.png)
+![网站应用分享面板](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/webapp-publish-panel.CigFdgNM.png)
 
 也可以直接在对话中说**发布**、**上线**，即可获得独立的网站链接。发布后，任何获得链接的人都可以访问应用。
 
@@ -82,13 +82,13 @@ WorkBuddy 可以根据需求生成网站应用，按需接入云数据库、身�
 
 - 在发布后分享面板的**网站链接**右侧点击**域名设置**，进入修改页面。
 
-![图片说明](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/web-app-1.p5SFvdLB.png)
+![图片说明](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/web-app-1.p5SFvdLB.png)
 
-![图片说明](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/web-app-2.iAxT7lVR.png)
+![图片说明](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/web-app-2.iAxT7lVR.png)
 
 - 进入**设置** \> **数据管理** \> **应用**，在对应应用卡片的「…」菜单中点击**域名设置**。
 
-![图片说明](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/web-app-4.DB7dOPdi.png)
+![图片说明](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/web-app-4.DB7dOPdi.png)
 
 应用标识需符合平台格式和可用性要求，输入及保存时平台会进行校验，不符合要求时按页面提示调整。每个应用的修改次数有限，剩余次数、下次刷新时间和近期修改记录可在**域名设置**面板查看。
 
@@ -103,13 +103,13 @@ WorkBuddy 可以根据需求生成网站应用，按需接入云数据库、身�
 
 修改应用后，线上版本不会自动变化。重新打开分享面板点击**更新**，或者直接在对话中说“更新发布”，即可同步修改。更新后访问链接保持不变，已经分享出去的链接会直接打开新版本。
 
-![图片说明](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/web-app-3.Clnkkaf1.png)
+![图片说明](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/web-app-3.Clnkkaf1.png)
 
 如果暂时不希望别人继续访问，可以在分享面板中点击**下线**，或者直接在对话中说“下线这个应用”。下线后，原链接将无法打开，但应用和云服务中的数据仍会保留。
 
 ## 管理已发布的应用
 
-![在设置的数据管理中查看已发布的应用](https://download.codebuddy.cn/web/docs/f43c9cfaa52be93aa66c371442161264e4e091c5/docs/static/webapp-manage-apps.Db7zSTYT.png)
+![在设置的数据管理中查看已发布的应用](https://download.codebuddy.cn/web/docs/99630eb57ebbdf6f3eab6aa18deb5f6236bd8dee/docs/static/webapp-manage-apps.Db7zSTYT.png)
 
 进入**设置** \> **数据管理** \> **应用**，可以集中查看所有应用、查看发布链接，并管理云服务和发布状态。需要继续修改时，可以点击对应的任务名回到对话中提出修改要求。
 
