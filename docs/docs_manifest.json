@@ -885,8 +885,8 @@
     "llm-gateway-protocol.md": {
       "original_url": "https://code.claude.com/docs/en/llm-gateway-protocol",
       "original_md_url": "https://code.claude.com/docs/en/llm-gateway-protocol.md",
-      "hash": "db08d3f26b8e9b76db849db72707240cd4011fe87dfa5e43f6a9d267b810e206",
-      "last_updated": "2026-12-11T04:59:53.136832",
+      "hash": "6ae79fd218fc1ac03b30731a6223c1359c9b712a7317be2e4d50eb8ef04cebc4",
+      "last_updated": "2026-12-12T12:59:08.241254",
       "source": "claude-code"
     },
     "llm-gateway-rollout.md": {
@@ -1249,8 +1249,8 @@
     "pr-steward-troubleshooting.md": {
       "original_url": "https://code.claude.com/docs/en/pr-steward-troubleshooting",
       "original_md_url": "https://code.claude.com/docs/en/pr-steward-troubleshooting.md",
-      "hash": "738079bc7292e192cc792b730f26fce8e1c7026060e0086d98cce2c4ae5562ad",
-      "last_updated": "2026-12-11T05:00:21.928291",
+      "hash": "6eab315fdbeee392ec5d75ef4d626d3b60bca4a12a4108e443382bf8cd7fded2",
+      "last_updated": "2026-12-12T12:59:36.138768",
       "source": "claude-code"
     },
     "prompt-caching.md": {
@@ -1592,7 +1592,7 @@
   },
   "fetch_metadata": {
     "source_name": "claude-code",
-    "last_fetch_completed": "2026-12-11T22:41:34.585404",
+    "last_fetch_completed": "2026-12-12T13:00:02.004999",
     "sitemap_url": "https://code.claude.com/docs/sitemap.xml",
     "base_url": "https://code.claude.com",
     "pages_discovered": 227,
@@ -1602,7 +1602,7 @@
     "total_files": 227,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-11T22:41:34.585416",
+  "last_updated": "2026-12-12T13:00:02.005029",
   "base_url": "https://raw.githubusercontent.com/zhalice2011/claude-code-docs/main/docs/",
   "github_repository": "zhalice2011/claude-code-docs",
   "github_ref": "main",
