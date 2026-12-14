@@ -26,9 +26,9 @@
 
 ## 五、效果示意
 
-![Obsidian 效果示意](https://download.codebuddy.cn/web/docs/718bedc5334a56f14b1dcda9b6f321525d7a116f/docs/static/image-6.CtUxfxZF.png)
+![Obsidian 效果示意](https://download.codebuddy.cn/web/docs/aecc9e503059e7d135f480f407768e19c2ed9e4c/docs/static/image-6.CtUxfxZF.png)
 
-![Obsidian 效果示意](https://download.codebuddy.cn/web/docs/718bedc5334a56f14b1dcda9b6f321525d7a116f/docs/static/image-7.CIxvEmxO.png)
+![Obsidian 效果示意](https://download.codebuddy.cn/web/docs/aecc9e503059e7d135f480f407768e19c2ed9e4c/docs/static/image-7.CIxvEmxO.png)
 
 ## 六、使用建议
 
