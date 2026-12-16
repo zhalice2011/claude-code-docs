@@ -4,6 +4,22 @@ WorkBuddy SaaS 正式发布版本归档。每个版本提供 macOS (Apple 芯片
 
 **为保证最新的产品体验，建议下载 [WorkBuddy 官网](https://www.workbuddy.cn/) 最新版本使用。**
 
+## 5\.13\.x 系列
+
+| 版本 | 发布日期 | macOS · Apple 芯片 | macOS · Intel | Windows · 64 位 |
+| --- | --- | --- | --- | --- |
+| `v5.13.1` | 2026\-12\-16 | [下载 (367\.3 MB)](https://acc-1258344699.cos.ap-guangzhou.myqcloud.com/workbuddy/saas/darwin-arm64/WorkBuddy-darwin-arm64-5.13.1.46203104-61cd03a9.dmg) | [下载 (390\.5 MB)](https://acc-1258344699.cos.ap-guangzhou.myqcloud.com/workbuddy/saas/darwin-x64/WorkBuddy-darwin-x64-5.13.1.46203104-61cd03a9.dmg) | [下载 (448\.0 MB)](https://acc-1258344699.cos.ap-guangzhou.myqcloud.com/workbuddy/saas/win32-x64-user/WorkBuddy-win32-x64-user-5.13.1.46203104-61cd03a9.exe) |
+| `v5.13.0` | 2026\-12\-08 | [下载 (367\.0 MB)](https://acc-1258344699.cos.ap-guangzhou.myqcloud.com/workbuddy/saas/darwin-arm64/WorkBuddy-darwin-arm64-5.13.0.45954162-bbfdaf07.dmg) | [下载 (390\.6 MB)](https://acc-1258344699.cos.ap-guangzhou.myqcloud.com/workbuddy/saas/darwin-x64/WorkBuddy-darwin-x64-5.13.0.45954162-bbfdaf07.dmg) | [下载 (447\.9 MB)](https://acc-1258344699.cos.ap-guangzhou.myqcloud.com/workbuddy/saas/win32-x64-user/WorkBuddy-win32-x64-user-5.13.0.45954162-bbfdaf07.exe) |
+
+## 5\.12\.x 系列
+
+| 版本 | 发布日期 | macOS · Apple 芯片 | macOS · Intel | Windows · 64 位 |
+| --- | --- | --- | --- | --- |
+| `v5.12.3` | 2026\-12\-03 | [下载 (368\.4 MB)](https://acc-1258344699.cos.ap-guangzhou.myqcloud.com/workbuddy/saas/darwin-arm64/WorkBuddy-darwin-arm64-5.12.3.45538627-ecf7b820.dmg) | [下载 (392\.5 MB)](https://acc-1258344699.cos.ap-guangzhou.myqcloud.com/workbuddy/saas/darwin-x64/WorkBuddy-darwin-x64-5.12.3.45538627-ecf7b820.dmg) | [下载 (447\.6 MB)](https://acc-1258344699.cos.ap-guangzhou.myqcloud.com/workbuddy/saas/win32-x64-user/WorkBuddy-win32-x64-user-5.12.3.45538627-ecf7b820.exe) |
+| `v5.12.2` | 2026\-11\-30 | [下载 (368\.3 MB)](https://download.codebuddy.cn/workbuddy/saas/darwin-arm64/WorkBuddy-darwin-arm64-5.12.2.45342917-0e4e9c68.dmg) | [下载 (392\.4 MB)](https://download.codebuddy.cn/workbuddy/saas/darwin-x64/WorkBuddy-darwin-x64-5.12.2.45342917-0e4e9c68.dmg) | [下载 (447\.4 MB)](https://download.codebuddy.cn/workbuddy/saas/win32-x64-user/WorkBuddy-win32-x64-user-5.12.2.45342917-0e4e9c68.exe) |
+| `v5.12.1` | 2026\-11\-26 | [下载 (368\.1 MB)](https://acc-1258344699.cos.ap-guangzhou.myqcloud.com/workbuddy/saas/darwin-arm64/WorkBuddy-darwin-arm64-5.12.1.45011393-cb16190f.dmg) | [下载 (392\.3 MB)](https://acc-1258344699.cos.ap-guangzhou.myqcloud.com/workbuddy/saas/darwin-x64/WorkBuddy-darwin-x64-5.12.1.45011393-cb16190f.dmg) | [下载 (447\.4 MB)](https://acc-1258344699.cos.ap-guangzhou.myqcloud.com/workbuddy/saas/win32-x64-user/WorkBuddy-win32-x64-user-5.12.1.45011393-cb16190f.exe) |
+| `v5.12.0` | 2026\-11\-23 | [下载 (368\.0 MB)](https://acc-1258344699.cos.ap-guangzhou.myqcloud.com/workbuddy/saas/darwin-arm64/WorkBuddy-darwin-arm64-5.12.0.44758834-ed412667.dmg) | [下载 (392\.1 MB)](https://acc-1258344699.cos.ap-guangzhou.myqcloud.com/workbuddy/saas/darwin-x64/WorkBuddy-darwin-x64-5.12.0.44758834-ed412667.dmg) | [下载 (447\.3 MB)](https://acc-1258344699.cos.ap-guangzhou.myqcloud.com/workbuddy/saas/win32-x64-user/WorkBuddy-win32-x64-user-5.12.0.44758834-ed412667.exe) |
+
 ## 5\.11\.x 系列
 
 | 版本 | 发布日期 | macOS · Apple 芯片 | macOS · Intel | Windows · 64 位 |
