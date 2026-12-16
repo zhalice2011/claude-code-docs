@@ -6,12 +6,12 @@
 
 - 打开 WorkBuddy Code IDE，右上角图标分别对应终端和右侧聊天窗口打开与关闭。
 
-![打开IDE](https://download.codebuddy.cn/web/docs/2ff2fc40c8d4e2ba1281fab898245ad66a483a6c/docs/static/open-IDE.B8fcOk27.png)
+![打开IDE](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/open-IDE.B8fcOk27.png)
 - 根据实际情况选择创建一个新的项目，或打开已存在的项目。
 
-	- 创建新项目 点击 **新建文件夹** ,支持在系统用户目录中创建一个新项目。![打开新项目](https://download.codebuddy.cn/web/docs/2ff2fc40c8d4e2ba1281fab898245ad66a483a6c/docs/static/open-new.CS2-CoGo.png)
+	- 创建新项目 点击 **新建文件夹** ,支持在系统用户目录中创建一个新项目。![打开新项目](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/open-new.CS2-CoGo.png)
 
-	- 打开已存在的项目 点击 **打开文件夹**，将会在本地打开一个已存在的项目。![打开已存在的项目](https://download.codebuddy.cn/web/docs/2ff2fc40c8d4e2ba1281fab898245ad66a483a6c/docs/static/open-exit.vHhNizQf.png)
+	- 打开已存在的项目 点击 **打开文件夹**，将会在本地打开一个已存在的项目。![打开已存在的项目](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/open-exit.vHhNizQf.png)
 
 	- 克隆远程 Git 仓库项目
 	
@@ -28,6 +28,6 @@
 		```
 		https://github.com/leaferjs/leafer-draw.git
 		```
-		3. 点击 **克隆 Git 仓库**，输入 URL，然后选择克隆项目存放的目录即可。![Git clone](https://download.codebuddy.cn/web/docs/2ff2fc40c8d4e2ba1281fab898245ad66a483a6c/docs/static/git-clone.hXgeyZAH.png)
+		3. 点击 **克隆 Git 仓库**，输入 URL，然后选择克隆项目存放的目录即可。![Git clone](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/git-clone.hXgeyZAH.png)
 
 至此，您就可以开启编码之旅。

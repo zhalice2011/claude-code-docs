@@ -18,7 +18,7 @@
 - 你配置的 MCP、Skill、Subagent 没有按预期使用
 - 最关键的是，它漏掉了优惠券功能
 
-![AI开发痛点场景图](https://download.codebuddy.cn/web/docs/fc89fe309301646d39ae0c139b79574459798b99/docs/static/AI%E5%BC%80%E5%8F%91%E7%97%9B%E7%82%B9%E5%9C%BA%E6%99%AF%E5%9B%BE.B2vs2hm8.png)
+![AI开发痛点场景图](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/AI%E5%BC%80%E5%8F%91%E7%97%9B%E7%82%B9%E5%9C%BA%E6%99%AF%E5%9B%BE.B2vs2hm8.png)
 
 **问题的根源**：AI 收到指令就立即动手，缺少对齐需求、拆解任务、确认方向的**规划**环节。
 
@@ -45,7 +45,7 @@
 
 计划模式下 AI 只调研、不修改项目代码。为此，权限档会固定为「默认权限」，退出计划模式后恢复你原来的选择。
 
-![选择计划模式](https://download.codebuddy.cn/web/docs/fc89fe309301646d39ae0c139b79574459798b99/docs/static/newplan-planmode.B4SGfXbZ.png)
+![图片说明](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/plan-mode-1.DCmAEOul.png)
 
 ### 2\. 调研与澄清
 
@@ -56,15 +56,15 @@ AI 会先阅读相关代码、文档和配置，必要时把调研工作交给�
 - 每个问题提供候选选项，也可以自己输入答案。
 - 多个问题可以逐题作答后统一提交，也可以跳过。
 
-| AI 提出澄清问题 | 提供选项供选择 |
-| --- | --- |
-| 需求澄清问题 | 澄清问题选项 |
+![图片说明](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/plan-mode-2.CXYUwQtP.png)
 
 **小贴士**：澄清问题的回答质量直接影响计划的准确性，尽量给出明确的取舍。
 
 ### 3\. 审阅计划
 
 调研完成后，AI 会把实施计划写成 Markdown 文件，对话中会出现计划卡片。点击卡片右下角的「查看计划」可以在编辑器中打开计划，以预览或源码方式阅读，也可以直接修改计划内容。
+
+![图片说明](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/plan-mode-4.BydQSUt-.png)
 
 计划通常包括：
 
@@ -76,17 +76,13 @@ AI 会先阅读相关代码、文档和配置，必要时把调研工作交给�
 | **验证方式** | 如何确认改动正确，如需要运行的测试 |
 | **风险与取舍** | 需要你知晓或确认的地方 |
 
-![计划内容](https://download.codebuddy.cn/web/docs/fc89fe309301646d39ae0c139b79574459798b99/docs/static/newplan-overview.wtrz3iQs.png)
-
 **审阅时建议检查：**
 
 - 方案是否符合项目现有架构与技术栈？
 - 步骤是否完整，顺序是否正确？
 - 是否遗漏了你关心的功能点或约束？
 
-| Markdown 编辑 | 计划预览 |
-| --- | --- |
-| Markdown 编辑 | 计划文件 |
+如要手动修改，可在查看计划文档的右上角切换 Markdown 编辑和预览模式。
 
 ### 4\. 审阅后确认或调整
 
@@ -99,19 +95,15 @@ AI 会先阅读相关代码、文档和配置，必要时把调研工作交给�
 
 ### 5\. 执行与跟进
 
-批准后，会话自动切回「标准模式」开始实施，并沿用你进入计划模式前选择的权限档。执行进度以任务列表的形式显示在对话中，完成的步骤会被勾选。
+确认计划无误后，点击**开始执行**，会话自动切回「标准模式」开始实施，并沿用你进入计划模式前选择的权限。执行进度以任务列表的形式显示在对话中，完成的步骤会被勾选。执行过程中仍可以随时补充要求或纠正方向，见 [对话协作](./../User-guide/Collaboration)。
 
-执行过程中仍可以随时补充要求或纠正方向，见 [对话协作](./../User-guide/Collaboration)。
-
-![执行状态](https://download.codebuddy.cn/web/docs/fc89fe309301646d39ae0c139b79574459798b99/docs/static/newplan-build._j7rL8xO.png)
-
-| 执行中 | 任务进度 |
-| --- | --- |
-| 执行中 | 任务进度 |
+![图片说明](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/plan-mode-6.BQY9Mwwb.png)
 
 ### 6\. 查看结果
 
 执行完成后，可以在输入框上方的文件变更列表中逐个查看改动，保留或撤销。
+
+![图片说明](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/plan-mode-7.BCYxgl8R.png)
 
 ## 计划文件保存在哪里
 

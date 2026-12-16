@@ -30,19 +30,21 @@ IDE 的 Agent 管理中提供 `agentic` 和 `manual` 两种模式，但它们解
 
 **`manual` 不是“手动启动一次子任务”**，而是切换当前对话的角色。例如，希望一个助手持续与你澄清需求，选 `manual`；希望代码审查助手完成检查后把结果交回主 Agent，选 `agentic`。
 
-![Agent 模式展示](https://download.codebuddy.cn/web/docs/2ff2fc40c8d4e2ba1281fab898245ad66a483a6c/docs/static/subagents_1.EOQztYE4.png)
-
 ## 创建你的第一个子代理
 
 可以先从一个职责明确的助手开始，例如“只审查代码，不直接修改”。
 
 1. 打开 WorkBuddy Code 设置中的「智能体」页，进入 Agent 管理，点击「创建 Agent」。
-2. 选择作用范围：团队共同使用的项目规范选「项目 Agent」；个人在多个项目中复用的助手选「用户 Agent」。
-3. 将 Agent 模式设为 `agentic`，填写名称和描述，例如 `code-reviewer`，描述写明它负责什么、何时使用。
-4. 在 System Prompt 中写清审查步骤、边界和输出格式；工具先只选择 `Read`、`Grep`、`Glob`。完整配置见后面的示例。
-5. 保存后，回到主对话，选择「标准」，请求使用这个子代理检查指定文件。委派需要当前 Agent 具有 `Agent` 工具；不能仅凭子代理已创建，就认为任意主对话模式都能调用它。
 
-![创建 Agent](https://download.codebuddy.cn/web/docs/2ff2fc40c8d4e2ba1281fab898245ad66a483a6c/docs/static/subagents_3.DVxM9ZtP.png)
+![图片说明](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/subagents-2.tLguEQqv.png)
+
+2. 选择作用范围：团队共同使用的项目规范选「项目 Agent」；个人在多个项目中复用的助手选「用户 Agent」。
+
+![图片说明](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/subagents-3.Bx3Gamy_.png)
+
+3. 将 Agent 模式设为「自动调用」，填写名称和描述，例如 `code-reviewer`，描述写明它负责什么、何时使用。
+4. 在系统提示词中写清审查步骤、边界和输出格式，工具先只选择 `Read`。
+5. 保存后，回到主对话，选择「标准」，请求使用这个子代理检查指定文件。委派需要当前 Agent 具有 `Agent` 工具；不能仅凭子代理已创建，就认为任意主对话模式都能调用它。
 
 ### 如何让它开始工作
 
@@ -57,15 +59,15 @@ text
 
 子代理通常不会拿到主对话的完整历史，不要只说“按刚才的要求处理”，应把关键要求一并写明。
 
-![子代理调用与返回结果示意](https://download.codebuddy.cn/web/docs/2ff2fc40c8d4e2ba1281fab898245ad66a483a6c/docs/static/subagents_6.BWHE0N3V.png)
+![图片说明](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/subagents-4.Aw2cX7_S.png)
 
 ### 如果想直接与专业助手对话
 
-创建时选择 `manual`，在 System Prompt 中定义角色和工作方式。保存后，在输入框的模式选择器中找到「自定义智能体」并选中，再发送消息。
+创建时 Agent 模式选择「手动指定」，在系统提示词中定义角色和工作方式。保存后，在输入框的模式选择器中找到「自定义智能体」并选中，再发送消息。
+
+![图片说明](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/subagents-5.me5bQhJ_.png)
 
 例如，创建一个需求分析助手，与它持续讨论用户场景、边界条件和验收标准，而不是让主 Agent 委派一次分析任务。
-
-![手动智能体选择示意](https://download.codebuddy.cn/web/docs/2ff2fc40c8d4e2ba1281fab898245ad66a483a6c/docs/static/subagents_2.B3NcyScn.png)
 
 ## 配置时重点看什么
 
@@ -90,15 +92,15 @@ IDE 设置页提供常用配置，底层 WorkBuddy Code CLI 还支持通过子�
 
 | 配置项 | 用途 | `agentic` 子代理 | `manual` 手动智能体 |
 | --- | --- | --- | --- |
-| 名称（Name） | 用于识别；子代理还可按名称请求委派 | 必填 | 必填 |
-| 作用范围 | 个人跨项目复用，或随当前项目共享 | 用户级／项目级 | 用户级／项目级 |
+| 名称 | 用于识别；子代理还可按名称请求委派 | 必填 | 必填 |
+| 类型 | 个人跨项目复用，或随当前项目共享 | 用户级／项目级 | 用户级／项目级 |
 | Agent 模式 | 决定委派子任务，还是直接与用户对话 | `agentic` | `manual` |
-| 描述（Description） | 帮助主 Agent 判断何时委派 | 必填 | 表单不单独设置 |
-| System Prompt | 规定角色、工作步骤、边界和输出 | 选填，建议填写；保存为文件正文 | 选填，建议填写 |
-| 模型（Model） | 选择子任务使用的模型 | 可选择具体模型、`inherit`、`lite` 或 `reasoning` | 使用当前主对话的模型，不单独配置 |
+| 描述 | 帮助主 Agent 判断何时委派 | 必填 | 表单不单独设置 |
+| 系统提示词 | 规定角色、工作步骤、边界和输出 | 选填，建议填写；保存为文件正文 | 选填，建议填写 |
+| 模型 | 选择子任务使用的模型 | 可选择具体模型、`inherit`、`lite` 或 `reasoning` | 使用当前主对话的模型，不单独配置 |
 | 思考强度 | 调整支持该功能的模型的推理强度 | 所选模型支持时显示，保存为 `effort` | 跟随当前主对话，不单独配置 |
 | 内置工具 | 限定允许使用的内置工具 | 按需选择，保存到 `tools` | 按需选择 |
-| MCP Servers | 选择允许访问的已配置 MCP 服务 | 按服务选择，保存到 `tools` 中的 MCP 白名单 | 表单不单独设置 |
+| MCP 服务器 | 选择允许访问的已配置 MCP 服务 | 按服务选择，保存到 `tools` 中的 MCP 白名单 | 表单不单独设置 |
 
 当前设置页不再提供旧的 **Auto Run** 配置。工具是否需要确认由当前会话权限和安全策略决定，不能通过 `enabledAutoRun` 开关放行。
 
@@ -216,7 +218,7 @@ text
 ```
 保存后选中这个智能体，再告诉它：“我想做一个待办清单，先帮我把需求澄清清楚。”你可以持续回答问题、调整范围，这与子代理完成一次任务后返回结果的方式不同。
 
-![手动智能体对话示意](https://download.codebuddy.cn/web/docs/2ff2fc40c8d4e2ba1281fab898245ad66a483a6c/docs/static/subagents_7.BxX2yAXL.png)
+![图片说明](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/subagents-6.hgCH1sYN.png)
 
 ## 常见问题
 
