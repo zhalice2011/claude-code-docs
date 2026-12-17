@@ -1,5 +1,19 @@
 # WorkBuddy 更新日志
 
+## 5\.13\.2 版本发布 🚀（2026\-12\-17）\[灰度中]
+
+- 优化桌面端个人微信分享检测机制，改为展开分享菜单时按需检测，减少窗口切换与文件预览时的界面卡顿
+- 优化长会话历史消息恢复能力，默认可保留并回放的历史记录上限提升至 2000 条
+- 修复分享会话后点击「回 WorkBuddy 继续聊」未回到首页且输入框预填内容丢失的问题
+- 修复任务分组关联 Git 目录后创建分支失败的问题
+- 修复资料库页面使用「一键做同款」时因数据权限校验受阻导致无法正常复刻的问题
+- 修复资料库产物上传及分享时默认可见范围未遵循系统默认权限设置的问题
+- 修复长会话短暂停顿后继续对话时历史上下文被异常裁剪、导致积分消耗异常升高的问题
+- 修复专家团及子任务在会话间来回切换或查看成员详情时，已完成任务的积分消耗重复累计并异常上涨的问题
+- 修复本地会话使用资料库上传等内置工具时偶现提示「工具不存在」导致写入失败的问题
+- 修复已发布的存量网页应用因类型校验被限制而无法继续发布的问题，同时明确新建应用仅支持绑定单一类型
+- 修复多图预览与页面优化任务中 AI 反复看图、进度停滞并导致积分异常高消耗的问题
+
 ## 5\.13\.1 版本发布 🚀（2026\-12\-10）
 
 - 修复专家团任务终止后子成员详情页仍在计时的问题
@@ -1761,7 +1775,7 @@
 
 安装 Skill 前自动进行安全扫描，检测潜在的恶意脚本和风险行为，保障你的数据安全。
 
-![alt text](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/Clipboard_Screenshot_1774893494.Dz_C4lR-.png)
+![alt text](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/Clipboard_Screenshot_1774893494.Dz_C4lR-.png)
 
 - 🆕 产物区整体交互与展示优化
 - 🆕 新增产物回传开关，可控制是否回传产物到云端
@@ -1781,7 +1795,7 @@
 
 支持 MCP 标准 OAuth 授权认证流程，连接第三方服务更安全便捷。
 
-![alt text](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/expert-center-473.CgggC1ig.png)
+![alt text](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/expert-center-473.CgggC1ig.png)
 
 - 🆕 插件收入技能页面，连接器独立为菜单项，结构更清晰
 - 🆕 任务支持置顶/取消置顶
@@ -1817,7 +1831,7 @@
 
 专家中心新增排行榜功能，展示热门专家排行，帮助你快速发现最受欢迎的领域专家。
 
-![alt text](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/zhuanjia.BtS4ODCf.png)
+![alt text](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/zhuanjia.BtS4ODCf.png)
 
 - 🆕 对话窗口内支持通过选择器快速切换专家
 - 🆕 本地任务支持归档
@@ -1837,7 +1851,7 @@
 
 支持在设置页通过可视化界面配置自定义模型（API Key、端点、参数等），无需手动编辑 JSON 文件。
 
-![alt text](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/custom-model.C4ubf5Jp.png)
+![alt text](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/custom-model.C4ubf5Jp.png)
 
 - 🆕 产物支持分享链接并提供在线预览渲染
 - 🆕 自动化支持单次执行任务

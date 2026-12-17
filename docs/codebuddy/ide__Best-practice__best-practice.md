@@ -23,7 +23,7 @@
 
 - 打开 WorkBuddy Code，选择标准模式，描述博客需求："我想创建一个个人技术博客，具有文章展示、分类管理和评论功能"。
 
-![图片说明](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/best-practice-1.vk5Rmc8S.png)
+![图片说明](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/best-practice-1.vk5Rmc8S.png)
 
 - AI 自动生成项目结构：前端（React/Vue）、后端（Node.js）、数据库（MongoDB）
 - 确认技术栈选择和功能模块划分
@@ -48,10 +48,10 @@
 
 	- 创建待办事项 Web 应用
 	
-	![图片说明](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/best-practice-2.zdSHOD1X.png)
+	![图片说明](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/best-practice-2.zdSHOD1X.png)
 	
 	
-		- 将待办事项 Web 应用部署到 CloudStudio![图片说明](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/best-practice-3.CumM_1TR.webp)
+		- 将待办事项 Web 应用部署到 CloudStudio![图片说明](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/best-practice-3.CumM_1TR.webp)
 	- 创建待办事项 Web 应用链接
 - 配置自定义域名和 HTTPS 证书
 - 设置 CDN 加速和性能优化
@@ -147,7 +147,7 @@
 
 **步骤二：内置组件生态快速开发**
 
-![图片说明](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/best-practice-4.0I4rteqj.png)
+![图片说明](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/best-practice-4.0I4rteqj.png)
 
 **技术栈配置：**
 
@@ -231,7 +231,7 @@ json
 
 - 输入 `/` 调用 `Create Command` 指令
 
-![图片说明](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/best-practice-5.B-dE5-YW.png)
+![图片说明](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/best-practice-5.B-dE5-YW.png)
 
 - 定义指令名称（如 `kdy-report`、`tapd-todo`、`code-review`）
 - 配置指令 MD 文件内容
@@ -383,11 +383,11 @@ bash
 - 下载安装包到本地并双击解压
 - 打开 WorkBuddy Code IDE，创建本地文件夹
 
-![图片说明](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/best-practice-6.DXyUILIl.png)
+![图片说明](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/best-practice-6.DXyUILIl.png)
 
 - 进入配置页面，找到 Skill 配置路径（用户 Skill 是全局配置，配置一次在任何文件夹中都可使用）
 
-![图片说明](https://download.codebuddy.cn/web/docs/86322a92cc07807d7d91f1d99853c654e306bb2e/docs/static/best-practice-7.BIWemt44.png)
+![图片说明](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/best-practice-7.BIWemt44.png)
 
 - 导入用户级 Skill
 - 检查配置是否成功

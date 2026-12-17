@@ -6664,6 +6664,20 @@
       "last_updated": "2026-12-16T23:51:01.935645",
       "source": "platform"
     },
+    "manage-claude__claude-tag-bundle-plugins.md": {
+      "original_url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-plugins",
+      "original_md_url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-plugins.md",
+      "hash": "6d404da35c74d11cf575e9365da5c7cee31019d233c3d3324b83024a731ae6d5",
+      "last_updated": "2026-12-17T04:06:34.195028",
+      "source": "platform"
+    },
+    "manage-claude__claude-tag-bundle-repositories.md": {
+      "original_url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-repositories",
+      "original_md_url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-repositories.md",
+      "hash": "36dcbbdf47a4454483178eb3979b452ad6f450c1caa031f253bcb575f4392066",
+      "last_updated": "2026-12-17T04:06:34.834450",
+      "source": "platform"
+    },
     "manage-claude__cmek.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/cmek",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/cmek.md",
@@ -7308,6 +7322,13 @@
       "last_updated": "2026-12-16T23:52:04.473443",
       "source": "platform"
     },
+    "manage-claude__usage-cost-analytics-api__projects-and-project-tags__chat-and-session-tags.md": {
+      "original_url": "https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags/chat-and-session-tags",
+      "original_md_url": "https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags/chat-and-session-tags.md",
+      "hash": "de6842488d9c2195de3a15f4332de1a709cb933eee5365b100f7c586c713f26c",
+      "last_updated": "2026-12-17T04:07:37.762151",
+      "source": "platform"
+    },
     "manage-claude__usage-cost-analytics-api__projects-and-project-tags__rules-and-limits.md": {
       "original_url": "https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags/rules-and-limits",
       "original_md_url": "https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags/rules-and-limits.md",
@@ -7682,8 +7703,8 @@
     "managed-agents__permission-policies.md": {
       "original_url": "https://platform.claude.com/docs/en/managed-agents/permission-policies",
       "original_md_url": "https://platform.claude.com/docs/en/managed-agents/permission-policies.md",
-      "hash": "33f0ee8d2863c10986cffee2084a0e2786e5b069bdf19ab121c8a9245020bd61",
-      "last_updated": "2026-12-16T23:52:40.840586",
+      "hash": "b237b6646c573adc32624e666454b14871c71e8e279f8333f67677c3a1cdd86d",
+      "last_updated": "2026-12-17T04:08:14.126091",
       "source": "platform"
     },
     "managed-agents__quickstart.md": {
@@ -7731,15 +7752,15 @@
     "managed-agents__self-hosted.md": {
       "original_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted",
       "original_md_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted.md",
-      "hash": "fac013a28d13279b8d36ed9a9d55d4c688c5f1927778e28148baa2f883d654f7",
-      "last_updated": "2026-12-16T05:37:33.660104",
+      "hash": "e203d98dc1cd52dcfa37dc322c38c8d34028df9f4cbb6bc4a6c3edc63ac25aae",
+      "last_updated": "2026-12-17T04:08:18.676737",
       "source": "platform"
     },
     "managed-agents__self-hosted-data-and-access.md": {
       "original_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted-data-and-access",
       "original_md_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted-data-and-access.md",
-      "hash": "9816d23ff8605578ca19b285bb448568d9da431e927c55a7be6c2fe5101a0f5e",
-      "last_updated": "2026-12-16T23:52:46.302402",
+      "hash": "ab7ffce1dfb3940f88ab5c0a5106c2bcad3a915554eb0948a2dd3212aa32f41a",
+      "last_updated": "2026-12-17T04:08:19.308419",
       "source": "platform"
     },
     "managed-agents__self-hosted-sandboxes.md": {
@@ -7801,8 +7822,8 @@
     "managed-agents__self-hosted__accept-workload-authorization-grants.md": {
       "original_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/accept-workload-authorization-grants",
       "original_md_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/accept-workload-authorization-grants.md",
-      "hash": "192982c39b8d8e7a6a2910bfeabcc91d87762247b36d0108ad680a24fdf65ea1",
-      "last_updated": "2026-12-09T19:53:39.094769",
+      "hash": "2a3f3c00714abb1387b5e5e07f481ecb92951414dc001e4ef97ada466b3df50e",
+      "last_updated": "2026-12-17T04:08:25.312037",
       "source": "platform"
     },
     "managed-agents__self-hosted__accept-workload-authorization-grants-keycloak.md": {
@@ -7822,22 +7843,22 @@
     "managed-agents__self-hosted__call-the-api.md": {
       "original_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/call-the-api",
       "original_md_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/call-the-api.md",
-      "hash": "8c46445b86de9ae52a9b82d90492bef1a06976b06dfe26c4272a7bd8ad8fbab3",
-      "last_updated": "2026-12-16T23:52:54.316100",
+      "hash": "85b70fbea93002cce6ae233d753696f3351c8062b558baf61c2b1b6703e390a6",
+      "last_updated": "2026-12-17T04:08:27.423284",
       "source": "platform"
     },
     "managed-agents__self-hosted__configuration-reference.md": {
       "original_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/configuration-reference",
       "original_md_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/configuration-reference.md",
-      "hash": "c994380e9742230dee4b326aaa262f1d6a0de6f5f5a08a0fd558736e47c7bb19",
-      "last_updated": "2026-12-16T05:37:43.044350",
+      "hash": "00907ddc1ee9ee896abb819d8018b62aed6e306256bfff4bfba55e95bd01d5d1",
+      "last_updated": "2026-12-17T04:08:28.258848",
       "source": "platform"
     },
     "managed-agents__self-hosted__configure.md": {
       "original_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/configure",
       "original_md_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/configure.md",
-      "hash": "9c2678cf6bff35b0b6a3bfc5a4375a9b6b3b2a9ef6f537886b1748f6926044b1",
-      "last_updated": "2026-12-16T05:37:43.679852",
+      "hash": "40601620747dcee19f05e90700456d786bef68419fb60a67dac84ab1702210a5",
+      "last_updated": "2026-12-17T04:08:28.898147",
       "source": "platform"
     },
     "managed-agents__self-hosted__console.md": {
@@ -7850,8 +7871,15 @@
     "managed-agents__self-hosted__differences.md": {
       "original_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/differences",
       "original_md_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/differences.md",
-      "hash": "05fefa27261ffec6daccedc639047d55284f97fed64f8bd4d01c6b9379750ff5",
-      "last_updated": "2026-12-16T23:52:56.992714",
+      "hash": "d7dd583c3da0a533a1baf0a9b22188378043c5252ba00b18ca88f08eb9ffb63c",
+      "last_updated": "2026-12-17T04:08:30.144769",
+      "source": "platform"
+    },
+    "managed-agents__self-hosted__dynamic-workflows.md": {
+      "original_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/dynamic-workflows",
+      "original_md_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/dynamic-workflows.md",
+      "hash": "d30c950922099fa31c0d678eb3f0e417d1ec30a9a75ae1655c8eb8d8635a14a0",
+      "last_updated": "2026-12-17T04:08:30.797938",
       "source": "platform"
     },
     "managed-agents__self-hosted__email.md": {
@@ -7861,11 +7889,18 @@
       "last_updated": "2026-12-16T05:37:45.583370",
       "source": "platform"
     },
+    "managed-agents__self-hosted__files.md": {
+      "original_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/files",
+      "original_md_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/files.md",
+      "hash": "545c8e9869de0fb1c0c65123bc74f0cd7d9f506a4377fee7aa077834cc3894e5",
+      "last_updated": "2026-12-17T04:08:32.094312",
+      "source": "platform"
+    },
     "managed-agents__self-hosted__git-repositories.md": {
       "original_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/git-repositories",
       "original_md_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/git-repositories.md",
-      "hash": "3cdb8ad3140641e92e3692e82a03c3b78c62c230ace8077b641a254f8807bd18",
-      "last_updated": "2026-12-16T16:42:37.603714",
+      "hash": "fbc42f889a6faf2fb6c41318415aaace630326960a29d76ec12dbbf2f1bdf67a",
+      "last_updated": "2026-12-17T04:08:32.749671",
       "source": "platform"
     },
     "managed-agents__self-hosted__inference-provider.md": {
@@ -7878,36 +7913,43 @@
     "managed-agents__self-hosted__inference-provider__feature-support.md": {
       "original_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/inference-provider/feature-support",
       "original_md_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/inference-provider/feature-support.md",
-      "hash": "22b5fe22610d91181981b83a3b0bcf3107f7003f041430a976475ab1c0d383d7",
-      "last_updated": "2026-12-16T16:42:38.889260",
+      "hash": "b294ca30fd08e94763e14ea71f25c1f063a3d7e3ebc2ada77330455f381ffe2f",
+      "last_updated": "2026-12-17T04:08:34.036791",
       "source": "platform"
     },
     "managed-agents__self-hosted__keep-a-pause-through-a-database-restore.md": {
       "original_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/keep-a-pause-through-a-database-restore",
       "original_md_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/keep-a-pause-through-a-database-restore.md",
-      "hash": "df1d194b75ae001373b65ed0ba4c312de169f0055db8fa868fc5e3d0b67c1031",
-      "last_updated": "2026-12-16T23:53:00.184346",
+      "hash": "6739af7e3d168636c565f615b4d856543f5ad7bf60feb457b0eb3568a440dc17",
+      "last_updated": "2026-12-17T04:08:34.701548",
       "source": "platform"
     },
     "managed-agents__self-hosted__kubernetes.md": {
       "original_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/kubernetes",
       "original_md_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/kubernetes.md",
-      "hash": "e92a7e1c4ad7090d4d861dda5f1fc73b257d2d07ed72e693988ac6825857654c",
-      "last_updated": "2026-12-16T23:53:00.850125",
+      "hash": "cd98da51fb7e615fff0cf2b4db6a1dd6dc2ba76cd13b01b67c63c479d203622c",
+      "last_updated": "2026-12-17T04:08:35.374551",
+      "source": "platform"
+    },
+    "managed-agents__self-hosted__kubernetes__runc.md": {
+      "original_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/kubernetes/runc",
+      "original_md_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/kubernetes/runc.md",
+      "hash": "08aa64895a08b278f5f9daab35b5357b70762efa816ca8ba02dc977b9ed73209",
+      "last_updated": "2026-12-17T04:08:36.023922",
       "source": "platform"
     },
     "managed-agents__self-hosted__mcp-servers.md": {
       "original_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/mcp-servers",
       "original_md_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/mcp-servers.md",
-      "hash": "c2657514d1b6495cc25a538bf496685a8a35b4bba5d838ea30b09053f177cc7a",
-      "last_updated": "2026-12-16T23:53:01.483598",
+      "hash": "422808c7d9cd1cf496fca0f8ecdd09257778ff41f0de525adaa0e5d9c9d04c87",
+      "last_updated": "2026-12-17T04:08:36.690825",
       "source": "platform"
     },
     "managed-agents__self-hosted__pause-an-agent.md": {
       "original_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/pause-an-agent",
       "original_md_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/pause-an-agent.md",
-      "hash": "5be3065a5a5b2fb16ad462d8dbb21ef6d257ad21fba6c202530c646dec2c1f68",
-      "last_updated": "2026-12-16T23:53:02.154440",
+      "hash": "5cc4e4eb04753d805397b6a267258ebf6aae23d45fe4ce8272dcea565d60a8c1",
+      "last_updated": "2026-12-17T04:08:37.319895",
       "source": "platform"
     },
     "managed-agents__self-hosted__quickstart.md": {
@@ -7920,8 +7962,8 @@
     "managed-agents__self-hosted__restore-a-backup.md": {
       "original_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/restore-a-backup",
       "original_md_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/restore-a-backup.md",
-      "hash": "59b14948003da731ee9004858a7c45194fe8470c412501bbf43842a4874890b5",
-      "last_updated": "2026-12-16T23:53:03.452955",
+      "hash": "be891df8bc96f722ddf501f137bac95f1227eadab292b87510fc40b01749ee1f",
+      "last_updated": "2026-12-17T04:08:38.615389",
       "source": "platform"
     },
     "managed-agents__self-hosted__risk-detection.md": {
@@ -7969,15 +8011,22 @@
     "managed-agents__self-hosted__roll-back.md": {
       "original_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/roll-back",
       "original_md_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/roll-back.md",
-      "hash": "1a97f05fdf6573d7c3588e2b0aae86e0fc2a1c9b073e39bcd9f3468a7db8e116",
-      "last_updated": "2026-12-16T23:53:08.023515",
+      "hash": "6d8d6cc6473b1c0e53f77fee0553ef3c5338fc8305ad5812629334dd9934120f",
+      "last_updated": "2026-12-17T04:08:43.217200",
       "source": "platform"
     },
     "managed-agents__self-hosted__sandbox-files.md": {
       "original_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/sandbox-files",
       "original_md_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/sandbox-files.md",
-      "hash": "96394ed85e535f202cd307e408102390271c7dee66d25606adc55e6c3017b148",
-      "last_updated": "2026-12-16T16:42:47.785435",
+      "hash": "f0736d6a3de57ef5e5e699b28e114e9f0bce781f6b82bbccc4a612c81735ec13",
+      "last_updated": "2026-12-17T04:08:43.898590",
+      "source": "platform"
+    },
+    "managed-agents__self-hosted__scheduled-deployments.md": {
+      "original_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/scheduled-deployments",
+      "original_md_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/scheduled-deployments.md",
+      "hash": "8493a530ecc3ca21dc4bf8dd2476e9fed8b9dea77fd355a9f228dcbb4f85a53e",
+      "last_updated": "2026-12-17T04:08:44.554904",
       "source": "platform"
     },
     "managed-agents__self-hosted__stop-a-sandbox.md": {
@@ -7990,29 +8039,29 @@
     "managed-agents__self-hosted__troubleshooting.md": {
       "original_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/troubleshooting",
       "original_md_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/troubleshooting.md",
-      "hash": "14ec52306635f621f86936f8558b9657577b2e1bcd0af10b350b59760fb1c230",
-      "last_updated": "2026-12-16T23:53:09.937728",
+      "hash": "05eef9daf3a78bfebcf77048b041b699ab5cb8e4e1baf9d5a72bcd0c8c487f29",
+      "last_updated": "2026-12-17T04:08:59.278969",
       "source": "platform"
     },
     "managed-agents__self-hosted__upgrade.md": {
       "original_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/upgrade",
       "original_md_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/upgrade.md",
-      "hash": "3b54bb8255daf10da6235c9180f6f7496f9739ff949e60c5ba33416b90996697",
-      "last_updated": "2026-12-16T23:53:10.572726",
+      "hash": "f393330de87256e4de5e90ecf507a6ca507bd3c903abdf6bc49c4c677ec3c025",
+      "last_updated": "2026-12-17T04:08:59.999825",
       "source": "platform"
     },
     "managed-agents__self-hosted__upgrade__special-cases.md": {
       "original_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/upgrade/special-cases",
       "original_md_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/upgrade/special-cases.md",
-      "hash": "32667c37a74c746ef221240650d6772afe49b4d5fbe6a88fb786a4140c66ba23",
-      "last_updated": "2026-12-16T23:53:11.236368",
+      "hash": "846d0a954df921fbd159778d4a69397a282bc8704a8d1e33f7dad278d1b60774",
+      "last_updated": "2026-12-17T04:09:00.647214",
       "source": "platform"
     },
     "managed-agents__self-hosted__web-tools.md": {
       "original_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/web-tools",
       "original_md_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/web-tools.md",
-      "hash": "ddd580ba7d9e1cc99bf8679c82888686535d02af497262f13b816eb0782b31da",
-      "last_updated": "2026-12-16T16:42:51.015851",
+      "hash": "8530f7cc3485d0bb116ba1a517a76971fef85fa0d709590584b724695e6cdc15",
+      "last_updated": "2026-12-17T04:09:01.335482",
       "source": "platform"
     },
     "managed-agents__self-hosted__workload-authorization-grants.md": {
@@ -8501,21 +8550,21 @@
   },
   "fetch_metadata": {
     "source_name": "platform",
-    "last_fetch_completed": "2026-12-16T23:53:58.466236",
+    "last_fetch_completed": "2026-12-17T04:09:47.760959",
     "sitemap_url": "https://platform.claude.com/sitemap.xml",
     "base_url": "https://platform.claude.com",
-    "pages_discovered": 1217,
-    "pages_fetched_successfully": 1214,
+    "pages_discovered": 1224,
+    "pages_fetched_successfully": 1221,
     "pages_failed": 3,
     "failed_pages": [
       "/docs/en/about-claude/use-case-guides/overview",
       "/docs/en/release-notes/system-prompts/overview",
       "/docs/en/resources/overview"
     ],
-    "total_files": 1214,
+    "total_files": 1221,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-16T23:53:58.466269",
+  "last_updated": "2026-12-17T04:09:47.760978",
   "base_url": "https://raw.githubusercontent.com/zhalice2011/claude-code-docs/main/docs/platform/",
   "github_repository": "zhalice2011/claude-code-docs",
   "github_ref": "main",
