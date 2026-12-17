@@ -5,4 +5,4 @@
 1. 登录官网；
 2. 点击右上角头像，进入 **个人主页 \- 账单与发票**。
 
-![alt text](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/image.aDZ2aja3.png)
+![alt text](https://download.codebuddy.cn/web/docs/35566261715794a9db49f65173b5a59f76e7bb0b/docs/static/image.aDZ2aja3.png)

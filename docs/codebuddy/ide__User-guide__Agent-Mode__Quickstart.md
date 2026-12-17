@@ -2,9 +2,9 @@
 
 ## 产品概述
 
-### 什么是 WorkBuddy Code Agents
+### 什么是 WorkBuddy Code 工作台
 
-WorkBuddy Code Agents 是 WorkBuddy Code IDE 中的 Agents 模式，面向智能体开发场景设计。您可以直接在 IDE 中与智能体协作，把需求拆分为多个任务并行推进，并在同一界面中查看产物、全部文件、代码变更和预览结果。
+WorkBuddy Code 工作台是面向智能体开发场景设计。您可以直接在 IDE 中与智能体协作，把需求拆分为多个任务并行推进，并在同一界面中查看产物、全部文件、代码变更和预览结果。
 
 ### 核心优势
 
@@ -14,21 +14,19 @@ WorkBuddy Code Agents 是 WorkBuddy Code IDE 中的 Agents 模式，面向智能
 
 ### 适用场景
 
-**编程模式** \-\- 面向代码开发场景：
+#### 面向代码开发
 
 - 日常编码辅助：代码生成、代码审查、Bug 修复、重构优化。
 - 项目理解：快速了解陌生代码库的架构和逻辑。
 - 网站/应用开发：从需求到代码的全流程辅助。
 
-**工作模式** \-\- 面向泛开发者的通用工作场景（默认模式）：
+#### 面向泛开发者的通用工作
 
 - 文档生成：生成 README、API 文档、技术设计文档等。
 - 数据分析：上传数据文件，让智能体帮您分析和可视化。
 - PPT/报告生成：从需求描述生成演示文稿和报告。
 - 深度研究：对复杂问题进行深度调研并输出报告。
 - 邮件编辑、周报生成等办公场景。
-
----
 
 ## 环境要求
 
@@ -37,28 +35,27 @@ WorkBuddy Code Agents 是 WorkBuddy Code IDE 中的 Agents 模式，面向智能
 - **网络**：需要网络连接以调用 AI 模型服务。
 - **账号**：已注册并登录 WorkBuddy Code 账号。
 
-## 在 WorkBuddy Code IDE 中进入智能体模式
+## 在 WorkBuddy Code IDE 中进入工作台
 
-1. 打开 WorkBuddy Code IDE，并进入您要协作的项目。
-2. 如果当前已经打开项目，可以通过右上角的 **打开 Agents** 入口直接进入智能体模式。
-3. 也可以在 IDE 首页点击工作模式卡片底部的 **开始工作** 按钮进入智能体模式。
-4. 如果您尚未登录，系统会显示登录引导页面。点击登录按钮完成登录。
+1. 打开 WorkBuddy Code IDE，通过右上角的**工作台**入口进入智能体模式。
 
-![进入智能体模式的两个入口](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/open-agents-entry.BF7-YO-p.png)
+![图片说明](https://download.codebuddy.cn/web/docs/35566261715794a9db49f65173b5a59f76e7bb0b/docs/static/quickstart-2.DZUk_l0Z.png)
+
+2. 也可以在 IDE 首页点击右侧工作台下方的**开始工作**按钮进入智能体模式。
+3. 如果您尚未登录，系统会显示登录引导页面。点击登录按钮完成登录。
+
+![图片说明](https://download.codebuddy.cn/web/docs/35566261715794a9db49f65173b5a59f76e7bb0b/docs/static/quickstart-3.CaTp2mFK.png)
 
 ## 发起您的第一个任务
 
-1. 进入智能体界面后，您将看到新建任务页面，包含欢迎语、输入框和任务入口。
-2. 页面默认处于 **工作模式**。如果您需要进行代码开发，可以切换到 **编程模式**。
-3. 在输入框中输入您的需求描述，例如："帮我在当前项目中添加一个用户登录功能"。
-4. 您可以选择运行模式和 AI 模型。
-5. 点击发送按钮或按回车键，智能体即开始执行任务。
-6. 智能体会自动使用您当前 IDE 打开的项目和分支作为工作上下文，无需额外配置。
-7. 您可以继续新建其他任务，让多个智能体任务并行推进，并在侧边栏中随时切换查看。
+1. 进入工作台界面后，您将看到新建任务页面，包含欢迎语、输入框和任务入口。
 
-![新建任务页面示例](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/new-task-page.BbKreyp0.png)
+![图片说明](https://download.codebuddy.cn/web/docs/35566261715794a9db49f65173b5a59f76e7bb0b/docs/static/quickstart-4.CU_NXrri.png)
 
----
+2. 在输入框中输入您的需求描述，例如："帮我在当前项目中添加一个用户登录功能"。
+3. 点击发送按钮或按回车键，智能体即开始执行任务。
+4. 智能体会自动使用您当前 IDE 打开的项目和分支作为工作上下文，无需额外配置。
+5. 您可以继续新建其他任务，让多个智能体任务并行推进，并在侧边栏中随时切换查看。
 
 ### 各区域功能简介
 

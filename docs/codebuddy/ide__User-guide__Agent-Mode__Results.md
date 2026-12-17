@@ -15,20 +15,20 @@
 
 ## 产物
 
-当任务生成文件、表格、文档或其他可交付内容时，您可以在 **产物** 中统一查看。
+当任务生成文件、表格、文档或其他可交付内容时，您可以在**产物**中统一查看。
+
+![图片说明](https://download.codebuddy.cn/web/docs/35566261715794a9db49f65173b5a59f76e7bb0b/docs/static/results-5.BMs3pGIc.png)
 
 产物区通常包含两部分：
 
-- 左侧是当前任务生成的产物列表
-- 右侧是选中产物的预览区域
+- 当前任务生成的产物列表
+- 选中产物的预览区域
 
 适合在这里查看的内容包括：
 
 - 文档类结果
 - 表格类结果
 - 自动生成的交付文件
-
-![产物区示例](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/artifacts-view.HJSC1a34.png)
 
 ### 表格预览
 
@@ -40,13 +40,13 @@
 - 数据是否完整
 - 排版和格式是否符合预期
 
-![表格预览示例](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/spreadsheet-preview.F2IaDRmv.png)
+![图片说明](https://download.codebuddy.cn/web/docs/35566261715794a9db49f65173b5a59f76e7bb0b/docs/static/results-1.CzKmIbvd.png)
 
 ### 文档预览
 
 如果任务生成的是文档文件，您也可以直接在结果区中查看内容。这样在交付前，可以先快速检查版式、标题和正文内容是否符合预期。
 
-![文档预览示例](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/document-preview.C67nWXl9.png)
+![图片说明](https://download.codebuddy.cn/web/docs/35566261715794a9db49f65173b5a59f76e7bb0b/docs/static/results-6.CxSCmF_-.png)
 
 ## 网页预览
 
@@ -60,11 +60,13 @@
 
 这适合用于确认页面结构、样式和交互结果是否符合预期。
 
-![网页预览示例](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/webpage-preview.5roS4B5L.png)
+![图片说明](https://download.codebuddy.cn/web/docs/35566261715794a9db49f65173b5a59f76e7bb0b/docs/static/results-7.BDN4zVrD.png)
 
 ## 全部文件
 
-**全部文件** 用于查看当前工作空间中的文件内容，适合在不离开任务的情况下直接浏览代码或产出文件。
+**文件**用于查看当前工作空间中的文件内容，适合在不离开任务的情况下直接浏览代码或产出文件。
+
+![图片说明](https://download.codebuddy.cn/web/docs/35566261715794a9db49f65173b5a59f76e7bb0b/docs/static/results-3.z_Ujui-s.png)
 
 这一视图通常包含：
 
@@ -78,11 +80,9 @@
 - 对照不同文件之间的关系
 - 检查任务是否写入了正确的位置
 
-![全部文件示例](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/all-files-view.DzoUe72r.png)
-
 ## 变更
 
-**变更** 视图用于查看当前任务带来的代码修改，方便您在接受结果前先做一轮检查。
+**变更**视图用于查看当前任务带来的代码修改，方便您在接受结果前先做一轮检查。
 
 这一视图通常会显示：
 
@@ -92,4 +92,4 @@
 
 如果任务涉及代码开发、脚本生成或配置调整，建议优先在这里确认改动是否符合预期。
 
-![变更视图示例](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/code-changes-view.CeiLIWSI.png)
+![图片说明](https://download.codebuddy.cn/web/docs/35566261715794a9db49f65173b5a59f76e7bb0b/docs/static/results-2.V6VwRQC8.png)

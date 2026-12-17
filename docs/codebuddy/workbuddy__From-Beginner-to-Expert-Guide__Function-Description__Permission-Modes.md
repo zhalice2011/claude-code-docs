@@ -10,7 +10,9 @@ WorkBuddy 可以帮你读写文件、整理目录、生成文档，也可以在�
 
 权限入口位于输入框底部，为常驻的权限状态按钮，默认显示为「默认权限」。点击按钮可查看当前权限状态及说明，并通过「允许完全访问」开关在**默认权限**和**允许完全访问**之间切换。 权限状态在输入框上始终可见，你在发起任务前可以随时确认当前处于哪一档。日常建议保持默认权限；只有在可恢复、可隔离的任务里，才短时间切到完全访问权限。
 
-![权限切换入口与状态面板](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/permission-menu.D2eTfMb0.png)
+任务运行过程中也可以切换。切换成功后，当前任务的后续操作会立即按新权限的沙箱规则判断，不需要先发送下一条消息：切到完全访问后，后续操作不再逐步确认；切回默认权限后，后续操作恢复默认的确认和拦截规则。本轮中已确认放行的临时授权会保留。
+
+![权限切换入口与状态面板](https://download.codebuddy.cn/web/docs/35566261715794a9db49f65173b5a59f76e7bb0b/docs/static/permission-menu.D2eTfMb0.png)
 
 ### 默认权限
 
@@ -73,7 +75,9 @@ WorkBuddy 可以帮你读写文件、整理目录、生成文档，也可以在�
 
 当你从下拉菜单切换到完全访问权限时，会看到「确认允许完全访问？」弹窗，其中明确列出将放开的能力（**文件操作、终端命令、访问互联网**），并提示所有任务将减少确认步骤、直接操作你的电脑。请先确认当前任务和文件都可恢复，再勾选风险确认并点击「允许完全访问」；不确定时直接取消，继续使用默认权限。
 
-![完全放开确认弹窗](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/full-access-confirm.DJ7-S_dk.png)请谨慎开启
+在默认权限下遇到权限确认弹窗时，也可以从弹窗底部的提示直接开启，确认内容相同，详见「权限确认与处理」。
+
+![完全放开确认弹窗](https://download.codebuddy.cn/web/docs/35566261715794a9db49f65173b5a59f76e7bb0b/docs/static/full-access-confirm.DJ7-S_dk.png)请谨慎开启
 
 允许完全访问不等于更安全，也不会自动帮你判断所有风险。它只是把确认环节交给 AI 自动通过。建议只在完全可信的任务、隔离环境或临时测试目录中使用，例如 Docker、虚拟机、一次性工作目录。
 
@@ -125,6 +129,18 @@ WorkBuddy 可以帮你读写文件、整理目录、生成文档，也可以在�
 - 有对应设置项的规则：点击进入**设置 → 安全中心**，自动滚动并短暂高亮对应规则；
 - 没有对应设置项的内置保护：弹出说明框解释拦截原因，内置保护不提供可调整的设置。
 
+弹窗底部会提示：「以上授权仅限本次会话，后续会话若想不再确认，可开启完全访问」。选择「本次会话内始终允许」这类授权，只对当前会话有效。如果希望之后的会话也不再逐次确认，可以直接点击提示中的「可开启完全访问」：
+
+1. 点击「可开启完全访问」，弹出「确认允许完全访问？」窗口，列出将放开的能力（文件操作、终端命令、访问互联网）。
+2. 勾选「我已了解风险，并对自己的数据安全负责」，点击「允许完全访问」。
+3. 开启后，完全访问权限立即对当前任务生效，当前这一次待确认的操作也会随之放行，后续操作不再逐步确认。
+
+点击「取消」或关闭窗口，不会开启完全访问，也不会替你确认当前操作，确认弹窗仍保留，可以继续选择允许或拒绝。开启后的生效范围与从输入框底部开启一致，详见「完全访问权限」。
+
+该提示只在本机任务中、且当前尚未处于完全访问时显示；输入框权限入口不可用的任务（例如云端任务）不会显示。
+
+![权限确认弹窗底部「可开启完全访问」提示位置（带红框标注）；素材来源：5.12.0 客户端实际界面截图，需脱敏](https://download.codebuddy.cn/web/docs/35566261715794a9db49f65173b5a59f76e7bb0b/docs/static/permission-modes-1.D9Q67j2y.png)
+
 收到确认提示后，建议先检查以下信息：
 
 1. **操作内容**：是写文件、删文件，还是执行脚本。
@@ -173,7 +189,7 @@ WorkBuddy 可以帮你读写文件、整理目录、生成文档，也可以在�
 
 为避免工作区中的配置在未经你确认时自动执行命令，WorkBuddy 在首次打开包含开发配置目录（如 `.codebuddy`）且尚未加入信任白名单的工作区时，会弹出安全信任弹窗。弹窗会提示触发信任检查的开发配置目录类型。
 
-![工作区信任弹窗](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/permission-trust-dialog.10WwIPLF.png)
+![工作区信任弹窗](https://download.codebuddy.cn/web/docs/35566261715794a9db49f65173b5a59f76e7bb0b/docs/static/permission-trust-dialog.10WwIPLF.png)
 
 ### 信任工作区
 
@@ -183,11 +199,11 @@ WorkBuddy 可以帮你读写文件、整理目录、生成文档，也可以在�
 
 选择**以「受限模式」打开**时，工作区仍可打开，你依然可以浏览、搜索和编辑文件，但 WorkBuddy 进入受限模式：不扫描或运行工作区配置目录下的文件，不自动加载其中的设置、规则、命令或脚本，也不自动启动依赖工作区内容的 Agent、工具、技能或插件能力。
 
-![受限模式已启用弹窗](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/permission-restricted-dialog.C6WXzKm_.png)
+![受限模式已启用弹窗](https://download.codebuddy.cn/web/docs/35566261715794a9db49f65173b5a59f76e7bb0b/docs/static/permission-restricted-dialog.C6WXzKm_.png)
 
 受限模式会持续显示在界面上。需要恢复完整能力时，可通过提示中的入口信任该工作区，解除限制并将该工作区加入信任白名单；信任在当前轮次会话及后台子任务执行完成后生效。
 
-![界面上的受限模式标识](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/permission-restricted-badge.CeiZ7ysN.png)
+![界面上的受限模式标识](https://download.codebuddy.cn/web/docs/35566261715794a9db49f65173b5a59f76e7bb0b/docs/static/permission-restricted-badge.CeiZ7ysN.png)
 
 注意
 
@@ -206,7 +222,7 @@ WorkBuddy 可以帮你读写文件、整理目录、生成文档，也可以在�
 | 分组 | 配置项 | 说明 |
 | --- | --- | --- |
 | **沙箱安全** | 沙箱安全 | 总开关：AI 运行于隔离沙箱，并配置文件、命令、网络访问策略。保护您的数据，AI 对受保护文件的修改和删除操作需要授权。 |
-| 文件安全 | 按文件路径配置三态规则，读取 / 写入 / 删除可分别设为允许、询问或拒绝。 |
+| 文件安全 | 按文件路径配置三态规则，分别控制读取、写入和删除操作（允许、询问或拒绝）；此外，企业账户还可以开启默认关闭的「文件严格模式」，通过系统机制加强文件写入保护。 |
 | 命令安全 | 按命令前缀配置允许、询问或禁止规则。 |
 | 网络安全 | 按域名 / URL 配置网络访问规则，拦截 HTTP 请求与恶意网站，HTTP 类 MCP 连接同样受域名规则管控；macOS 支持开启**网络严格模式**，用系统机制阻止绕过代理的出站连接，详见[网络安全。](#网络安全) |
 | 自动备份 | 每轮对话修改文件之前自动备份，详见[自动备份。](#自动备份) |
@@ -245,7 +261,7 @@ HTTP 类 MCP（http / remote / SSE）的远端连接同样受域名规则管控�
 
 除了规则类的确定性拦截，安全中心还提供基于 AI 判断的**安全防护**，位于安全中心的「AI 安全防护」分组，包含三个开关，**默认全部关闭**。开启任一开关时会有确认弹窗说明其作用。
 
-![安全中心「AI 安全防护」分组](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/permission-ai-security.B6eOQJ1R.png)
+![安全中心「AI 安全防护」分组](https://download.codebuddy.cn/web/docs/35566261715794a9db49f65173b5a59f76e7bb0b/docs/static/permission-ai-security.B6eOQJ1R.png)
 
 | 开关 | 作用 |
 | --- | --- |
@@ -285,7 +301,7 @@ TIP
 
 敏感保护**默认开启**，开启后使用敏感信息识别库自动识别并保护你的敏感信息（如密钥、凭证等）。点击**敏感保护**右侧的设置入口，可进入独立配置页，包含两个页签：
 
-![敏感保护设置入口](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/permission-sensitive-entry.5ibYcD1-.png)
+![敏感保护设置入口](https://download.codebuddy.cn/web/docs/35566261715794a9db49f65173b5a59f76e7bb0b/docs/static/permission-sensitive-entry.5ibYcD1-.png)
 
 **自动检测规则**
 
@@ -294,7 +310,7 @@ TIP
 - 支持按来源、状态筛选，及按名称 / 规则内容搜索；
 - 点击**添加检测规则**可自定义规则，保存时会自动校验规则正确性。
 
-![敏感保护自动检测规则](https://download.codebuddy.cn/web/docs/2205b0ec1f142f7e6eb8345cee9bfab36c8a2fb8/docs/static/permission-sensitive.qr2AlxeJ.png)
+![敏感保护自动检测规则](https://download.codebuddy.cn/web/docs/35566261715794a9db49f65173b5a59f76e7bb0b/docs/static/permission-sensitive.qr2AlxeJ.png)
 
 **敏感数据管理**
 
