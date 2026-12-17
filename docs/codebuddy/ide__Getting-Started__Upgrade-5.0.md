@@ -18,6 +18,41 @@
 | 联网搜索、图像生成等开关 | 联网搜索、联网搜索自动接受、图像生成、三方市场自动更新会自动迁移（仅 CodeBuddy IDE；在其他编辑器中使用插件时不迁移） |
 | 自动运行与危险命令设置 | 不会迁移。原来的自动运行开关、自定义命令黑名单、安全类别设置不再生效，由安全沙箱与安全策略取代。配过黑名单的，请在安全策略中重新添加，例如 Bash(rm:\*) |
 
+## 新增 agent\-harness 进程：企业防火墙 / 进程白名单需要放行
+
+5\.0 起，对话的模型请求不再由 IDE 主进程（或扩展宿主）发出，而是交给新增的独立进程 **agent\-harness**（Windows 上为 `agent-harness.exe`，macOS / Linux 上为 `agent-harness`）。该进程会访问互联网，和 IDE 主进程共用同一份网络代理与证书配置。
+
+如果企业启用了**进程白名单**或**上网白名单**，升级后需要同步放行，否则对话会提示网络连接失败（错误码 3002）。
+
+### 进程白名单：放行 agent\-harness
+
+| 放行对象 | 典型路径 | 说明 |
+| --- | --- | --- |
+| `CodeBuddy.exe` | `<安装目录>\\CodeBuddy.exe`（默认 `%LOCALAPPDATA%\\Programs\\CodeBuddy\\CodeBuddy.exe`，机器级安装为 `C:\\Program Files\\CodeBuddy\\CodeBuddy.exe`） | 主进程；渲染、GPU、扩展宿主、原生聊天进程都是同一个 exe 的 `--type=...` 子进程 |
+| `agent-harness.exe` | `<安装目录>\\resources\\app\\extensions\\genie\\harness\\node_modules\\@tencent-ai\\agent-harness-win32-x64\\bin\\agent-harness.exe` | **5\.0 新增的出网进程**，模型请求由它发出 |
+
+- 以插件形式（VSIX）安装到 VS Code 时，harness 位于 `%USERPROFILE%\\.vscode\\extensions\\<扩展目录>\\harness\\node_modules\\@tencent-ai\\agent-harness-win32-x64\\bin\\agent-harness.exe`，同样需要放行。
+- 不要按进程名 `node.exe` 放行：范围过宽，而且 5\.0 的模型请求并不在 `node.exe` 上；`node.exe` 只出现在 MCP server / 用户脚本中。
+- 终端安全软件如果只能按程序名匹配，至少同时加 `CodeBuddy.exe` 与 `agent-harness.exe`；能按路径匹配就按路径，避免被同名程序借用。
+- macOS / Linux 上进程名为 `agent-harness`，位于安装目录内的 `@tencent-ai/agent-harness-darwin-arm64`（或对应平台）的 `bin/` 目录下。
+
+### 上网白名单：放行访问域名
+
+agent\-harness 访问的域名与 IDE 主进程相同，清单以官网「防火墙配置」页为准，升级时请按该页核对：
+
+- 国内站：[防火墙配置](/docs/plugin/操作指南/防火墙配置)
+
+主域名：
+
+| 站点 | 域名 | 用途 |
+| --- | --- | --- |
+| 国内站 | `copilot.tencent.com`、`api.copilot.tencent.com` | 模型请求、账号、OpenAPI |
+| 国际站 | `www.codebuddy.ai` | 模型请求、账号 |
+
+使用企业版 / 专属企业域名（如 `<enterpriseId>.copilot.tencent.com`、`<enterpriseId>.copilot.qq.com`）、iOA 或「腾讯统一身份」登录时，还要一并放行对应域名，详见上述防火墙配置页。
+
+> 只放行 CodeBuddy 主程序、未放行 agent\-harness 的典型表现：内置终端可以访问上述域名，但对话提示「网络连接失败 / 3002」。可在任务管理器中搜索 `agent-harness.exe` 确认其完整路径后按路径放行。
+
 ## 工具名称变化：影响自定义 Agent 与 Hook
 
 5\.0 统一采用 CodeBuddy Code 的工具名称。
