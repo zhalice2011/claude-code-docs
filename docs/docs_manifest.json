@@ -364,13 +364,6 @@
       "last_updated": "2026-12-11T22:39:51.600793",
       "source": "claude-code"
     },
-    "champion-kit.md": {
-      "original_url": "https://code.claude.com/docs/en/champion-kit",
-      "original_md_url": "https://code.claude.com/docs/en/champion-kit.md",
-      "hash": "808f2a172e5149968cb3a4ed63f4616019317e8e3c68542308d3e77effa85798",
-      "last_updated": "2026-12-16T05:24:10.016498",
-      "source": "claude-code"
-    },
     "changelog.md": {
       "original_url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
       "original_raw_url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
@@ -647,8 +640,8 @@
     "desktop-ios-simulator.md": {
       "original_url": "https://code.claude.com/docs/en/desktop-ios-simulator",
       "original_md_url": "https://code.claude.com/docs/en/desktop-ios-simulator.md",
-      "hash": "7305dc829219b6aee353efdc8c5614f260757be9badc62e14dd6434a98a715b7",
-      "last_updated": "2026-12-17T19:28:52.360114",
+      "hash": "4f0988dc43169c75dadbfa99b2031a6f8cedcdae5a6281ad43bac06d50351d7b",
+      "last_updated": "2026-12-18T08:59:43.404771",
       "source": "claude-code"
     },
     "desktop-linux.md": {
@@ -703,8 +696,8 @@
     "devcontainer.md": {
       "original_url": "https://code.claude.com/docs/en/devcontainer",
       "original_md_url": "https://code.claude.com/docs/en/devcontainer.md",
-      "hash": "3d9bec507ca981aa0e3ad6935ead950f75213e47b253f934828ce376d51d2a73",
-      "last_updated": "2026-12-11T04:59:37.929315",
+      "hash": "a62e8faf01782fec4673c4865101b5e645b7434cc5abed9b3cf0b5484ae9e8bb",
+      "last_updated": "2026-12-18T08:59:47.662074",
       "source": "claude-code"
     },
     "env-vars.md": {
@@ -920,8 +913,8 @@
     "managed-settings.md": {
       "original_url": "https://code.claude.com/docs/en/managed-settings",
       "original_md_url": "https://code.claude.com/docs/en/managed-settings.md",
-      "hash": "2bf973c65dd0da7695bf589a4c90435497fe8cfadb21eb4b5dd6065b4cc45c05",
-      "last_updated": "2026-12-16T23:39:40.527854",
+      "hash": "9b54d05e6d3e1678271edb842dd93817f008341e2a3d7a9c2811d49056b9e27e",
+      "last_updated": "2026-12-18T09:00:04.382250",
       "source": "claude-code"
     },
     "mcp.md": {
@@ -1004,8 +997,8 @@
     "permissions.md": {
       "original_url": "https://code.claude.com/docs/en/permissions",
       "original_md_url": "https://code.claude.com/docs/en/permissions.md",
-      "hash": "e8f4022c4ae71011a6e15ea8bb30156027946d7153f2478e57bc8d58fe15a4b6",
-      "last_updated": "2026-12-17T03:55:33.027021",
+      "hash": "735eca59c660ffb0c1016d25a8645ec98585dc45d3eb0071a9829fd8987395be",
+      "last_updated": "2026-12-18T09:00:10.865529",
       "source": "claude-code"
     },
     "platforms.md": {
@@ -1417,8 +1410,8 @@
     "server-managed-settings.md": {
       "original_url": "https://code.claude.com/docs/en/server-managed-settings",
       "original_md_url": "https://code.claude.com/docs/en/server-managed-settings.md",
-      "hash": "2473dc372bcd519a9f4231993bf287733b7c0c5f4b2a96474523325402a2a2c0",
-      "last_updated": "2026-12-16T16:30:45.025962",
+      "hash": "653a9177ad5387e8d5fc18efcbc40ba755f51872b3197581e326ec8010184f58",
+      "last_updated": "2026-12-18T09:00:42.538268",
       "source": "claude-code"
     },
     "sessions.md": {
@@ -1606,17 +1599,17 @@
   },
   "fetch_metadata": {
     "source_name": "claude-code",
-    "last_fetch_completed": "2026-12-18T00:03:25.067633",
+    "last_fetch_completed": "2026-12-18T09:00:56.650541",
     "sitemap_url": "https://code.claude.com/docs/sitemap.xml",
     "base_url": "https://code.claude.com",
-    "pages_discovered": 229,
-    "pages_fetched_successfully": 230,
+    "pages_discovered": 228,
+    "pages_fetched_successfully": 229,
     "pages_failed": 0,
     "failed_pages": [],
-    "total_files": 229,
+    "total_files": 228,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-18T00:03:25.067657",
+  "last_updated": "2026-12-18T09:00:56.650557",
   "base_url": "https://raw.githubusercontent.com/zhalice2011/claude-code-docs/main/docs/",
   "github_repository": "zhalice2011/claude-code-docs",
   "github_ref": "main",
