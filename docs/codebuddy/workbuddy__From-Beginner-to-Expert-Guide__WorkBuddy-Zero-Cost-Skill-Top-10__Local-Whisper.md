@@ -26,7 +26,7 @@
 
 ## 五、效果示意
 
-![本地语音转写效果示意](https://download.codebuddy.cn/web/docs/7b8ff0954be399519fd09556959447d859f24623/docs/static/image-3.B6NgWeqk.png)
+![本地语音转写效果示意](https://download.codebuddy.cn/web/docs/689161971f0abca011b802aef0e192e2a412468e/docs/static/image-3.B6NgWeqk.png)
 
 ## 六、使用建议
 

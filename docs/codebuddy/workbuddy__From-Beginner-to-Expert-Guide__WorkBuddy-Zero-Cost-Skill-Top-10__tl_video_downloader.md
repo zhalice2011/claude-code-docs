@@ -26,7 +26,7 @@
 
 ## 五、效果示意
 
-![视频下载效果示意](https://download.codebuddy.cn/web/docs/7b8ff0954be399519fd09556959447d859f24623/docs/static/image-4.QXD5M9lS.png)
+![视频下载效果示意](https://download.codebuddy.cn/web/docs/689161971f0abca011b802aef0e192e2a412468e/docs/static/image-4.QXD5M9lS.png)
 
 ## 六、使用建议
 

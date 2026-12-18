@@ -920,8 +920,8 @@
     "mcp.md": {
       "original_url": "https://code.claude.com/docs/en/mcp",
       "original_md_url": "https://code.claude.com/docs/en/mcp.md",
-      "hash": "b6d0c3a1f541d7aeb473b3507a6a7a427e72d80804d8640feaa5ce0c9c7cc0a7",
-      "last_updated": "2026-12-17T12:05:38.218806",
+      "hash": "ed2a43d27102d126c6b6ee14027612e2b85f93d53b9a8aacd1bfbea59f9a82f4",
+      "last_updated": "2026-12-18T15:38:28.795367",
       "source": "claude-code"
     },
     "mcp-quickstart.md": {
@@ -1438,8 +1438,8 @@
     "settings-reference.md": {
       "original_url": "https://code.claude.com/docs/en/settings-reference",
       "original_md_url": "https://code.claude.com/docs/en/settings-reference.md",
-      "hash": "947aabb5e855844c76011d90b692fcdbb7c37a4942ef6725624118f95cf570f1",
-      "last_updated": "2026-12-18T00:03:12.994804",
+      "hash": "56986b019a0a4b8866fa7a733606b4da264629c62d8a34253ef565f6b4ab076c",
+      "last_updated": "2026-12-18T15:39:09.061409",
       "source": "claude-code"
     },
     "setup.md": {
@@ -1473,8 +1473,8 @@
     "skills.md": {
       "original_url": "https://code.claude.com/docs/en/skills",
       "original_md_url": "https://code.claude.com/docs/en/skills.md",
-      "hash": "8ca034d7d3dcebb506643433eb4eaaafaa716bceb0d577a9da32ba22eedde942",
-      "last_updated": "2026-12-16T23:40:26.136067",
+      "hash": "7af61d2cbe42bc42b314426ddf04cb15d352b84cf4274bcb536673d3173e642c",
+      "last_updated": "2026-12-18T15:39:11.776076",
       "source": "claude-code"
     },
     "statusline.md": {
@@ -1599,7 +1599,7 @@
   },
   "fetch_metadata": {
     "source_name": "claude-code",
-    "last_fetch_completed": "2026-12-18T09:00:56.650541",
+    "last_fetch_completed": "2026-12-18T15:39:21.062595",
     "sitemap_url": "https://code.claude.com/docs/sitemap.xml",
     "base_url": "https://code.claude.com",
     "pages_discovered": 228,
@@ -1609,7 +1609,7 @@
     "total_files": 228,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-18T09:00:56.650557",
+  "last_updated": "2026-12-18T15:39:21.062620",
   "base_url": "https://raw.githubusercontent.com/zhalice2011/claude-code-docs/main/docs/",
   "github_repository": "zhalice2011/claude-code-docs",
   "github_ref": "main",
