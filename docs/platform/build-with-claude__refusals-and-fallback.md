@@ -217,7 +217,7 @@ The following table lists the named categories. When a refusal doesn’t map to 
 | `"cyber"` | The request could enable cyber harm, such as malware or exploit development. Benign cybersecurity work can also trigger this category. | No |
 | `"cryptanalysis"` | The request could help with research aimed at breaking widely used cryptography deployed in real-world systems, including legacy or deprecated schemes. This category also covers research aimed at solving the math problems that this cryptography relies on. Benign math and cybersecurity work can also trigger this category. The [Cyber Verification Program](https://support.claude.com/en/articles/14604842) doesn’t lift these refusals.<br /><br />This category applies to Claude Fable 5.2, Claude Mythos 5.2, and Claude Opus 5.5. | No |
 | `"bio"` | The request could enable biological harm, such as dangerous lab methods. Beneficial life sciences work can also trigger this category. | Yes |
-| `"frontier_llm"` | The request could help with the development of competing AI models, which is restricted under [Anthropic’s commercial terms](https://www.anthropic.com/legal/commercial-terms). Benign machine learning work can also trigger this category. | Yes |
+| `"frontier_llm"` | The request might involve work that could speed up frontier AI development. Adjacent AI research work can also trigger this category. | Yes |
 | `"reasoning_extraction"` | The request asks the model to reproduce its internal reasoning in the response text. To get reasoning in a structured form instead, use [adaptive thinking](https://platform.claude.com/docs/en/build-with-claude/thinking). See [Keep reasoning in thinking blocks](https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback#keep-reasoning-in-thinking-blocks). | Yes |
 | `"general_harms"` | The request falls under a usage-policy area outside the other named categories. Benign work can also trigger this category. | No |
 
@@ -814,9 +814,16 @@ On a streaming request, the retry occurs on the same stream, and nothing you hav
 
 On a non-streaming request, a mid-output decline behaves differently: the response omits the declined model’s partial output, and the fallback model answers without that output as context. The result looks like a decline before any output, with the `fallback` block first. The declined attempt and its output tokens still appear in `usage.iterations`.
 
-<Note>
-  **Declines during tool use:** completed tool work does not block fallback. When a decline fires after server tools (for example, web search or code execution) have finished executing within a request, the fallback attempt proceeds: the completed tool results carry over, and the fallback model can keep invoking server tools. The one case that does not retry is a streaming decline that fires while a tool-use block of any type (a client tool, a server tool, or an MCP tool call) is still open on the stream: that refusal is returned directly, and if the `fallback-credit-2026-07-01` header is set it still carries a credit token redeemable by continuing the partial response. Non-streaming requests are unaffected; the API clears the partial work and retries before responding.
-</Note>
+### Declines during tool use
+
+You receive the refusal, with no further fallback attempt, in these cases:
+
+* The model calls a server tool (for example, web search or code execution) or an MCP tool and declines after the tool runs in the same request. This applies with or without streaming.
+* On a stream, the model declines while a client, server, or MCP tool-use block is still open.
+
+The refusal usually carries a [fallback credit](https://platform.claude.com/docs/en/build-with-claude/fallback-credit) token for a retry that you send yourself.
+
+Tool calls from earlier requests don’t block fallback. In other cases, a non-streaming request falls back even when the decline cuts off a tool call. The API clears the partial work and retries before responding.
 
 ### Billing and rate limits
 
