@@ -26,9 +26,9 @@
 
 ## 五、效果示意
 
-![前端设计效果示意](https://download.codebuddy.cn/web/docs/813cae63cedbc3d079b1a97810cce6891502af5d/docs/static/image-12.CFhnZ18k.png)
+![前端设计效果示意](https://download.codebuddy.cn/web/docs/689161971f0abca011b802aef0e192e2a412468e/docs/static/image-12.CFhnZ18k.png)
 
-![前端设计效果示意](https://download.codebuddy.cn/web/docs/813cae63cedbc3d079b1a97810cce6891502af5d/docs/static/image-13.Chze5PQR.png)
+![前端设计效果示意](https://download.codebuddy.cn/web/docs/689161971f0abca011b802aef0e192e2a412468e/docs/static/image-13.Chze5PQR.png)
 
 ## 六、使用建议
 
