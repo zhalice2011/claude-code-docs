@@ -24,9 +24,9 @@
 
 以下示意展示了在安装 `web-search` 时生成的审计结果。
 
-![技能扫描效果示意](https://download.codebuddy.cn/web/docs/813cae63cedbc3d079b1a97810cce6891502af5d/docs/static/image-8.BYo6CS9e.png)
+![技能扫描效果示意](https://download.codebuddy.cn/web/docs/bd2a35e3186dc19b4d37e93bec05636d2132400f/docs/static/image-8.BYo6CS9e.png)
 
-![技能扫描结果示意](https://download.codebuddy.cn/web/docs/813cae63cedbc3d079b1a97810cce6891502af5d/docs/static/image-9.Dv9VDQJT.png)
+![技能扫描结果示意](https://download.codebuddy.cn/web/docs/bd2a35e3186dc19b4d37e93bec05636d2132400f/docs/static/image-9.Dv9VDQJT.png)
 
 ## 五、使用建议
 

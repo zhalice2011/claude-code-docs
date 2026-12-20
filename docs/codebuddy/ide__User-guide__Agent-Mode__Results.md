@@ -17,7 +17,7 @@
 
 当任务生成文件、表格、文档或其他可交付内容时，您可以在**产物**中统一查看。
 
-![图片说明](https://download.codebuddy.cn/web/docs/689161971f0abca011b802aef0e192e2a412468e/docs/static/results-5.BMs3pGIc.png)
+![图片说明](https://download.codebuddy.cn/web/docs/bd2a35e3186dc19b4d37e93bec05636d2132400f/docs/static/results-5.BMs3pGIc.png)
 
 产物区通常包含两部分：
 
@@ -40,13 +40,13 @@
 - 数据是否完整
 - 排版和格式是否符合预期
 
-![图片说明](https://download.codebuddy.cn/web/docs/689161971f0abca011b802aef0e192e2a412468e/docs/static/results-1.CzKmIbvd.png)
+![图片说明](https://download.codebuddy.cn/web/docs/bd2a35e3186dc19b4d37e93bec05636d2132400f/docs/static/results-1.CzKmIbvd.png)
 
 ### 文档预览
 
 如果任务生成的是文档文件，您也可以直接在结果区中查看内容。这样在交付前，可以先快速检查版式、标题和正文内容是否符合预期。
 
-![图片说明](https://download.codebuddy.cn/web/docs/689161971f0abca011b802aef0e192e2a412468e/docs/static/results-6.CxSCmF_-.png)
+![图片说明](https://download.codebuddy.cn/web/docs/bd2a35e3186dc19b4d37e93bec05636d2132400f/docs/static/results-6.CxSCmF_-.png)
 
 ## 网页预览
 
@@ -60,13 +60,13 @@
 
 这适合用于确认页面结构、样式和交互结果是否符合预期。
 
-![图片说明](https://download.codebuddy.cn/web/docs/689161971f0abca011b802aef0e192e2a412468e/docs/static/results-7.BDN4zVrD.png)
+![图片说明](https://download.codebuddy.cn/web/docs/bd2a35e3186dc19b4d37e93bec05636d2132400f/docs/static/results-7.BDN4zVrD.png)
 
 ## 全部文件
 
 **文件**用于查看当前工作空间中的文件内容，适合在不离开任务的情况下直接浏览代码或产出文件。
 
-![图片说明](https://download.codebuddy.cn/web/docs/689161971f0abca011b802aef0e192e2a412468e/docs/static/results-3.z_Ujui-s.png)
+![图片说明](https://download.codebuddy.cn/web/docs/bd2a35e3186dc19b4d37e93bec05636d2132400f/docs/static/results-3.z_Ujui-s.png)
 
 这一视图通常包含：
 
@@ -92,4 +92,4 @@
 
 如果任务涉及代码开发、脚本生成或配置调整，建议优先在这里确认改动是否符合预期。
 
-![图片说明](https://download.codebuddy.cn/web/docs/689161971f0abca011b802aef0e192e2a412468e/docs/static/results-2.V6VwRQC8.png)
+![图片说明](https://download.codebuddy.cn/web/docs/bd2a35e3186dc19b4d37e93bec05636d2132400f/docs/static/results-2.V6VwRQC8.png)
