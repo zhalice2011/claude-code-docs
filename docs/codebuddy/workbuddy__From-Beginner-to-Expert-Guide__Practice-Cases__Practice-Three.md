@@ -10,7 +10,7 @@
 
 当你已经拥有 `Excel`、`CSV` 等数据文件时，可直接将文件拖入对话，或明确告诉 `WorkBuddy` 文件所在路径。
 
-![](https://download.codebuddy.cn/web/docs/813cae63cedbc3d079b1a97810cce6891502af5d/docs/static/image-3.0L6YKmy5.png)### 2）描述分析需求
+![](https://download.codebuddy.cn/web/docs/689161971f0abca011b802aef0e192e2a412468e/docs/static/image-3.0L6YKmy5.png)### 2）描述分析需求
 
 建议一次说明以下信息：
 
@@ -27,7 +27,7 @@
 
 `WorkBuddy` 会根据你的要求读取数据、完成统计并生成图表。
 
-![](https://download.codebuddy.cn/web/docs/813cae63cedbc3d079b1a97810cce6891502af5d/docs/static/image-4.XNjLoI4M.png)![](https://download.codebuddy.cn/web/docs/813cae63cedbc3d079b1a97810cce6891502af5d/docs/static/image-5.CQWn-zB2.png)## 三、搜集数据并生成可视化报告
+![](https://download.codebuddy.cn/web/docs/689161971f0abca011b802aef0e192e2a412468e/docs/static/image-4.XNjLoI4M.png)![](https://download.codebuddy.cn/web/docs/689161971f0abca011b802aef0e192e2a412468e/docs/static/image-5.CQWn-zB2.png)## 三、搜集数据并生成可视化报告
 
 ### 1）描述数据需求
 
