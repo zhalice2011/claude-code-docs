@@ -23,19 +23,19 @@
 
 输入机器人名称、头像、应用简介等基本信息。
 
-![填写基本信息](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/wecom_create_bot_1.D5tSjnJQ.png)
+![填写基本信息](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/wecom_create_bot_1.D5tSjnJQ.png)
 
 ### 1\.3 切换到 API 模式
 
 在页面底部点击「API 模式创建」。
 
-![切换 API 模式](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/wecom_create_bot_2.D6BjqJJ6.png)
+![切换 API 模式](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/wecom_create_bot_2.D6BjqJJ6.png)
 
 ### 1\.4 选择长连接方式
 
 在 API 模式创建页面，找到「API 配置」区域，将连接方式选择为「使用长连接」。
 
-![API 模式创建页面](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/wecom_create_bot_3.DRlXQpTS.png)
+![API 模式创建页面](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/wecom_create_bot_3.DRlXQpTS.png)
 
 ### 1\.5 获取 Bot ID 和 Secret
 
@@ -44,7 +44,7 @@
 - **Bot ID**：机器人的唯一标识（示例：`aibVGv7I...`）
 - **Secret**：点击「获取」或「点击获取」获取访问密钥
 
-![API 配置 - 获取 Bot ID 和 Secret](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/wecom_create_bot_4.mRGxr9uD.png)
+![API 配置 - 获取 Bot ID 和 Secret](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/wecom_create_bot_4.mRGxr9uD.png)
 
 > ⚠️ **重要**：Secret 仅显示一次。如丢失可在机器人详情页重新生成。
 
@@ -78,6 +78,8 @@ export CODEBUDDY_WECOM_BOT_SECRET="<你的 Bot Secret>"
 | `CODEBUDDY_WECOM_BOT_WS_URL` | WebSocket 服务地址（私有化部署时使用） | `wss://openws.work.weixin.qq.com` |
 | `CODEBUDDY_WECOM_STREAMING_DEFAULT` | 全局默认流式开关（`1`/`0`，或 `true`/`false`） | 未设置 → 开（与逐机器人默认一致） |
 | `CODEBUDDY_WECOM_CARDS_DEFAULT` | 全局默认权限/建议卡片开关（`1`/`0`，或 `true`/`false`） | 未设置 → 开（与逐机器人默认一致） |
+| `CODEBUDDY_WECOM_INBOUND_HOOK` | 全局入站原文 Hook，支持 `http(s)://`、`command`、`module:`/`file://` 或 JSON（可用 `CODEBUDDY_WECOM_INBOUND_HOOK_<INSTANCE>` 覆盖） | 未设置 |
+| `CODEBUDDY_WECOM_INBOUND_HOOK_TIMEOUT_MS` | 入站原文 Hook 超时毫秒数（`100`\-`120000`） | `10000` |
 
 **优先级**：单个机器人在操作页里显式设置的流式/卡片开关 \> 上面两个全局默认 \> 内置默认（开）。多个机器人共享一套全局默认时，只需设置一次，无需逐个机器人配置。
 

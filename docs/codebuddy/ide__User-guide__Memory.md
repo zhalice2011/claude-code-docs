@@ -73,7 +73,7 @@ text
 ```
 AI 的默认策略是先查找已有条目，再决定创建或更新，但这并不保证没有重复。以工具的保存结果和「记忆」页的记录为准，不要把一次普通回答视为已经保存成功。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/memory-1.DlGSHVmi.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/memory-1.DlGSHVmi.png)
 
 ### 更新记忆
 
@@ -85,7 +85,7 @@ text
 ```
 AI 会定位并读取原条目后更新；当你纠正了相关记忆，或当前证据证明它过时且允许维护时，也可以修正已有记录，而不是再创建一条矛盾的记忆。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/memory-2.sGk2sx82.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/memory-2.sGk2sx82.png)
 
 TIP
 
@@ -99,7 +99,7 @@ text
 ```
 也可以在**WorkBuddy Code 设置** \> **记忆** 页删除单条或当前分区的全部记忆。删除只针对选定记录，不等于清除历史聊天或其他范围的记忆。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/memory-3.DwsQ90WA.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/memory-3.DwsQ90WA.png)
 
 新增、修改、删除和开关变化，会在下一次请求准备记忆上下文时同步。未变化的快照不会反复发送；恢复会话或压缩上下文后，可能重新提供最新记忆。已经发送过的消息内容不会因此被抹去。
 
@@ -107,7 +107,7 @@ text
 
 打开**WorkBuddy Code 设置** \> **记忆**页，这不是对话面板里的聊天设置。普通项目记忆和全局记忆默认开启。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/memory-4.D1sq6IXN.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/memory-4.D1sq6IXN.png)
 
 - **项目记忆开关**：控制是否使用项目记忆能力，是用户级设置（`codingcopilot.projectMemoryEnabled`），会影响所有项目；**不是只关闭当前项目**。保存的条目仍按项目隔离。
 - **全局记忆开关**：控制是否提供全局记忆及整理知识，也影响记忆整理能否运行。

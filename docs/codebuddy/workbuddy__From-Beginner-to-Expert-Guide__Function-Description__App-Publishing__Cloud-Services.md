@@ -6,7 +6,7 @@
 
 应用还可以按需支持用户登录和数据统计，无需自行搭建数据库、部署服务器或维护运行环境。
 
-![云服务概览](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/cloud-overview.BKsT43NE.png)
+![云服务概览](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/cloud-overview.BKsT43NE.png)
 
 不确定是否需要云服务，或需要查询数据、调整设置、排查问题时，可以直接告诉 WorkBuddy。WorkBuddy 会根据当前能力协助处理，并在需要你确认或操作时说明下一步。
 
@@ -16,25 +16,25 @@
 
 数据库用于保存报名、预约、订单和打卡等业务记录。需要核对、补录或导出时，可以在**数据**页找到对应的数据表。
 
-![数据库数据页](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/cloud-database-data.BWgScMsK.png)
+![数据库数据页](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/cloud-database-data.BWgScMsK.png)
 
 **函数**用于了解应用如何处理数据。
 
-![数据库函数页](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/cloud-database-function.DQI7mEeI.png)
+![数据库函数页](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/cloud-database-function.DQI7mEeI.png)
 
 **权限**用于了解不同用户可以访问哪些内容。
 
-![数据库权限页](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/cloud-database-permission.yK0NJSne.png)
+![数据库权限页](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/cloud-database-permission.yK0NJSne.png)
 
 ### 身份认证
 
 身份认证用于管理应用支持的登录方式，包括 WorkBuddy 统一登录、邮箱登录、手机验证码登录和微信登录。
 
-![身份认证页面查看登录方式开启状态](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/cloud-auth-status.DyZOSqxR.png)
+![身份认证页面查看登录方式开启状态](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/cloud-auth-status.DyZOSqxR.png)
 
 其中，邮箱登录支持使用平台托管发信服务，也可以配置自定义发信服务和邮件模板。
 
-![配置登录方式](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/cloud-auth-config.CmVabOhP.png)
+![配置登录方式](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/cloud-auth-config.CmVabOhP.png)
 
 启用 WorkBuddy 统一登录后，用户在应用内登录时会跳转到 WorkBuddy 托管的统一登录页通过支持的认证方式完成登录。首次登录的用户会自动成为该应用的注册用户，并计入数据统计。
 
@@ -46,13 +46,13 @@
 
 文件存储让应用能够保存用户上传的图片和文档，适合作品征集、资料提交和报修等场景。在页面可以新建文件夹，上传单个不超过 20 MB 的文件，用于预置共享资料和分类整理内容。
 
-![文件存储管理页](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/cloud-storage.SK84rwDx.png)
+![文件存储管理页](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/cloud-storage.SK84rwDx.png)
 
 ### 数据统计
 
 数据统计用于了解应用的用户增长和注册情况。你可以查看总用户数、新增用户数、注册趋势和用户列表。
 
-![数据统计页面](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/cloud-stats.h2HXcXa7.png)
+![数据统计页面](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/cloud-stats.h2HXcXa7.png)
 
 ## 云服务额度与用量
 
@@ -83,18 +83,18 @@
 
 进入**套餐与积分** \> **资源点明细**可以查看账号资源点的使用情况：
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/cloud-services-4.CulbKnYX.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/cloud-services-4.CulbKnYX.png)
 
 - **资源点概览**：展示套餐赠送资源点的已用量、总量、占用比例和下次刷新时间；如果你购买过资源点，还会展示有效期内已购买的资源点用量、使用占比和最近到期时间，点击**查看详情**可查看每笔购买记录的到期时间和用量。
 - **消耗明细**：展示本周期内各应用的消耗情况，按消耗数量倒序，桌面端最多展示消耗最多的 5 个应用。
 
 也可以点击**查看更多**至 Web 端查看全部消耗明细。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/cloud-services-11.BgzzeGKr.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/cloud-services-11.BgzzeGKr.png)
 
 在对话中打开应用预览、进入云服务面板，也可以查看该应用自身的资源消耗详情。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/cloud-services-8.PSnz8q1T.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/cloud-services-8.PSnz8q1T.png)
 
 - **数据更新**：用量数据不是实时更新，绝大多数操作约 1–3 小时后可见，文件存储类按天统计的指标可能次日更新。
 - **下次刷新时间**：表示距离下一次资源点刷新的时间。刷新时已用量清零、重新开始计算，未使用的额度不会累积至下一周期。
@@ -128,23 +128,23 @@
 
 在**套餐与积分** \> **资源点明细**中，点击**购买资源点**。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/cloud-services-7.D5gEureB.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/cloud-services-7.D5gEureB.png)
 
 会话中的用量提示也可以点击**购买资源点**进入。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/cloud-services-5.iJ5wsyZY.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/cloud-services-5.iJ5wsyZY.png)
 
 在购买云服务资源点页面，勾选《资源点购买协议》后展示支付二维码。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/cloud-services-6.AdjxED2-.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/cloud-services-6.AdjxED2-.png)
 
 微信扫码支付后购买成功。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/cloud-services-10.BhiNfeaT.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/cloud-services-10.BhiNfeaT.png)
 
 前往**套餐与积分** \> **资源点明细** \> **购买资源点**页面查看购买的资源点。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/cloud-services-9.C25HLx66.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/cloud-services-9.C25HLx66.png)
 
 - **移动端**：APP 和小程序本期仅支持查看资源点用量，暂不支持购买。购买请使用官网或桌面客户端。
 - **消耗顺序**：同时存在多笔资源点时，优先抵扣到期时间近的；到期时间相同时，先抵扣套餐赠送资源点，再抵扣购买的资源点。
@@ -160,7 +160,7 @@
 
 当账号资源点总额度耗尽，账号内**所有开启云服务的应用会同时暂停访问**。暂停期间不消耗资源点，相关数据进入数据保留期，暂时保留，但无法访问或导出。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/cloud-services-3.DzHdNZjh.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/cloud-services-3.DzHdNZjh.png)
 
 你可以通过以下方式恢复云服务：
 
@@ -187,7 +187,7 @@
 
 收到提醒后，你可以根据提示选择升级套餐、购买资源点、管理应用或查看用量。
 
-![会话页提示条](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/cloud-services-1.Bfe-BcPP.png)
+![会话页提示条](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/cloud-services-1.Bfe-BcPP.png)
 
 ## 开启云服务
 
@@ -215,11 +215,11 @@
 
 - 在对话中打开应用预览，点击应用标题旁的**云服务**。
 
-![应用预览标题旁的云服务入口](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/webapp-cloud-entry.BYkfGfvj.png)
+![应用预览标题旁的云服务入口](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/webapp-cloud-entry.BYkfGfvj.png)
 
 - 进入**设置** \> **数据管理** \> **应用**，点击已开启应用的云服务图标。
 
-![数据管理的应用列表中点击云服务图标](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/cloud-manage-list.CgeYY4Ib.png)
+![数据管理的应用列表中点击云服务图标](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/cloud-manage-list.CgeYY4Ib.png)
 
 账号资源点的整体用量请在「套餐与积分 \> 资源点明细」查看。
 
@@ -303,11 +303,11 @@
 
 - **导出数据库**：进入**数据库** \> **数据**页面，切换到需要导出的数据表，点击**导出 CSV**。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/cloud-services-2.B1bXYlqX.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/cloud-services-2.B1bXYlqX.png)
 
 - **下载文件**：进入**文件存储**页面，选择需要的文件，点击**下载**。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/cloud-services-12.e1igY1ae.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/cloud-services-12.e1igY1ae.png)
 
 云服务暂停期间，数据仍会暂时保留，但目前无法访问或导出。建议在云服务正常运行时，及时备份重要数据。
 

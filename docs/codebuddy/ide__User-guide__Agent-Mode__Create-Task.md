@@ -4,7 +4,7 @@
 
 点击左侧的**新建任务**，进入任务页面。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/create-task-1.B5Gd33Or.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/create-task-1.B5Gd33Or.png)
 
 ## 描述任务内容
 
@@ -18,7 +18,7 @@
 
 - 点击输入框左下角的**选择工作空间**，选择当前任务要使用的目录。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/create-task-2.DYoWAVRa.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/create-task-2.DYoWAVRa.png)
 
 - 选择完成后，智能体会基于该目录读取、分析和修改代码。
 - 如果您经常在同一个项目中工作，可以优先选择当前已打开的项目目录，减少重复切换。
@@ -48,4 +48,4 @@
 3. 右侧上下文区会根据任务类型展示产物、全部文件、变更和预览等结果。
 4. 您可以继续补充消息，或同时创建其他任务并行推进。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/create-task-3.CcM_7ZiA.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/create-task-3.CcM_7ZiA.png)

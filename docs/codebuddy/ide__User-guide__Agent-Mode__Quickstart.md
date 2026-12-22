@@ -39,18 +39,18 @@ WorkBuddy Code 工作台是面向智能体开发场景设计。您可以直接�
 
 1. 打开 WorkBuddy Code IDE，通过右上角的**工作台**入口进入智能体模式。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/quickstart-2.DZUk_l0Z.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/quickstart-2.DZUk_l0Z.png)
 
 2. 也可以在 IDE 首页点击右侧工作台下方的**开始工作**按钮进入智能体模式。
 3. 如果您尚未登录，系统会显示登录引导页面。点击登录按钮完成登录。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/quickstart-3.CaTp2mFK.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/quickstart-3.CaTp2mFK.png)
 
 ## 发起您的第一个任务
 
 1. 进入工作台界面后，您将看到新建任务页面，包含欢迎语、输入框和任务入口。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/quickstart-4.CU_NXrri.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/quickstart-4.CU_NXrri.png)
 
 2. 在输入框中输入您的需求描述，例如："帮我在当前项目中添加一个用户登录功能"。
 3. 点击发送按钮或按回车键，智能体即开始执行任务。

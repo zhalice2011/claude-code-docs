@@ -22,17 +22,17 @@ text
 
 **修改代码不等于已经打开预览。** 需要服务正常运行、地址正确，并完成打开预览的操作。计划模式即使能选择 `/preview` 技能，也不能启动服务或调用该预览工具；仅回答模式不提供该技能与工具。两种模式下仍可手动打开网页。小程序工程使用专门的编译预览卡片，见 [小程序预览](./MiniProgram)。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/preview-1.BALqn1_k.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/preview-1.BALqn1_k.png)
 
 ### 手动打开
 
 1. 点击 IDE 右上角的浏览器图标，或按 `Option+Cmd+/`（macOS）／`Ctrl+Alt+/`（Windows、Linux）。已有浏览器标签时，会先显示标签选择列表，可以切换已有页面或新建标签。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/preview-2.UfzXcRMh.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/preview-2.UfzXcRMh.png)
 
 2. 在地址栏输入网址并按 `Enter`。本地服务可输入 `http://localhost:5173`，请换成实际地址和端口。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/preview-3.DA2A3DJy.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/preview-3.DA2A3DJy.png)
 
 3. 输入地址时，下拉候选来自**浏览历史**，不是自动检测正在运行的服务；地址栏也不是搜索引擎，普通关键词不能直接搜索。
 
@@ -42,7 +42,7 @@ text
 
 页面加载完成后，点击地址栏右端的「AI 视觉优化」图标，在页面上直接标注：
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/preview-4.DmZl1ubG.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/preview-4.DmZl1ubG.png)
 
 1. 单击选择元素；按住 `Shift` 点击可增减多选，拖动可框选区域。
 2. 在元素旁弹出的标注框中描述问题，可补充参考图，例如：
@@ -64,27 +64,27 @@ text
 
 打开标注框中的「批量编辑」后，`Enter` 变为**加入堆栈**，不会立即发送，可以继续标注其他位置。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/preview-5.DizrXZoC.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/preview-5.DizrXZoC.png)
 
 确认后，点击「发送」统一修改，每次最多保留 20 条。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/preview-6.CttGPjkh.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/preview-6.CttGPjkh.png)
 
 发送失败时检查标注是否仍在堆栈或输入框中，不要误以为已经交给 AI。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/preview-7.BmFLRLlj.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/preview-7.BmFLRLlj.png)
 
 ## 查看控制台，把错误交给 AI
 
 在地址栏点击「显示控制台」（英文界面为 **Show Console**），或在浏览器中按 `F12`，可打开\*\* DevTools 面板\*\*。页面尚未就绪时，请等待加载完成后重试；关闭面板不会关闭网页。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/preview-8.DgLXin3q.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/preview-8.DgLXin3q.png)
 
 本地 `localhost`／`127.0.0.1` 的 HTTP(S) 页面收集到错误后，会显示「发送错误」及错误数量；远程站点不提供这一按钮，加载失败页也不会叠加显示。
 
 点击按钮只把错误作为 **Web Error 上下文加入聊天输入框**，不是立即发送或自动修复。补充问题说明并发送消息后，AI 才会结合错误排查；服务启动失败等终端错误，需要另行提供。
 
-![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/preview-9.D3s1F4cM.png)
+![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/preview-9.D3s1F4cM.png)
 
 ## 让 AI 检查页面（@Browser）
 
