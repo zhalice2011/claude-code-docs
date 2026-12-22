@@ -4,7 +4,7 @@
 
 记忆是 AI 可以跨对话参考的长期上下文：你的偏好、项目中已经确认的决策，以及不容易从代码中重新获得的重要经验。它能减少重复说明，但不是完整聊天记录的备份。
 
-**先区分「记住什么」与「始终怎么做」**：个人偏好、已确认的项目经验适合保存为记忆；团队需要共享的编码规范、构建命令和工作流程，应写入 [规则或 `CODEBUDDY.md`](./Rules)，随仓库维护。本文的「项目记忆」不是仓库里的项目说明文件。
+**先区分「记住什么」与「始终怎么做」**：个人偏好、已确认的项目经验适合保存为记忆；团队需要共享的编码规范、构建命令和工作流程，应写入 [规则](./Rules)，随仓库维护。本文的「项目记忆」不是仓库里的项目说明文件。
 
 ## 项目记忆与全局记忆
 
@@ -73,7 +73,7 @@ text
 ```
 AI 的默认策略是先查找已有条目，再决定创建或更新，但这并不保证没有重复。以工具的保存结果和「记忆」页的记录为准，不要把一次普通回答视为已经保存成功。
 
-![创建记忆](https://download.codebuddy.cn/web/docs/aace49afc2c80b06bccf1bc602055feeaffc4bd6/docs/static/demo.BjY4IQWl.png)
+![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/memory-1.DlGSHVmi.png)
 
 ### 更新记忆
 
@@ -85,7 +85,11 @@ text
 ```
 AI 会定位并读取原条目后更新；当你纠正了相关记忆，或当前证据证明它过时且允许维护时，也可以修正已有记录，而不是再创建一条矛盾的记忆。
 
-![更新记忆](https://download.codebuddy.cn/web/docs/aace49afc2c80b06bccf1bc602055feeaffc4bd6/docs/static/demo2.C0wOWSLo.png)
+![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/memory-2.sGk2sx82.png)
+
+TIP
+
+全局记忆里的“默认语言”只在当前消息语言不明确时才生效。
 
 ### 删除记忆
 
@@ -93,23 +97,23 @@ text
 ```
 删除全局记忆中的「默认用英文回答」这一条，其他记忆保留。
 ```
-也可以在「记忆」页删除单条或当前分区的全部记忆。删除只针对选定记录，不等于清除历史聊天或其他范围的记忆。
+也可以在**WorkBuddy Code 设置** \> **记忆** 页删除单条或当前分区的全部记忆。删除只针对选定记录，不等于清除历史聊天或其他范围的记忆。
 
-![删除记忆](https://download.codebuddy.cn/web/docs/aace49afc2c80b06bccf1bc602055feeaffc4bd6/docs/static/demo3.BEi-NnpD.png)
+![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/memory-3.DwsQ90WA.png)
 
 新增、修改、删除和开关变化，会在下一次请求准备记忆上下文时同步。未变化的快照不会反复发送；恢复会话或压缩上下文后，可能重新提供最新记忆。已经发送过的消息内容不会因此被抹去。
 
 ## 查看和管理记忆
 
-打开 **IDE 设置中心**，进入「记忆」页；这不是对话面板里的聊天设置。普通项目记忆和全局记忆默认开启。
+打开**WorkBuddy Code 设置** \> **记忆**页，这不是对话面板里的聊天设置。普通项目记忆和全局记忆默认开启。
+
+![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/memory-4.D1sq6IXN.png)
 
 - **项目记忆开关**：控制是否使用项目记忆能力，是用户级设置（`codingcopilot.projectMemoryEnabled`），会影响所有项目；**不是只关闭当前项目**。保存的条目仍按项目隔离。
 - **全局记忆开关**：控制是否提供全局记忆及整理知识，也影响记忆整理能否运行。
 - **已保存条目**：对应开关开启后，下方直接列出记录，可查看、删除单条或按分区清理。项目列表和清理操作只针对当前项目；每个分区都可以打开记忆文件夹。
 
 开关控制自动提供上下文与专用记忆工具，不等于删除磁盘文件，也不阻止普通文件工具在用户要求下读取这些文件。已有消息中的记忆内容不会因关开关而消失。
-
-![记忆管理](https://download.codebuddy.cn/web/docs/aace49afc2c80b06bccf1bc602055feeaffc4bd6/docs/static/memory.ECKdtBFO.png)
 
 ## 记忆整理（Dreaming）
 

@@ -4,28 +4,28 @@
 
 ## 打开历史记录
 
-在对话面板右上方点击 **历史** 按钮，展开历史列表：
+在对话面板右上方点击**历史**按钮，展开历史列表：
+
+![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/history-1.DoDQFyuW.png)
 
 - 选择任一对话即可切换过去，基于之前的上下文继续任务。
 - 面板宽度够时，历史列表作为侧边栏与对话并排，方便来回切换；面板变窄放不下时，列表会自动铺满整个面板，暂时让出对话区。
 - 列表与对话之间的分隔条可以拖动调宽，也可以一键占满整个面板浏览；调过的宽度和占满状态都会被记住。
 - 占满面板时，选中对话、新建对话或打开会话轨迹后列表会自动收起；并排时列表一直保留，不打断浏览。
 
-![历史列表](https://download.codebuddy.cn/web/docs/aace49afc2c80b06bccf1bc602055feeaffc4bd6/docs/static/history1.DpmYh1Dm.png)
-
 没有发送过任何消息的空对话不会出现在历史中。
 
 ## 搜索历史
 
-在历史列表顶部的搜索框中输入关键词，可以同时搜索**提问**与 **AI 回复**：
+在历史列表顶部的搜索框中输入关键词，可以同时搜索**提问**与**AI 回复**：
+
+![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/history-2.C_qnMoCv.png)
 
 - 结果按相关性排序，支持多个关键词，拼写有误时也能纠正。
 - 点击结果会跳转到对应对话中命中的那条消息。
 - 只发送过图片或附件的提问，也能在历史提问中找到。
 
-![搜索历史](https://download.codebuddy.cn/web/docs/aace49afc2c80b06bccf1bc602055feeaffc4bd6/docs/static/history2.jyt7JORo.png)
-
-> **智能历史搜索（实验功能）**：在设置「对话 → 实验功能」中开启后，搜索会先用模型改写检索词，再在本地检索；只发送搜索框里的这句话，消耗少量 token。
+> **智能历史搜索（实验功能）**：在设置「对话 \> 实验功能」中开启后，搜索会先用模型改写检索词，再在本地检索；只发送搜索框里的这句话，消耗少量 token。
 
 ### Agent 搜索
 
@@ -43,7 +43,7 @@
 
 在一个长对话中想快速回到之前的某个问题，点击消息区右下角的「提问历史」按钮，列表会列出本对话中的所有提问，点击即可跳转。按钮可以上下拖动调整位置。
 
-![提问历史](https://download.codebuddy.cn/web/docs/aace49afc2c80b06bccf1bc602055feeaffc4bd6/docs/static/history-questions.BnfZWxkX.png)
+![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/history-3.v-jD8rsM.png)
 
 浏览较早的内容时，当前正在阅读的回复所对应的提问会固定在消息区顶部，方便确认「这段回复在答哪个问题」。
 
@@ -53,9 +53,12 @@
 
 - **重命名**、**置顶**、**删除**（删除前会二次确认）。
 - **批量操作**：选择多个对话后批量导出或批量删除。
+
+![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/history-4.BqaQtmS7.png)
+
 - **在新窗格打开**：按住 `Alt`／`Option` 点击对话，会在右侧新窗格中打开，与当前对话并排查看。
 
-![管理历史对话](https://download.codebuddy.cn/web/docs/aace49afc2c80b06bccf1bc602055feeaffc4bd6/docs/static/history3.Btakz4yX.png)
+![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/history-5.Bn-XEjhn.png)
 
 ## 导入与导出
 

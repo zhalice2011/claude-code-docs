@@ -1,17 +1,21 @@
 # 联系我们
 
-使用WorkBuddy Code的过程中遇问题可以向 **[codebuddy@tencent.com](mailto:codebuddy@tencent.com)** 发送邮件咨询。
+使用 WorkBuddy Code 的过程中遇问题可以向 **[workbuddycode@tencent.com](mailto:workbuddycode@tencent.com)** 发送邮件咨询。
 
-如果您希望WorkBuddy Code提供更好的功能来满足您的需求，请在**WorkBuddy Code IDE**内反馈给团队。
+如果您希望 WorkBuddy Code 提供更好的功能来满足您的需求，请在**WorkBuddy Code IDE**内反馈给团队。
 
 ## 反馈入口
 
 在IDE内点击右上角的头像图标，选择**帮助与反馈**：
 
-![](https://download.codebuddy.cn/web/docs/aace49afc2c80b06bccf1bc602055feeaffc4bd6/docs/static/contact-1.kmLLvOJY.png)在**意见反馈**处描述您的需求，建议上传图片并勾选上传日志，以便团队更准确地理解您的需求和问题:
+![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/contact-1.BaKDAD1y.png)
 
-![](https://download.codebuddy.cn/web/docs/aace49afc2c80b06bccf1bc602055feeaffc4bd6/docs/static/contact-2.DeC4EwWt.png)## 售前咨询
+在**意见反馈**处描述您的需求，建议上传图片并勾选上传日志，以便团队更准确地理解您的需求和问题:
+
+![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/contact-2.CIiLY7rt.png)
+
+## 售前咨询
 
 当您需要购买咨询时可以扫描下方二维码，会有专属客户经理在线为您解答。
 
-![售前咨询二维码](https://download.codebuddy.cn/web/docs/aace49afc2c80b06bccf1bc602055feeaffc4bd6/docs/static/sales-qrcode.BNy2Grnu.png)
+![售前咨询二维码](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/sales-qrcode.BNy2Grnu.png)

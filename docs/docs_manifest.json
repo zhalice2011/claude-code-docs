@@ -367,8 +367,8 @@
     "changelog.md": {
       "original_url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
       "original_raw_url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
-      "hash": "5e4422055b9cd202e3f84ab9b83fcc729233d3b199cb74bab9a17aca8399201c",
-      "last_updated": "2026-12-21T20:37:24.758464",
+      "hash": "a464f08ec201937e728abf3664acc80b915bda0c77c9a353f6ecc35500827808",
+      "last_updated": "2026-12-22T09:43:33.611316",
       "source": "claude-code-repository"
     },
     "channels.md": {
@@ -1655,7 +1655,7 @@
   },
   "fetch_metadata": {
     "source_name": "claude-code",
-    "last_fetch_completed": "2026-12-22T02:30:40.801553",
+    "last_fetch_completed": "2026-12-22T09:43:33.611388",
     "sitemap_url": "https://code.claude.com/docs/sitemap.xml",
     "base_url": "https://code.claude.com",
     "pages_discovered": 236,
@@ -1665,7 +1665,7 @@
     "total_files": 236,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-22T02:30:40.801568",
+  "last_updated": "2026-12-22T09:43:33.611411",
   "base_url": "https://raw.githubusercontent.com/zhalice2011/claude-code-docs/main/docs/",
   "github_repository": "zhalice2011/claude-code-docs",
   "github_ref": "main",

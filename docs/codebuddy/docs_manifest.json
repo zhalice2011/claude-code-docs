@@ -164,8 +164,8 @@
     },
     "cli__mcp-apps.md": {
       "original_url": "https://www.codebuddy.cn/docs/cli/mcp-apps",
-      "hash": "60972d82228e04d4bd68ef928f54763734f6f1e2f6da261a66c42b7595a9ca3b",
-      "last_updated": "2026-12-21T20:51:51.471731",
+      "hash": "194dad56aae084f040bfab8997ebc2d1c759f0ad9be84a5d4d81b12f643a34f1",
+      "last_updated": "2026-12-22T09:58:38.220946",
       "source": "codebuddy"
     },
     "cli__mcp-first-run-status.md": {
@@ -392,8 +392,8 @@
     },
     "cli__wecom-bot-setup.md": {
       "original_url": "https://www.codebuddy.cn/docs/cli/wecom-bot-setup",
-      "hash": "1789b29467de5044c69112996e7fa582539f42476e6a49435752c2c0855bc054",
-      "last_updated": "2026-12-21T20:52:40.493011",
+      "hash": "bb8bef5137705d953501a05512d10de90a93a53cc34fe6ea3b13e8effd67ca69",
+      "last_updated": "2026-12-22T09:59:26.436852",
       "source": "codebuddy"
     },
     "cli__workflow-stdio-protocol.md": {
@@ -416,8 +416,8 @@
     },
     "ide__Account__billing.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/Account/billing",
-      "hash": "3af91e8a74a7944a2de31848181c0527ec7c4d6efda9900c484475a5f0e3e143",
-      "last_updated": "2026-12-21T20:52:59.166670",
+      "hash": "d37ecfabd4d19295f97e710cf08ff9c127d1c7f29f0aee31eeb9f04ac919d54b",
+      "last_updated": "2026-12-22T09:59:43.801459",
       "source": "codebuddy"
     },
     "ide__Account__credits.md": {
@@ -428,14 +428,14 @@
     },
     "ide__Account__invoice.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/Account/invoice",
-      "hash": "d94e46b1b4e5499297a1c1dd870d15ecb377a306292a131d15cf4aa1c4f68b09",
-      "last_updated": "2026-12-21T20:53:01.409484",
+      "hash": "e68407b3a555eccade81696ce6e26ec3578bb23724d92641b5cdf237a45f3382",
+      "last_updated": "2026-12-22T09:59:45.866127",
       "source": "codebuddy"
     },
     "ide__Account__plan.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/Account/plan",
-      "hash": "1222d92fdcc8c13020591ac4a8b966524931a8977d4c714367cab30fbfa706ae",
-      "last_updated": "2026-12-21T20:53:02.690456",
+      "hash": "95d23ab3a00ca1bcbe3b2f8977ddc1a45aeeb62c2094dfc8c8b04589b88d06e7",
+      "last_updated": "2026-12-22T09:59:47.433623",
       "source": "codebuddy"
     },
     "ide__Account__pricing.md": {
@@ -446,14 +446,14 @@
     },
     "ide__Account__usage.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/Account/usage",
-      "hash": "a76094815ed85e6ebe4a35b034fccf3a3bd79afa525603a89dfbae47e15e7117",
-      "last_updated": "2026-12-21T20:53:05.193275",
+      "hash": "f56b864805935627756e45529c1ba45ec7a5abb3754d0bb0e799a131a78bfbe7",
+      "last_updated": "2026-12-22T09:59:49.743136",
       "source": "codebuddy"
     },
     "ide__Best-practice__best-practice.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/Best-practice/best-practice",
-      "hash": "b3f7d77420ecbcd0f6813beee85d5f8738c39fc4b3c0cf5220647b9522531a30",
-      "last_updated": "2026-12-21T20:53:06.458380",
+      "hash": "318169aea5b074ce6b14fe25e569c42692d0631cbf0ff065b3a7492fa01564ab",
+      "last_updated": "2026-12-22T09:59:50.937525",
       "source": "codebuddy"
     },
     "ide__Features__Hooks.md": {
@@ -464,8 +464,8 @@
     },
     "ide__Features__Plan-Mode.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/Features/Plan-Mode",
-      "hash": "5e3d59d6a3b41cd2007bd6ada4cd88823da2d12000cef309b48c75282f4b4aa7",
-      "last_updated": "2026-12-21T20:53:09.035703",
+      "hash": "b30494e89923c2054e6acb51bb953b4b9c79cd64b3359827af0a527e67771226",
+      "last_updated": "2026-12-22T09:59:53.415028",
       "source": "codebuddy"
     },
     "ide__Features__Skills.md": {
@@ -476,14 +476,14 @@
     },
     "ide__Features__Subagents.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/Features/Subagents",
-      "hash": "69755d0ab167a3d053b3aaa7e78f3041b4b870b1c0e2a6e11e30dbdcb4961858",
-      "last_updated": "2026-12-21T20:53:11.542147",
+      "hash": "442cc3ca805ba3a4cfd01866af914334ba88d37385bd0e32c7828e4a52261900",
+      "last_updated": "2026-12-22T09:59:56.005541",
       "source": "codebuddy"
     },
     "ide__Features__Team.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/Features/Team",
-      "hash": "3c67cbf9445d2c85e51863dd97a2a3a56843124e17e76b2710cf9db9c05177e7",
-      "last_updated": "2026-12-21T20:53:12.777117",
+      "hash": "52323bd88db8f3b5b131580359a9b23803280c4792ccf846b93f1d144d832241",
+      "last_updated": "2026-12-22T09:59:57.093570",
       "source": "codebuddy"
     },
     "ide__Features__Team-Declaration.md": {
@@ -494,20 +494,20 @@
     },
     "ide__Features__models.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/Features/models",
-      "hash": "505942473cf31ece748549a198149bb194ffacee5c46fd3d4f793e281f671a6f",
-      "last_updated": "2026-12-21T20:53:15.280536",
+      "hash": "ce4e1f3d15cabc2d2e56ea5d785b949b3c6fdf97b13ad4cc94d3a7193b376980",
+      "last_updated": "2026-12-22T09:59:59.253197",
       "source": "codebuddy"
     },
     "ide__Getting-Started__Installation.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/Getting-Started/Installation",
-      "hash": "93dab1995b63612c9211bb4baae8fe7e57c94ebdea9f85c96d8b986e5a562342",
-      "last_updated": "2026-12-21T20:53:16.520089",
+      "hash": "32de8458392123303389ab8c53a7a69abb1d0c01a9cf522ac6175fd57503e94d",
+      "last_updated": "2026-12-22T10:00:00.289545",
       "source": "codebuddy"
     },
     "ide__Getting-Started__Quickstart.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/Getting-Started/Quickstart",
-      "hash": "2824db61a14d677b1e9d3b535ae62fdbe6e1240808a3322d9e2e8f40953ababd",
-      "last_updated": "2026-12-21T20:53:17.773161",
+      "hash": "10dcdd3782dd27fef859ec5dfed44acd555a25c065cd8bd7e2905609b6ae197b",
+      "last_updated": "2026-12-22T10:00:01.550364",
       "source": "codebuddy"
     },
     "ide__Getting-Started__Upgrade-5.0.md": {
@@ -524,20 +524,20 @@
     },
     "ide__Platform-integration__weixinbot-guide.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/Platform-integration/weixinbot-guide",
-      "hash": "526d3825ed13db5e279998424cc92155dcf167ca41efda9790e6ebd9588b62c5",
-      "last_updated": "2026-12-21T20:53:21.738779",
+      "hash": "c5cdabff314855ae15cb26cfc982524a7fc6923efc75041a96d83d30f50159a4",
+      "last_updated": "2026-12-22T10:00:05.000417",
       "source": "codebuddy"
     },
     "ide__Support__Contact.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/Support/Contact",
-      "hash": "e993033ca8b41a41c5ff6c0530888ed03dbb24af49bc992fb56b9ae2ff2516a8",
-      "last_updated": "2026-12-21T20:53:22.988306",
+      "hash": "bb1978b57d1327751f450ae6e8b8b8de6ee199752c34d2844a539e8debef8195",
+      "last_updated": "2026-12-22T10:00:06.032386",
       "source": "codebuddy"
     },
     "ide__Support__Troubleshooting.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/Support/Troubleshooting",
-      "hash": "4b991acf8c963e3dd6d6752812f2f80fd9118e75d866acb16d83ae7bcaca6122",
-      "last_updated": "2026-12-21T20:53:24.244024",
+      "hash": "81c43ac3b70edef69651b59276994fe86fc55047a3390ca7f675ea35b4a5d9fe",
+      "last_updated": "2026-12-22T10:00:07.123738",
       "source": "codebuddy"
     },
     "ide__Support__security-privacy.md": {
@@ -554,8 +554,8 @@
     },
     "ide__User-guide__Agent-Mode__Create-Task.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/User-guide/Agent-Mode/Create-Task",
-      "hash": "f01388fc12a878c023b9fdbfaf9064ed265026a429c03166d32fda18d9e55488",
-      "last_updated": "2026-12-21T20:53:27.820162",
+      "hash": "c8a894cdf17b281466d511283b353adcada1f21350b04b9bad958f85f772f34f",
+      "last_updated": "2026-12-22T10:00:10.459483",
       "source": "codebuddy"
     },
     "ide__User-guide__Agent-Mode__Overview.md": {
@@ -566,20 +566,20 @@
     },
     "ide__User-guide__Agent-Mode__Quickstart.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/User-guide/Agent-Mode/Quickstart",
-      "hash": "795852eae8d6a4ec6876d9c3ee3208288a49e71e90b9de4d7b177df4d4ac4b26",
-      "last_updated": "2026-12-21T20:53:30.406940",
+      "hash": "8d2a15c8114abaf8341df3b17c69b5f91056a09e6d0cad7e45fc0ac9c118efc4",
+      "last_updated": "2026-12-22T10:00:12.554563",
       "source": "codebuddy"
     },
     "ide__User-guide__Agent-Mode__Results.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/User-guide/Agent-Mode/Results",
-      "hash": "95e178a8a653ef8ce7c6a91099e8642678ef40f7a38e97dec8fb187d0a815d52",
-      "last_updated": "2026-12-21T20:53:31.630908",
+      "hash": "192abdafb8711fba50d9cd51bff93868097ef96880cec439e5ce7c6bded2bc3a",
+      "last_updated": "2026-12-22T10:00:13.618003",
       "source": "codebuddy"
     },
     "ide__User-guide__Agent-Mode__Task-Management.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/User-guide/Agent-Mode/Task-Management",
-      "hash": "4ea6978c023f2b48317fe5c4c423eb90480448623842ab784f9922ee53008751",
-      "last_updated": "2026-12-21T20:53:32.874061",
+      "hash": "185218ebdc94b6161c1d7d5f2a61e831176ad475fae69b00eb524715631b2cc4",
+      "last_updated": "2026-12-22T10:00:14.889379",
       "source": "codebuddy"
     },
     "ide__User-guide__Automation.md": {
@@ -590,14 +590,14 @@
     },
     "ide__User-guide__Checkpoint.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/User-guide/Checkpoint",
-      "hash": "53ea5c2e6e29e494ca3cf92372fd32b96d96bafc7a66e9feeb6a8a472d37df38",
-      "last_updated": "2026-12-21T20:53:35.581122",
+      "hash": "02f15a04bc4dc0b84aaa9665d0a60f380ffba0835235d380c070966a584556b2",
+      "last_updated": "2026-12-22T10:00:17.188112",
       "source": "codebuddy"
     },
     "ide__User-guide__Code-Completion.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/User-guide/Code-Completion",
-      "hash": "a344aedd44609e83ce098c6afd2eb365d571a86626afdc57727eec0ee7f4c489",
-      "last_updated": "2026-12-21T20:53:36.815872",
+      "hash": "d49c245097736c2949512e9b6a29971662e143412b1cf85ba7db2611f6eeb6ee",
+      "last_updated": "2026-12-22T10:00:18.235826",
       "source": "codebuddy"
     },
     "ide__User-guide__Collaboration.md": {
@@ -608,14 +608,14 @@
     },
     "ide__User-guide__Context.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/User-guide/Context",
-      "hash": "4902fa8727e5a37109d55f0f6a09b667768917f5912aa4ed8454ab67013e0b42",
-      "last_updated": "2026-12-21T20:53:39.279469",
+      "hash": "4d8a3a7ed2e90e22e5227e7b97332e927218b722f10b57ccd0f4598e5a4239f6",
+      "last_updated": "2026-12-22T10:00:20.592230",
       "source": "codebuddy"
     },
     "ide__User-guide__Figma.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/User-guide/Figma",
-      "hash": "3147383ab30b8596a5120e91a8d13cd397291f2864a34111a370daa5a5df5080",
-      "last_updated": "2026-12-21T20:53:40.771673",
+      "hash": "f4388c7c5ef4d901f99e0e657ff003a376298e062c1f67da86ebe2e6cf899b6e",
+      "last_updated": "2026-12-22T10:00:21.840969",
       "source": "codebuddy"
     },
     "ide__User-guide__File-Preview.md": {
@@ -626,20 +626,20 @@
     },
     "ide__User-guide__History.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/User-guide/History",
-      "hash": "91c79aea93d8d04a458f7e5c87367b3bdc00fb5a504e6d4e042ae3a9934c187f",
-      "last_updated": "2026-12-21T20:53:43.261640",
+      "hash": "946195a1f85420e0db207cd136a2e69e5ee4c4406a707ed83ae29d04d52d4e5a",
+      "last_updated": "2026-12-22T10:00:24.147702",
       "source": "codebuddy"
     },
     "ide__User-guide__MCP.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/User-guide/MCP",
-      "hash": "6ac02f851b524ab3e521c507f8a38b9a36e2ef5368539958706884b6cf5e4032",
-      "last_updated": "2026-12-21T20:53:44.514966",
+      "hash": "5be93401068e2dd8d8cc88c9e2054b12e6477d8d96af416563252cab621dd9a9",
+      "last_updated": "2026-12-22T10:00:25.201263",
       "source": "codebuddy"
     },
     "ide__User-guide__Memory.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/User-guide/Memory",
-      "hash": "36d98a1eedd056012bbab414a005787253e8f5cedb0e3e78397b377c26b62c09",
-      "last_updated": "2026-12-21T20:53:45.741057",
+      "hash": "5c8f75a6754bb988a778cab81de2c5792bb0251f373a549ad7d3fafa9b78f9ae",
+      "last_updated": "2026-12-22T10:00:26.470351",
       "source": "codebuddy"
     },
     "ide__User-guide__MiniProgram.md": {
@@ -686,38 +686,38 @@
     },
     "ide__User-guide__Slash-Commands.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/User-guide/Slash-Commands",
-      "hash": "71970c2dbd5d116b3159aad1a605506ddea0b53939f81b977afb48a0afbf4aa2",
-      "last_updated": "2026-12-21T20:53:55.889623",
+      "hash": "3488d73ec8b1f213e63ac15ccf14f100ecbecd4a24edec3440c0b01960e3e17e",
+      "last_updated": "2026-12-22T10:00:36.465403",
       "source": "codebuddy"
     },
     "ide__User-guide__config-integration.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/User-guide/config-integration",
-      "hash": "ad7d44ab4a3c573fe6ee1ed9a8556e9432d168909ea43c900b3034f087cca66c",
-      "last_updated": "2026-12-21T20:53:57.110769",
+      "hash": "be33b651c416a61de152ad196f01d5b7687a089ae9bcc0f0b2a1866d6d0198a5",
+      "last_updated": "2026-12-22T10:00:37.734803",
       "source": "codebuddy"
     },
     "ide__User-guide__deploy.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/User-guide/deploy",
-      "hash": "e20929e63598267d355f6cd02e615cf47fcc00129ff22ac72147515b3d5b1a3a",
-      "last_updated": "2026-12-21T20:53:58.374595",
+      "hash": "0f1c26ce01d0ea3ec226fd87fe1c30d689a3e4ec206ffb9b592e2d6dd6b45646",
+      "last_updated": "2026-12-22T10:00:38.768428",
       "source": "codebuddy"
     },
     "ide__User-guide__inline-chat.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/User-guide/inline-chat",
-      "hash": "47bebe143ae70e04c00ca07ac7ee0d7281b63c888a94f0fced960c99ce9f7e97",
-      "last_updated": "2026-12-21T20:53:59.379469",
+      "hash": "760a2ec5bd4cf9dc51a170e57fe1cd2c6aa803ebe9f923c4c47af7611e4713c8",
+      "last_updated": "2026-12-22T10:00:40.052091",
       "source": "codebuddy"
     },
     "ide__User-guide__preview.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/User-guide/preview",
-      "hash": "cf36916a0eef0da4b6e41ac1051d1f02da6474dcfcd4a64e2cf7c0e1b59df43b",
-      "last_updated": "2026-12-21T20:54:00.617457",
+      "hash": "d8a1c373553084be16d30ab83ebf622282d491e1139d24d82cd60b59ddf3c45f",
+      "last_updated": "2026-12-22T10:00:41.319174",
       "source": "codebuddy"
     },
     "ide__User-guide__smart-commit-.md": {
       "original_url": "https://www.codebuddy.cn/docs/ide/User-guide/smart-commit-",
-      "hash": "057c73a370a86c849537af1e6e6d206522dd16e221f6120236d8d635bd93e932",
-      "last_updated": "2026-12-21T20:54:02.121003",
+      "hash": "15f2d952a8c68b7a7229448741e81a2e76a7198e59044b958ce4f2ee5bb4927e",
+      "last_updated": "2026-12-22T10:00:42.358976",
       "source": "codebuddy"
     },
     "plugin__\u5b9e\u8df5\u6559\u7a0b__\u5177\u4f53\u529f\u80fd\u5b9e\u8df5__\u4ee3\u7801\u52a9\u624b\u4e0e\u7ec8\u7aef\u7684\u7ed3\u5408\u5e94\u7528\u5b9e\u8df5.md": {
@@ -806,8 +806,8 @@
     },
     "plugin__\u5feb\u901f\u5165\u95e8__\u767b\u5f55\u53ca\u9000\u51fa.md": {
       "original_url": "https://www.codebuddy.cn/docs/plugin/\u5feb\u901f\u5165\u95e8/\u767b\u5f55\u53ca\u9000\u51fa",
-      "hash": "45260a99d6924bb5e190198dc07943c28a53a90d6bae99a613bc35b7e0bd8c16",
-      "last_updated": "2026-12-21T20:54:21.176641",
+      "hash": "4ded6166ba89dd89778235e3601f7a5a096a6620690e1cc07805b08f514e4d9a",
+      "last_updated": "2026-12-22T10:01:00.507072",
       "source": "codebuddy"
     },
     "plugin__\u64cd\u4f5c\u6307\u5357__Craft \u667a\u80fd\u4f53__Craft \u64a4\u56de\u68c0\u67e5\u70b9.md": {
@@ -920,14 +920,14 @@
     },
     "plugin__\u64cd\u4f5c\u6307\u5357__\u6280\u672f\u5bf9\u8bdd.md": {
       "original_url": "https://www.codebuddy.cn/docs/plugin/\u64cd\u4f5c\u6307\u5357/\u6280\u672f\u5bf9\u8bdd",
-      "hash": "5e0eb05a7409caee9f0107637a7bbda5289322e17d4126f28ad0ca516a4d3d82",
-      "last_updated": "2026-12-21T20:54:44.359892",
+      "hash": "8aa3dd22630a1efb168e80cb6517ea0ff0b24bea5b055dc5971256558eb0d2a1",
+      "last_updated": "2026-12-22T10:01:23.330993",
       "source": "codebuddy"
     },
     "plugin__\u64cd\u4f5c\u6307\u5357__\u6a21\u578b\u914d\u7f6e.md": {
       "original_url": "https://www.codebuddy.cn/docs/plugin/\u64cd\u4f5c\u6307\u5357/\u6a21\u578b\u914d\u7f6e",
-      "hash": "520d0c653db84498d0d8f5f8d80bf8794c42d49fb6513dae7cb3cb281483ba42",
-      "last_updated": "2026-12-21T20:54:45.583529",
+      "hash": "d1e1f2285bb7b5ac053980c656e9072274d097ed1cb738195a6859b97bd31123",
+      "last_updated": "2026-12-22T10:01:24.577455",
       "source": "codebuddy"
     },
     "plugin__\u64cd\u4f5c\u6307\u5357__\u7f51\u7edc\u4ee3\u7406\u914d\u7f6e.md": {
@@ -968,32 +968,32 @@
     },
     "plugin__\u8054\u7cfb\u6211\u4eec.md": {
       "original_url": "https://www.codebuddy.cn/docs/plugin/\u8054\u7cfb\u6211\u4eec",
-      "hash": "8989e5b55bdad6b729dc402d1cb2bdec3712b1c57e3d38ff09d75c2a2ea0a487",
-      "last_updated": "2026-12-21T20:54:55.712346",
+      "hash": "90dc8dd281fbabc02794b4b33d962ef115723113ed7e995185c6fbcbfb6e45be",
+      "last_updated": "2026-12-22T10:01:34.591376",
       "source": "codebuddy"
     },
     "workbuddy__Account-Cancellation.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/Account-Cancellation",
-      "hash": "25bf40847eab01c8e120cb1f810019208adacd439ee797ddef5a3a1bc7108c8f",
-      "last_updated": "2026-12-21T20:54:56.944953",
+      "hash": "1987950af755accfa29edef8a6e2d4a598d1cbf356d8163074a007d6a3288a2c",
+      "last_updated": "2026-12-22T10:01:35.641093",
       "source": "codebuddy"
     },
     "workbuddy__Assistant-Guide.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/Assistant-Guide",
-      "hash": "d89ead4b6b29aca086cf235a2834697c142ca3a59407265975524a1f1403d33c",
-      "last_updated": "2026-12-21T20:54:58.217064",
+      "hash": "04fd04d8ab73f52c55b33b100346fbbf67bce03f456fe7b24170c26062e3aeea",
+      "last_updated": "2026-12-22T10:01:37.243656",
       "source": "codebuddy"
     },
     "workbuddy__Buddy-One__Benefits.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/Buddy-One/Benefits",
-      "hash": "aca5abf3d890078391df1a502e20d2a7d84ec468f1461ee3168ea284ebcd122f",
-      "last_updated": "2026-12-21T20:54:59.452066",
+      "hash": "26896e79b6fbb2fd0e7ed679fe3c30155b5a73dee0f1935df186758f14a7a53a",
+      "last_updated": "2026-12-22T10:01:38.514264",
       "source": "codebuddy"
     },
     "workbuddy__Buddy-One__Credits.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/Buddy-One/Credits",
-      "hash": "ccc3ce112f85f80724050398a5f03a8e9fe67115da309658de9da1dd47f82642",
-      "last_updated": "2026-12-21T20:55:00.677534",
+      "hash": "300a4b8bc700de90bdd2d47b6f7ef4e2c019efbb94c39a415f2e5dae81097204",
+      "last_updated": "2026-12-22T10:01:39.775067",
       "source": "codebuddy"
     },
     "workbuddy__Buddy-One__Features.md": {
@@ -1004,26 +1004,26 @@
     },
     "workbuddy__Changelog.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/Changelog",
-      "hash": "2237eca61a8e9c7ec5daeddf840edd7c3d3fe63d8fd7ce301c58f47867771f8c",
-      "last_updated": "2026-12-21T20:55:03.408905",
+      "hash": "0e561d27e864403192de2864efd3c4c6ac71ac4692914eefd94de5f9ab944067",
+      "last_updated": "2026-12-22T10:01:42.673704",
       "source": "codebuddy"
     },
     "workbuddy__Contact.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/Contact",
-      "hash": "33a850e4ca36421c1ce6954d4d101e294730812fa233ece17755b33e136d7f7c",
-      "last_updated": "2026-12-21T20:55:04.636040",
+      "hash": "d9551c2d45fe2a3dc0431382f76ffac6d363b108eeb5b770cd35cc3ad9849071",
+      "last_updated": "2026-12-22T10:01:43.707317",
       "source": "codebuddy"
     },
     "workbuddy__Conversation.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/Conversation",
-      "hash": "de129f506938806512f9811f5ba76e857afe1304b5c686b05863ff8465f86c4f",
-      "last_updated": "2026-12-21T20:55:05.870778",
+      "hash": "dbafbb9664da02da3d9bc481d9bcc494112490d9092050b1058e6bb63c936914",
+      "last_updated": "2026-12-22T10:01:44.793151",
       "source": "codebuddy"
     },
     "workbuddy__Create-Task.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/Create-Task",
-      "hash": "9c68e3b86479ebf2f0571d0715b9d636b0869b791e1eac6d5a86e32bcc161909",
-      "last_updated": "2026-12-21T20:55:07.175888",
+      "hash": "c75496f5a1302f59a8ba0bf938ea726e714cbc0e6ff3d4573ac33385f77f5c43",
+      "last_updated": "2026-12-22T10:01:46.051747",
       "source": "codebuddy"
     },
     "workbuddy__Credits.md": {
@@ -1040,266 +1040,266 @@
     },
     "workbuddy__FirstTask.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/FirstTask",
-      "hash": "e536a006e3c5ddd17a2a9b2d282c83470a3ce276a49a99da2c73c50919da7fdc",
-      "last_updated": "2026-12-21T20:55:10.918167",
+      "hash": "10d891ed08c6d30762a214a461317efb591d6b515f9a19e130944be81adf666f",
+      "last_updated": "2026-12-22T10:01:49.916025",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Efficient-Tips.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Efficient-Tips",
-      "hash": "4a0d1dfd5a45af6ec6cd3c38f2adcdb0f1995b7d4908d0051a65f30050c60fba",
-      "last_updated": "2026-12-21T20:55:12.405496",
+      "hash": "a08e59924bca2357d7299d597b1dd2f07c4e483bde8873707a8c6f2bc65c4896",
+      "last_updated": "2026-12-22T10:01:51.056011",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Error-Code.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Error-Code",
-      "hash": "480311fd2a4aef841602aa56199611717fbdcf7313caff7a8647cd591307001c",
-      "last_updated": "2026-12-21T20:55:13.642045",
+      "hash": "246ce02f9f46dc3c4250bb20e856560ba213da25ad92b6aff2746355caf0e77e",
+      "last_updated": "2026-12-22T10:01:52.100036",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__FAQ.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/FAQ",
-      "hash": "2955407821ddb7d369eeb6419096039869b6d418eae0937418f1957fe06f61f3",
-      "last_updated": "2026-12-21T20:55:14.888929",
+      "hash": "5bc66bfbd340debe568083c2de4ea72c1b42e25683473317fddd4bcc12a1be98",
+      "last_updated": "2026-12-22T10:01:53.436118",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__App-Publishing__Cloud-Services.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/App-Publishing/Cloud-Services",
-      "hash": "cd6774e6195619ae52ce9e247c2d006c7f6322b8b4cfc04014c6d24685691fdc",
-      "last_updated": "2026-12-21T20:55:16.116818",
+      "hash": "c8b054fe0048b922c8af09914c095ca52c0846669b1addab0b965441c5591092",
+      "last_updated": "2026-12-22T10:01:54.718662",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__App-Publishing__Mini-Program.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/App-Publishing/Mini-Program",
-      "hash": "fe941a0b71cfd5277df66fc7e36891f04082bc8f2d25e0e27298601585ef87c7",
-      "last_updated": "2026-12-21T20:55:17.133820",
+      "hash": "ef3ac5a1328f87a1f36558e08cbb5b34e53637ea3b171529605d0bcf111c9e78",
+      "last_updated": "2026-12-22T10:01:56.005271",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__App-Publishing__Web-App.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/App-Publishing/Web-App",
-      "hash": "fe59b4ff6feb8257613c61094a58a41b168051a8b5dc89562ebec9db372503d3",
-      "last_updated": "2026-12-21T20:55:18.367302",
+      "hash": "eefd87b0e4ec1a782f8bd73c7e23b02836eeebfa4f8921ae3ff5bcda2fb5be78",
+      "last_updated": "2026-12-22T10:01:57.277804",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Assistant.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Assistant",
-      "hash": "4d5696a56b80d82b403fe94728e398a8660f1cefb9020068463eb0cf721480dc",
-      "last_updated": "2026-12-21T20:55:19.602004",
+      "hash": "28237adecb300c3e7455d3930343e6079a9eeac1b819fc18516446d1a20acd9c",
+      "last_updated": "2026-12-22T10:01:58.327405",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Automation-Guide.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Automation-Guide",
-      "hash": "27d77f917342a35371b5da3d0e09145f165aeb19a2089edb27cab08da33d642f",
-      "last_updated": "2026-12-21T20:55:20.966352",
+      "hash": "13cb63805ae6899a9e72aa937839373fb6698f81ecccebf8f3be992556bfc19c",
+      "last_updated": "2026-12-22T10:01:59.466111",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Buddy-App.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Buddy-App",
-      "hash": "02890c99c8869270082b1c8eee6fad456b28ed012d849fcffb626a3ea393316a",
-      "last_updated": "2026-12-21T20:55:22.201614",
+      "hash": "5ebfc81ab9d931aad850f2b129dddf7c473193b7f631a74793cfa2470071ff0a",
+      "last_updated": "2026-12-22T10:02:00.742499",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Cloud-Computer.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Cloud-Computer",
-      "hash": "907252ed09f3ec0f60287b3139ae036ed8eef18e7f0624120b9d81dd7ee61aba",
-      "last_updated": "2026-12-21T20:55:23.438149",
+      "hash": "653f8ee676e2208719533cbfadc6be20571f6bea89db5ef11fa49ca41a63325b",
+      "last_updated": "2026-12-22T10:02:02.021844",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Connector.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Connector",
-      "hash": "d147449c16ea19e1cca0fde926ab10c0dabd66f933d67066ce48729985fe9b2c",
-      "last_updated": "2026-12-21T20:55:24.458181",
+      "hash": "49024f4102d3a34d6dbf6d3b3c2f3d3485455fbe3b7b61fc28a8b11e50f63565",
+      "last_updated": "2026-12-22T10:02:03.294738",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Data.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Data",
-      "hash": "1d83f1526391d33f6753e01b1587b69dca9e582294f7f5e1d92b43b3e3aacd90",
-      "last_updated": "2026-12-21T20:55:25.681278",
+      "hash": "a48c3a7f5eb0e0f6d32560a0bab934783e9ded433d80f642f970d9710c00b43f",
+      "last_updated": "2026-12-22T10:02:04.558739",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Design-Idea.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Design-Idea",
-      "hash": "c796ac2d660b8eab93a2a12781c994b8cda76611d7c340fbe9f12fda96e7c641",
-      "last_updated": "2026-12-21T20:55:26.934059",
+      "hash": "68af13c359485a0381a876e7dc62f1b4f027bb466a27bf6b7e85f060f097b752",
+      "last_updated": "2026-12-22T10:02:05.619323",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Expert-Center.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Expert-Center",
-      "hash": "62bd20468c29ff77033a1c17e5a28ed5986eb63189cd2f8f4dc0841af94fee99",
-      "last_updated": "2026-12-21T20:55:28.171913",
+      "hash": "8b6057a280ba2dc6d0c6ba3d7eead32d2ef5a05cac87d4105bcba31216c05ef7",
+      "last_updated": "2026-12-22T10:02:06.898471",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Feedback.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Feedback",
-      "hash": "5a6cf0acdeb88aff6b9a67657e00d2d379ca2d11717cc33b8f333ff97a13e4af",
-      "last_updated": "2026-12-21T20:55:29.440558",
+      "hash": "0a239e21f4c477214d617a0c500a6460adf0f84f15d494f35f930ac72ee0af90",
+      "last_updated": "2026-12-22T10:02:08.174246",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__File-Browser.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/File-Browser",
-      "hash": "123b919035c9a71b46e9d84ae16b4fd8cfd98ab51881b98a1ecc7dfc53f750f5",
-      "last_updated": "2026-12-21T20:55:30.698782",
+      "hash": "fa4880c3337cded77041e522de4c875a3e0b21804ab2b6333ce84a9d2fbc471f",
+      "last_updated": "2026-12-22T10:02:09.473986",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Ispiration.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Ispiration",
-      "hash": "825e5d1e55ec1877162daf1717a77e8ad304503675da2d123047d7e88867937c",
-      "last_updated": "2026-12-21T20:55:32.010171",
+      "hash": "8b8fc072a4cbb78265dbb1851cb9f715bf9b85d506e1ef5560f36dfd10090c13",
+      "last_updated": "2026-12-22T10:02:10.724047",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Knowledge-Base__Cowriting.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Knowledge-Base/Cowriting",
-      "hash": "a82612d9f59501a864cf41dc148f169c38736bb68121336dbdc30afe9f816ad6",
-      "last_updated": "2026-12-21T20:55:33.474942",
+      "hash": "1e4647f44fb4ba5c2fcea3f4a83b981b73b87f71c5ec901962bbf16e5996a457",
+      "last_updated": "2026-12-22T10:02:12.006395",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Knowledge-Base__Lexiang.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Knowledge-Base/Lexiang",
-      "hash": "179ae78e9b0e01263ff993a2bffd0e8721d5e1d16a9e3c4a9db6906e4c6b4491",
-      "last_updated": "2026-12-21T20:55:34.789502",
+      "hash": "942cc70b554e870175880c9a1072ff58751be2299a30047b4b0ea00558e4bc99",
+      "last_updated": "2026-12-22T10:02:13.045634",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Knowledge-Base__Tencent-Doc.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Knowledge-Base/Tencent-Doc",
-      "hash": "58453991e8a47f3521258b87d9cb389c7ec9e42356b630633b2bbba8e5088f3e",
-      "last_updated": "2026-12-21T20:55:36.038833",
+      "hash": "266956fbf4a9626c8c10bf53327cda39994e472a7b26597c2da2d34e817ae5d8",
+      "last_updated": "2026-12-22T10:02:14.091125",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Library.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Library",
-      "hash": "614401082ee06c68397f9d8767f52d94eead68953c97db0c10e85f409a5bf280",
-      "last_updated": "2026-12-21T20:55:37.080337",
+      "hash": "1ab4e10c01237615a37cc5b78417b2ab21ac44402a62c138c24f21f01653f7cf",
+      "last_updated": "2026-12-22T10:02:15.390332",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Library__Collaboration.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Library/Collaboration",
-      "hash": "c1f7d59e2b43553cc6d83b11a4ff785d45dbf03b45aa55241e4e2208a57ae895",
-      "last_updated": "2026-12-21T20:55:38.302463",
+      "hash": "547c77151a8f986d9cf272f62e0e6a5da0c3ddbfa14dbb0b3a3fc44d65a9c545",
+      "last_updated": "2026-12-22T10:02:16.661299",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Library__Content-Management.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Library/Content-Management",
-      "hash": "95474e01c76783431e2cf01e04a9a22c367eb64d81502ad4a6fd49e9693ae243",
-      "last_updated": "2026-12-21T20:55:39.542048",
+      "hash": "ab2ef39da2c6e5b8fcaa1709dca9f5720c69ee348fbabc72dce67998d63c1b99",
+      "last_updated": "2026-12-22T10:02:17.943844",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Library__Lightweight-Publish.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Library/Lightweight-Publish",
-      "hash": "1f73041def1fb1e7d77e5acbaa48f05f35defb04c030103565ec7d97da5b55d5",
-      "last_updated": "2026-12-21T20:55:40.781634",
+      "hash": "aadbef84ec97bf6134715f23990d17f66cc3a4fda677a6ca1c321b565dd2017f",
+      "last_updated": "2026-12-22T10:02:19.205721",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Mailbox.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Mailbox",
-      "hash": "69080ef45101504469f1b8723353defef5a2a7a441ed7e613fb117bab155ac7a",
-      "last_updated": "2026-12-21T20:55:42.055072",
+      "hash": "8b15f4d850544242bec850e6e682dd2740b00f2adebce96712748343789423c6",
+      "last_updated": "2026-12-22T10:02:20.264639",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Memory.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Memory",
-      "hash": "791806a916119ed7aedca7fed1c69648a2e366a9ed5e48c942fcdf98ea7b8e22",
-      "last_updated": "2026-12-21T20:55:43.260328",
+      "hash": "735ee211d505e85b687823f8be0816b70122b9eb6148d25fda50bf55349ba7a1",
+      "last_updated": "2026-12-22T10:02:21.527094",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Model.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model",
-      "hash": "94589b0f6688d80000fd79b1f9150b36712ccd02fbfe78313f2885ce9bbedf77",
-      "last_updated": "2026-12-21T20:55:44.302983",
+      "hash": "5756abd56c4ba502411af33e2bacb88ec99115192faa331270f3f52f3e980a36",
+      "last_updated": "2026-12-22T10:02:22.802431",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Permission-Modes.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Permission-Modes",
-      "hash": "b0c53f1874ab7fc068ab107f5add5f58bbdf4bc3e1dc56fe922f122676dd9897",
-      "last_updated": "2026-12-21T20:55:45.544369",
+      "hash": "0c4d8c58b16552ef23db26471e87e182beb8ccb71a3de47965210e8e3da072c3",
+      "last_updated": "2026-12-22T10:02:24.087415",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Project.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Project",
-      "hash": "eed1bc6c9313217cc8b00a3cd28d1406f1b05b4a5cfbf2c0d00dbd197fb78d4d",
-      "last_updated": "2026-12-21T20:55:46.791417",
+      "hash": "66c544f2252b09a435bcf6299a74af664da0fb5637b353475f4c944e61fb3fc4",
+      "last_updated": "2026-12-22T10:02:25.378803",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Right-Sidebar.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Right-Sidebar",
-      "hash": "4608caee7c0c64072c535000a546fe4a5482d658653597c53c1c7f7e5d0ee452",
-      "last_updated": "2026-12-21T20:55:48.060645",
+      "hash": "2b198ff654e56717c21de06db8eba2adb4ec42e2727a101f4e4ca7e348cf7910",
+      "last_updated": "2026-12-22T10:02:26.457048",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Setting.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Setting",
-      "hash": "8948d8631e578fed454a4678de0be4533b78d328c07b384692f2d95c74925e41",
-      "last_updated": "2026-12-21T20:55:49.312899",
+      "hash": "c26a74cfc400cc15c4d3d76fd104adb0839be2aea8d8e8f6a7e977c498de50b4",
+      "last_updated": "2026-12-22T10:02:27.723558",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Sidebar.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Sidebar",
-      "hash": "e5df59a1ba9b0467cd2487f790096f45a144852a8440a63761388a537f93839d",
-      "last_updated": "2026-12-21T20:55:50.546596",
+      "hash": "37654d70e9db3732915ba8450d1dcfc050ece7079ae2776423fc5fcc5cee4361",
+      "last_updated": "2026-12-22T10:02:28.976169",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Skills-Market.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market",
-      "hash": "1e7341d2f58c838c79a6e5bfd566734095a62c699d4cae04caedf5fcdd820fa8",
-      "last_updated": "2026-12-21T20:55:51.556704",
+      "hash": "f9e2d736d1d3cebeaa461650472052d8677e98b2ec95bf11b2ca0721ed8dd147",
+      "last_updated": "2026-12-22T10:02:30.231310",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Task-Bar.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Task-Bar",
-      "hash": "e983dab3cbbbd8af00a8a5c348ba250838f0f190916237c82d952a0f58d08e95",
-      "last_updated": "2026-12-21T20:55:52.801544",
+      "hash": "6df9ba36eca742f44dc5633780ac230ab03bc517ffd5d595e32dfd66fdbb1e22",
+      "last_updated": "2026-12-22T10:02:31.527587",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Function-Description__Worktree-Task.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Worktree-Task",
-      "hash": "1b60819afc0a9fd03744434fd843cf1d910199d2dbeed8b6d62e49a56e7eda6d",
-      "last_updated": "2026-12-21T20:55:54.027904",
+      "hash": "3d20dbafb4acb915c993ce803912bcb0fc87adfbc324ed93df15d0b9806b759e",
+      "last_updated": "2026-12-22T10:02:32.796913",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Installation-Kylin-Guide.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Installation-Kylin-Guide",
-      "hash": "cc160a0ebfe2b79c2696fbfe7945c7f7426123a36424febc221bef154be665be",
-      "last_updated": "2026-12-21T20:55:55.270847",
+      "hash": "40b3ba8ff02771c4ad58adb698fe46a05f47c9abe99639bb9d2f17aeeff23aee",
+      "last_updated": "2026-12-22T10:02:33.851589",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Installation-Mac-Guide.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Installation-Mac-Guide",
-      "hash": "b0f2d8e0f1db8388797605b172e189256cca2cdf72fc01cd1e1ebc19ba19d7fb",
-      "last_updated": "2026-12-21T20:55:56.496126",
+      "hash": "0da3b479a139f20731b09f87da69763f3409fe18a832abf0330d20702ef1bc9c",
+      "last_updated": "2026-12-22T10:02:34.895230",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Installation-UOS-Guide.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Installation-UOS-Guide",
-      "hash": "94b7c90ed0e549164fa3487ad618169547807d230eb826fcb317283a92aa376e",
-      "last_updated": "2026-12-21T20:55:57.727426",
+      "hash": "da53047412d1bc57dcbc13e640e0a67f1c5a25316b1210bd02ae25caa5aed7f9",
+      "last_updated": "2026-12-22T10:02:35.924242",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Installation-Win-Guide.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Installation-Win-Guide",
-      "hash": "23d9469cc9566e861a78b5f5c14b3eac012b69e7e5bebd4bac8179da8d34ad56",
-      "last_updated": "2026-12-21T20:55:58.734288",
+      "hash": "85efb142dd6512f1ed684d7ddddae2726f528a439f627f317851f7d71c6af940",
+      "last_updated": "2026-12-22T10:02:37.184687",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Practice-Cases__Practice-Eight.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Practice-Cases/Practice-Eight",
-      "hash": "50621a2d8e1d055bee7ec0ada56575f71d272a4a9af373cb728ec1562e7c291b",
-      "last_updated": "2026-12-21T20:55:59.964335",
+      "hash": "40ddf5ec61044b7160fb59ed07326648ef86fe6ecd7b366aec3ec49e36169cf3",
+      "last_updated": "2026-12-22T10:02:38.227717",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Practice-Cases__Practice-Eleven.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Practice-Cases/Practice-Eleven",
-      "hash": "bdf05c4abbf9f181574398b064b277f0841cf245921c4a126869e12cf9b7f53c",
-      "last_updated": "2026-12-21T20:56:01.209448",
+      "hash": "f640ea7768c46622dddbd565be577df95d9b0c275e5b9ec1e23ecccb53eeb06b",
+      "last_updated": "2026-12-22T10:02:39.369544",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Practice-Cases__Practice-Five.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Practice-Cases/Practice-Five",
-      "hash": "ce68fb5761af8ba2cff04da749c6b1a612687cea1a34322c68e81ab7815f6c69",
-      "last_updated": "2026-12-21T20:56:02.451814",
+      "hash": "5c994c69eb3aaf86768a1d973ef6291a4ad617c8dec01dc59034b4c2937f7ef4",
+      "last_updated": "2026-12-22T10:02:40.412452",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Practice-Cases__Practice-Four.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Practice-Cases/Practice-Four",
-      "hash": "66275bd6d8874e42647ebf5187cda706f54ce611e6c8f5348806f8727ec0645f",
-      "last_updated": "2026-12-21T20:56:03.939492",
+      "hash": "f0b98a272ef3247b9b9ff472b58fc4f849121de48f458617064ee7f674452684",
+      "last_updated": "2026-12-22T10:02:41.685556",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Practice-Cases__Practice-Nine.md": {
@@ -1310,14 +1310,14 @@
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Practice-Cases__Practice-One.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Practice-Cases/Practice-One",
-      "hash": "f4529715c69e2fd35626b5c4aa6f9e8807567f393c3b8346a3dea87273e754ea",
-      "last_updated": "2026-12-21T20:56:06.191136",
+      "hash": "8c516b8a1d821ef05fb7c198e25b35bd891d74103b9db1305f4af9ceaf2d00b1",
+      "last_updated": "2026-12-22T10:02:44.004022",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Practice-Cases__Practice-Seven.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Practice-Cases/Practice-Seven",
-      "hash": "581e22570200f9a7968acf5205da16c3101aed1d39ae9f14e4c2bfdf8b4e9d9d",
-      "last_updated": "2026-12-21T20:56:07.421484",
+      "hash": "f8b4989c369649cbdfdea4340a5e4c20caf191b024195a9e7eacdbdae9454c11",
+      "last_updated": "2026-12-22T10:02:45.046952",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Practice-Cases__Practice-Six.md": {
@@ -1328,98 +1328,98 @@
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Practice-Cases__Practice-Ten.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Practice-Cases/Practice-Ten",
-      "hash": "2ca1bca0f54ead321c34a29ee12cefb9abb30d5a06a428fa27cb54b4436d251d",
-      "last_updated": "2026-12-21T20:56:10.089981",
+      "hash": "916d9735c4a786fb1d04a7d91214255acfeb52f5260517c2405d20815190d277",
+      "last_updated": "2026-12-22T10:02:47.424113",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Practice-Cases__Practice-Three.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Practice-Cases/Practice-Three",
-      "hash": "fad517eb4de285016d6698cba17cd6f50f0808fb99e95a4129fea12ea7c126f4",
-      "last_updated": "2026-12-21T20:56:11.320498",
+      "hash": "4869f60cb9ce7d9124dcbbd62dd9de751feff1160dd356bcc971fab508304e68",
+      "last_updated": "2026-12-22T10:02:48.682566",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__Practice-Cases__Practice-Two.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Practice-Cases/Practice-Two",
-      "hash": "bd2c035ae656d1c69a9350b7dbbf8180ba72dae6e987ada6ea7db65e0f444751",
-      "last_updated": "2026-12-21T20:56:12.544472",
+      "hash": "abd2a60c4eca1e6d625b01dda1dc9eb72a03c7953a941fed400760ee810b7795",
+      "last_updated": "2026-12-22T10:02:49.719956",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__WorkBuddy-Zero-Cost-Skill-Top-10__Agent-Browser.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/WorkBuddy-Zero-Cost-Skill-Top-10/Agent-Browser",
-      "hash": "e7d3b6675bf32a86b720dee93dda000fc8e3e64ef4884036e742f03ee87ff2c0",
-      "last_updated": "2026-12-21T20:56:13.766347",
+      "hash": "d1fdda1fc6195c57fde5e67f04a4527f73bf9ab3306e4e9831d8ae56e5b7eac7",
+      "last_updated": "2026-12-22T10:02:50.762236",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__WorkBuddy-Zero-Cost-Skill-Top-10__Find-Skills.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/WorkBuddy-Zero-Cost-Skill-Top-10/Find-Skills",
-      "hash": "e6aae27342a677c48479a049b78b3a3ce8a76217ee1cd345db5a84c8c44a47bc",
-      "last_updated": "2026-12-21T20:56:15.003318",
+      "hash": "95728f39c7838fb1780098f631bb03c2172badbc2a02feee707c34e2453c2c94",
+      "last_updated": "2026-12-22T10:02:51.793181",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__WorkBuddy-Zero-Cost-Skill-Top-10__Frontend-Design.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/WorkBuddy-Zero-Cost-Skill-Top-10/Frontend-Design",
-      "hash": "f3e7af02744ff73ad7713f1bbc01567d7e91f1216a40eb03f26c6ce26b494864",
-      "last_updated": "2026-12-21T20:56:16.237838",
+      "hash": "44a81f7bfee775a7b6376fb9b43523b7563d380a26b6578be4c1d0c5ed6b70ad",
+      "last_updated": "2026-12-22T10:02:53.050022",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__WorkBuddy-Zero-Cost-Skill-Top-10__Local-Whisper.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/WorkBuddy-Zero-Cost-Skill-Top-10/Local-Whisper",
-      "hash": "7aaadf49e07cdc517d3f8b7779c4592d529004b6ef548b2a248e804e12efb6a0",
-      "last_updated": "2026-12-21T20:56:17.709611",
+      "hash": "11fa1ee0bf4b0a650d15beb26914b574af57592a16a180536000e7505b78704f",
+      "last_updated": "2026-12-22T10:02:54.093049",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__WorkBuddy-Zero-Cost-Skill-Top-10__Obsidian.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/WorkBuddy-Zero-Cost-Skill-Top-10/Obsidian",
-      "hash": "c144d9ce0fc4748ff9da7042ed8e01dcc8e629ad49ba330f24747ce88f71080d",
-      "last_updated": "2026-12-21T20:56:18.939466",
+      "hash": "095318090b5faa712406ba5d9fcdc0ee6451c5dc29dfa73b0f3dfea24218c64f",
+      "last_updated": "2026-12-22T10:02:55.342742",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__WorkBuddy-Zero-Cost-Skill-Top-10__Office-Document-Suite.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/WorkBuddy-Zero-Cost-Skill-Top-10/Office-Document-Suite",
-      "hash": "5456e99d9153b9ab9b2e54af2cb91c92440dee0c1ae7f4bee76c7d0ee7c23b8d",
-      "last_updated": "2026-12-21T20:56:20.188421",
+      "hash": "bb12c7e79fad3a4ca697d3f2d62667cbca3f650fe444aaf0414a83556d76ec54",
+      "last_updated": "2026-12-22T10:02:56.378429",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__WorkBuddy-Zero-Cost-Skill-Top-10__Skill-Scanner.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/WorkBuddy-Zero-Cost-Skill-Top-10/Skill-Scanner",
-      "hash": "a34adbd45a8f020f0c929e767e1f3bd26f0e0eb5153ad75a71de903991ba9b3a",
-      "last_updated": "2026-12-21T20:56:21.204987",
+      "hash": "d1c33da486aace5cb609feddc8f3480f828b85857047e3cbb0e6021d0f0d4003",
+      "last_updated": "2026-12-22T10:02:57.615297",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__WorkBuddy-Zero-Cost-Skill-Top-10__Web-Search.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/WorkBuddy-Zero-Cost-Skill-Top-10/Web-Search",
-      "hash": "e80d6060cb5ac5606da74151b6eee35b9b704c81d53ba333a42cb019c207ca53",
-      "last_updated": "2026-12-21T20:56:22.433728",
+      "hash": "626dd49bfca249e4d3767a7a55d706a00549c79560347ea6425b26925bff2a56",
+      "last_updated": "2026-12-22T10:02:58.673935",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__WorkBuddy-Zero-Cost-Skill-Top-10__self-improvement.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/WorkBuddy-Zero-Cost-Skill-Top-10/self-improvement",
-      "hash": "73511abfc9725134d19b0f2085b379e560407461b1ba44ddbf569277226a9c68",
-      "last_updated": "2026-12-21T20:56:23.670661",
+      "hash": "18e44bae4083b6f917e813996f58bc1e2ed3a0be4ac0e3064174919ed63b6ee0",
+      "last_updated": "2026-12-22T10:03:00.137714",
       "source": "codebuddy"
     },
     "workbuddy__From-Beginner-to-Expert-Guide__WorkBuddy-Zero-Cost-Skill-Top-10__tl_video_downloader.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/WorkBuddy-Zero-Cost-Skill-Top-10/tl_video_downloader",
-      "hash": "54f6687d8e5a04613a96163492be3f1702db423789f988f35c705fd9b4ebca9e",
-      "last_updated": "2026-12-21T20:56:25.149603",
+      "hash": "cfb13bd44c9f5096a6497c7e601ccdc477c350078636bb0534177fca825adf2a",
+      "last_updated": "2026-12-22T10:03:01.193239",
       "source": "codebuddy"
     },
     "workbuddy__Invoice.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/Invoice",
-      "hash": "53074b19ddec33f02c026a70ff96eae809334bae7247379e05bbbf5539cb815b",
-      "last_updated": "2026-12-21T20:56:26.377474",
+      "hash": "84ac0582dc02555fd3c9331f7f70d4546cebedfe32a47de10525c014799396c2",
+      "last_updated": "2026-12-22T10:03:02.473661",
       "source": "codebuddy"
     },
     "workbuddy__Overview.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/Overview",
-      "hash": "82c8dcb4403d56afb0fd0b8e54ba9efb3adadd40f1979daa361b8d1ec2f417c6",
-      "last_updated": "2026-12-21T20:56:27.388864",
+      "hash": "5ac487c2a7d5818f057b3b0ffdb387fd73cfe7d2a0631b4f4223caa6b5d2842b",
+      "last_updated": "2026-12-22T10:03:03.516668",
       "source": "codebuddy"
     },
     "workbuddy__Plan.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/Plan",
-      "hash": "fe5e63c2efff85fc14351b83a6142fbdc6f000b6ad1fe2de2c1f0b5c35f9f1b2",
-      "last_updated": "2026-12-21T20:56:28.629625",
+      "hash": "afe8ec4c6bedbc8aa8162c3c75c1867f61596ca8e7940709b0da3c46292041e2",
+      "last_updated": "2026-12-22T10:03:04.614265",
       "source": "codebuddy"
     },
     "workbuddy__Pricing.md": {
@@ -1430,8 +1430,8 @@
     },
     "workbuddy__Results.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/Results",
-      "hash": "a1e9f59226a61a33b975e994106cdc4c73f28d20518188b41cbac002db4d3e20",
-      "last_updated": "2026-12-21T20:56:31.130132",
+      "hash": "fee245b8619615baf2e1b5681305ae079de5232ad165bb4acb358b6fa01b914e",
+      "last_updated": "2026-12-22T10:03:06.935116",
       "source": "codebuddy"
     },
     "workbuddy__Scenarios.md": {
@@ -1442,14 +1442,14 @@
     },
     "workbuddy__Task-Management.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/Task-Management",
-      "hash": "ec3e6daf1dd293073e6e5339763f4aa72cf86d77e31bc431839189fc12a50c36",
-      "last_updated": "2026-12-21T20:56:33.841383",
+      "hash": "8ee37419dcf074b2cc3460cf0fca20ee8b1f67b6fba3cef61741152bda956439",
+      "last_updated": "2026-12-22T10:03:09.284541",
       "source": "codebuddy"
     },
     "workbuddy__Usage.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddy/Usage",
-      "hash": "32582a84f8225a65763f5ea3622ac5782ab66475a6cd89bcb1f1c8bc68dc6ab7",
-      "last_updated": "2026-12-21T20:56:35.059203",
+      "hash": "61955a4199425be7fc969ea54bbdcb9de5404f01cb13c6487d6d8deca0bcad89",
+      "last_updated": "2026-12-22T10:03:10.320879",
       "source": "codebuddy"
     },
     "workbuddyapp__Overview.md": {
@@ -1460,38 +1460,38 @@
     },
     "workbuddyapp__Quickstart.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddyapp/Quickstart",
-      "hash": "6b0fb4aa0f4d80f379ce87d88ab075ed5a648496a1bb398a5c17a39e76325731",
-      "last_updated": "2026-12-21T20:56:37.418366",
+      "hash": "7b0bb34574d07dfa393bfb9f7057beca45c04ef8a1a5b4bea24a5f0426690ba8",
+      "last_updated": "2026-12-22T10:03:12.627013",
       "source": "codebuddy"
     },
     "workbuddyapp__Settings.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddyapp/Settings",
-      "hash": "eed84119be277108c2e4fd13280822f5a612abbb1150034fa3fdd05e9e8935ea",
-      "last_updated": "2026-12-21T20:56:38.660959",
+      "hash": "c144d3cce24e2a5e944af969b70ae7c4bb819977a8773f576ab9bad8a5978ad2",
+      "last_updated": "2026-12-22T10:03:13.881505",
       "source": "codebuddy"
     },
     "workbuddyapp__features__Attachments-and-Skills.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddyapp/features/Attachments-and-Skills",
-      "hash": "1f3cacd0c140e0850b266967b8ccb7eb9d298ce69407743614e6f2e72aa343f4",
-      "last_updated": "2026-12-21T20:56:40.012420",
+      "hash": "d35173455ce1a78c9b2fb744ebc97ef3b3e9f2e07776520d22778a0b78407c61",
+      "last_updated": "2026-12-22T10:03:14.929250",
       "source": "codebuddy"
     },
     "workbuddyapp__features__Auto.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddyapp/features/Auto",
-      "hash": "6cfef2b24d3e24f72da3ec4173baa797a3c1b72a6f9f2433404c7ca30c8b7b05",
-      "last_updated": "2026-12-21T20:56:41.247410",
+      "hash": "467c11a0229e905530779b7028a267032de718a135675a720a9f656616467abf",
+      "last_updated": "2026-12-22T10:03:15.960025",
       "source": "codebuddy"
     },
     "workbuddyapp__features__Create-Task.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddyapp/features/Create-Task",
-      "hash": "5c1fcc2bdadd3a4fd535a56e1c09392e37357d145357db23cbbba75b71eedc52",
-      "last_updated": "2026-12-21T20:56:42.307437",
+      "hash": "ff56315e16c2d14c8609f48595d102653d03c1efbd2aabfbc73b6d1c020fe7e7",
+      "last_updated": "2026-12-22T10:03:17.000726",
       "source": "codebuddy"
     },
     "workbuddyapp__features__Expert.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddyapp/features/Expert",
-      "hash": "c639969608e0943a0548f0efdca25f31edfa7f7f2af4e82998d4b2d6d97f090c",
-      "last_updated": "2026-12-21T20:56:43.335187",
+      "hash": "7375f3693c297460c26a552cef1bfcdabf04a351b163859407addb16e1bdcfe8",
+      "last_updated": "2026-12-22T10:03:18.035026",
       "source": "codebuddy"
     },
     "workbuddyapp__features__Homepage.md": {
@@ -1502,62 +1502,62 @@
     },
     "workbuddyapp__features__Model.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddyapp/features/Model",
-      "hash": "a9d40abb34580055bc6c8665f4a5886d2c6024a71177cf11e017243d7c2b517e",
-      "last_updated": "2026-12-21T20:56:45.997956",
+      "hash": "bc2c5c6298a99ebd709e6f0338e04502f2089d5af395f8a2e6419513ee365ba3",
+      "last_updated": "2026-12-22T10:03:20.109924",
       "source": "codebuddy"
     },
     "workbuddyapp__features__Multidevice.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddyapp/features/Multidevice",
-      "hash": "be3be304576a5a8280ddf0ecd53913cc9d231acacd36c6d1acd82d98861a770e",
-      "last_updated": "2026-12-21T20:56:47.310794",
+      "hash": "78f0824133c9e7bc74e876d2c8724070aebc2200944562523f245ffb309893e8",
+      "last_updated": "2026-12-22T10:03:21.197971",
       "source": "codebuddy"
     },
     "workbuddyapp__features__Share.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddyapp/features/Share",
-      "hash": "4b8b13261256c395d77c41d13f6bcc72fd52c9daafe4b6d13698fbc35ea08e5e",
-      "last_updated": "2026-12-21T20:56:48.554686",
+      "hash": "9c21dc075164911c7178ded3570e0de8db159a91df83c4a9f00d38cb0c6211e5",
+      "last_updated": "2026-12-22T10:03:22.233391",
       "source": "codebuddy"
     },
     "workbuddyapp__features__Sidebar.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddyapp/features/Sidebar",
-      "hash": "73be85462ca89c4f8625468608ca0e773cd88f3acd411ef4fc57924ca8379c41",
-      "last_updated": "2026-12-21T20:56:49.562614",
+      "hash": "fe06d644672dcaa3817379c5979de70ad345fd0b2c2a8fbe3fe06ccfc2c29ba6",
+      "last_updated": "2026-12-22T10:03:23.282297",
       "source": "codebuddy"
     },
     "workbuddyapp__features__Task-Execution.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddyapp/features/Task-Execution",
-      "hash": "296c293a13a3944e8f2e74aa3ca42d719d9cd1c2d0b91cecd31cc57aea3edbf1",
-      "last_updated": "2026-12-21T20:56:50.813172",
+      "hash": "cc07c41903807850a53219623c616f7be450db321d8f7590ba46ae4470874004",
+      "last_updated": "2026-12-22T10:03:24.312131",
       "source": "codebuddy"
     },
     "workbuddyapp__features__WeChat-Open.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddyapp/features/WeChat-Open",
-      "hash": "c906fe3fba979b3ff992058cf5b698b24abdd76466609cbf7b4bc43efc4d9f4b",
-      "last_updated": "2026-12-21T20:56:52.089487",
+      "hash": "a2867a2ef4abc3ce185ceb629ba830c3cfdf43ed196bc2807f112ba082942546",
+      "last_updated": "2026-12-22T10:03:25.368335",
       "source": "codebuddy"
     },
     "workbuddymini__features__Attachments-and-Skills.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddymini/features/Attachments-and-Skills",
-      "hash": "87544e854f8251505d46bdcd86f5541cd9885997723ba714e3297e36de83a4b4",
-      "last_updated": "2026-12-21T20:56:53.319365",
+      "hash": "35af614e309a0ca4bcbff04d7b64a8bc09bf7e3464c9b6c68b8f58f05f78ff6f",
+      "last_updated": "2026-12-22T10:03:26.408510",
       "source": "codebuddy"
     },
     "workbuddymini__features__Auto.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddymini/features/Auto",
-      "hash": "50145d916cdf940b2ddf8ab3b12fe1c0d057542573fb2a37ab4d8bb194074c2c",
-      "last_updated": "2026-12-21T20:56:54.557900",
+      "hash": "dfa0fd171241deae04f6a80cca2337463db8a0b3459b7885589112471fd40332",
+      "last_updated": "2026-12-22T10:03:27.439876",
       "source": "codebuddy"
     },
     "workbuddymini__features__Create-Task.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddymini/features/Create-Task",
-      "hash": "6c843ab21cb8782a3030bdb5638879c236ee9154614558402b952cd6c6ded8b9",
-      "last_updated": "2026-12-21T20:56:55.592134",
+      "hash": "6b43d63972c3928c1c923f9348f212bd080c1543969f6a1c116b8ed212ed5ec3",
+      "last_updated": "2026-12-22T10:03:28.474980",
       "source": "codebuddy"
     },
     "workbuddymini__features__Expert.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddymini/features/Expert",
-      "hash": "4a7c16df0328fd7512be24294b4c182ce9b788775627e47e864c23e62fe24100",
-      "last_updated": "2026-12-21T20:56:56.866239",
+      "hash": "4c97975ab1e636430db877f10d79088882d23145f6bfcac889e9da86d272adca",
+      "last_updated": "2026-12-22T10:03:29.518308",
       "source": "codebuddy"
     },
     "workbuddymini__features__Homepage.md": {
@@ -1568,62 +1568,62 @@
     },
     "workbuddymini__features__Multidevice.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddymini/features/Multidevice",
-      "hash": "5574b2319ead657978d5105de11a0380832139b5f49b3401d9df549d738f7868",
-      "last_updated": "2026-12-21T20:56:59.338770",
+      "hash": "2d492ee07df6ba5651306204b762e534384a917d7c4c498c6c2c38d981eecabf",
+      "last_updated": "2026-12-22T10:03:31.846686",
       "source": "codebuddy"
     },
     "workbuddymini__features__Select-Model.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddymini/features/Select-Model",
-      "hash": "d07a621b3c52666b6f38ca34b0509514bd9fabd26caeb100da66ea5a52048f6d",
-      "last_updated": "2026-12-21T20:57:00.856158",
+      "hash": "3d6a67439708c68dbf28941b0feb287dc3218d90fda2518a24805f5f7f137c9f",
+      "last_updated": "2026-12-22T10:03:32.880792",
       "source": "codebuddy"
     },
     "workbuddymini__features__Settings.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddymini/features/Settings",
-      "hash": "74e9fb1250d54b710435f86634093ca700937a3c676ff06edd71ae9be4930e23",
-      "last_updated": "2026-12-21T20:57:02.079639",
+      "hash": "58cff60934e933f336619cc7e1c6355437fc8c2e00c42f6910a295f8d8762d44",
+      "last_updated": "2026-12-22T10:03:33.927070",
       "source": "codebuddy"
     },
     "workbuddymini__features__Share.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddymini/features/Share",
-      "hash": "63eba77b5f48f14e2a0be2efcb9d699ddcfc206cce0372aa056c06d53b9b4851",
-      "last_updated": "2026-12-21T20:57:03.090970",
+      "hash": "3783ab2fc693f9376a4e9f54cc1f5cfcc52f21b146db17ae2c2b09bda354c35f",
+      "last_updated": "2026-12-22T10:03:34.987326",
       "source": "codebuddy"
     },
     "workbuddymini__features__Sidebar.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddymini/features/Sidebar",
-      "hash": "befea1fd8d49e511610bc1a0f6e2f3eb1db9968aff21484760f39188b3148daf",
-      "last_updated": "2026-12-21T20:57:04.207189",
+      "hash": "0d78496729e2ca8417deac73ed196f05c8d83f9e6d319329eefb24605a8c13d9",
+      "last_updated": "2026-12-22T10:03:36.018968",
       "source": "codebuddy"
     },
     "workbuddymini__features__Task-Execution.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddymini/features/Task-Execution",
-      "hash": "013720ca762d516e053749a5a1de8a83f6e039df002a007ec65c592ab7327b50",
-      "last_updated": "2026-12-21T20:57:05.439005",
+      "hash": "cf48fbe016e087857da717a87782bac0e8c5de2e69ee7ea92484c5560b55ce20",
+      "last_updated": "2026-12-22T10:03:37.181961",
       "source": "codebuddy"
     },
     "workbuddymini__features__WeChat-Open.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddymini/features/WeChat-Open",
-      "hash": "724e3e2b39e8cecc4d973fbfc6661867ed7886acfe85e0f68d5791c2f1521aaf",
-      "last_updated": "2026-12-21T20:57:06.662586",
+      "hash": "6ab20edd626d9b21a949f86600121d8ed1f7a08daf780c362e895a822908e69b",
+      "last_updated": "2026-12-22T10:03:38.246443",
       "source": "codebuddy"
     },
     "workbuddymini__quick-start__Overview.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddymini/quick-start/Overview",
-      "hash": "c4eb04df0f3fc76b05ca0bacd168374d4c890fec64456232ff08b3b79941b2b4",
-      "last_updated": "2026-12-21T20:57:07.897076",
+      "hash": "107c96d3c7f8869a8318d8c1e9d339c955411d51b9d06a5234d543c0ab363964",
+      "last_updated": "2026-12-22T10:03:39.280678",
       "source": "codebuddy"
     },
     "workbuddymini__quick-start__Quickstart.md": {
       "original_url": "https://www.codebuddy.cn/docs/workbuddymini/quick-start/Quickstart",
-      "hash": "fb3f11684c0a914ffb4dc066c5f4ecee4f0b8372a6e88cbff2b3442516b67120",
-      "last_updated": "2026-12-21T20:57:09.124384",
+      "hash": "0f933c484954226f39fc825998ba81e8168448c63e5e1637245c85dadf43822a",
+      "last_updated": "2026-12-22T10:03:40.513882",
       "source": "codebuddy"
     }
   },
   "fetch_metadata": {
     "source_name": "codebuddy",
-    "last_fetch_completed": "2026-12-22T02:48:45.403920",
+    "last_fetch_completed": "2026-12-22T10:03:40.513990",
     "docs_root_url": "https://www.codebuddy.cn/docs",
     "pages_discovered": 295,
     "pages_fetched_successfully": 270,
@@ -1658,7 +1658,7 @@
     "total_files": 270,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-22T02:48:45.403941",
+  "last_updated": "2026-12-22T10:03:40.514006",
   "base_url": "https://raw.githubusercontent.com/zhalice2011/claude-code-docs/main/docs/codebuddy/",
   "github_repository": "zhalice2011/claude-code-docs",
   "github_ref": "main",

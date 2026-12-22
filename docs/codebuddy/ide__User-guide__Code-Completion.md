@@ -143,19 +143,15 @@ json
 
 ## IDE 设置配置
 
-您也可以通过 IDE 设置面板配置代码补全：
+点击右上方头像图标，选择 **WorkBuddy Code 设置** \> **编辑器与代码** \> **编辑与补全**面板配置代码补全。
 
-1. 点击侧边栏或状态栏中的 WorkBuddy Code 图标
-2. 打开设置
-3. 导航到 **Tab** 部分
+![图片说明](https://download.codebuddy.cn/web/docs/67dbf1f56661a3a7890da42b280925bbf9fe053c/docs/static/code-completion-1.BIUkF-67.png)
 
-![alt text](https://download.codebuddy.cn/web/docs/aace49afc2c80b06bccf1bc602055feeaffc4bd6/docs/static/ide-settings-tab.DIExMfnu.png)
+Tab 补全设置页面提供：
 
-Tab 设置页面提供：
-
-- **Auto Completion**：切换开关以启用/禁用实时代码补全
-- **Language Rules**：配置各个语言是否启用自动补全。语言级别的规则会覆盖全局设置——即使 Auto Completion 关闭，在此处明确启用的语言仍会提供补全
-- **Generation Preference**：选择智能模式（基于上下文的多行补全）或单行模式
+- **自动代码补全**：切换开关以启用/禁用实时代码补全
+- **生成偏好**：选择智能模式（基于上下文的多行补全）或单行模式
+- **语言规则**：配置各个语言是否启用自动补全。语言级别的规则会覆盖全局设置——即使 Auto Completion 关闭，在此处明确启用的语言仍会提供补全
 
 ## 快捷键参考
 
