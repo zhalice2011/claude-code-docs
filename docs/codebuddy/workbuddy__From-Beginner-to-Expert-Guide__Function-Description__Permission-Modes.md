@@ -12,7 +12,7 @@ WorkBuddy 可以帮你读写文件、整理目录、生成文档，也可以在�
 
 任务运行过程中也可以切换。切换成功后，当前任务的后续操作会立即按新权限的沙箱规则判断，不需要先发送下一条消息：切到完全访问后，后续操作不再逐步确认；切回默认权限后，后续操作恢复默认的确认和拦截规则。本轮中已确认放行的临时授权会保留。
 
-![权限切换入口与状态面板](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/permission-menu.D2eTfMb0.png)
+![权限切换入口与状态面板](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/permission-menu.D2eTfMb0.png)
 
 ### 默认权限
 
@@ -77,7 +77,7 @@ WorkBuddy 可以帮你读写文件、整理目录、生成文档，也可以在�
 
 在默认权限下遇到权限确认弹窗时，也可以从弹窗底部的提示直接开启，确认内容相同，详见「权限确认与处理」。
 
-![完全放开确认弹窗](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/full-access-confirm.DJ7-S_dk.png)请谨慎开启
+![完全放开确认弹窗](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/full-access-confirm.DJ7-S_dk.png)请谨慎开启
 
 允许完全访问不等于更安全，也不会自动帮你判断所有风险。它只是把确认环节交给 AI 自动通过。建议只在完全可信的任务、隔离环境或临时测试目录中使用，例如 Docker、虚拟机、一次性工作目录。
 
@@ -139,7 +139,7 @@ WorkBuddy 可以帮你读写文件、整理目录、生成文档，也可以在�
 
 该提示只在本机任务中、且当前尚未处于完全访问时显示；输入框权限入口不可用的任务（例如云端任务）不会显示。
 
-![权限确认弹窗底部「可开启完全访问」提示位置（带红框标注）；素材来源：5.12.0 客户端实际界面截图，需脱敏](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/permission-modes-1.D9Q67j2y.png)
+![权限确认弹窗底部「可开启完全访问」提示位置（带红框标注）；素材来源：5.12.0 客户端实际界面截图，需脱敏](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/permission-modes-1.D9Q67j2y.png)
 
 收到确认提示后，建议先检查以下信息：
 
@@ -189,7 +189,7 @@ WorkBuddy 可以帮你读写文件、整理目录、生成文档，也可以在�
 
 为避免工作区中的配置在未经你确认时自动执行命令，WorkBuddy 在首次打开包含开发配置目录（如 `.codebuddy`）且尚未加入信任白名单的工作区时，会弹出安全信任弹窗。弹窗会提示触发信任检查的开发配置目录类型。
 
-![工作区信任弹窗](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/permission-trust-dialog.10WwIPLF.png)
+![工作区信任弹窗](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/permission-trust-dialog.10WwIPLF.png)
 
 ### 信任工作区
 
@@ -199,11 +199,11 @@ WorkBuddy 可以帮你读写文件、整理目录、生成文档，也可以在�
 
 选择**以「受限模式」打开**时，工作区仍可打开，你依然可以浏览、搜索和编辑文件，但 WorkBuddy 进入受限模式：不扫描或运行工作区配置目录下的文件，不自动加载其中的设置、规则、命令或脚本，也不自动启动依赖工作区内容的 Agent、工具、技能或插件能力。
 
-![受限模式已启用弹窗](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/permission-restricted-dialog.C6WXzKm_.png)
+![受限模式已启用弹窗](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/permission-restricted-dialog.C6WXzKm_.png)
 
 受限模式会持续显示在界面上。需要恢复完整能力时，可通过提示中的入口信任该工作区，解除限制并将该工作区加入信任白名单；信任在当前轮次会话及后台子任务执行完成后生效。
 
-![界面上的受限模式标识](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/permission-restricted-badge.CeiZ7ysN.png)
+![界面上的受限模式标识](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/permission-restricted-badge.CeiZ7ysN.png)
 
 注意
 
@@ -261,7 +261,7 @@ HTTP 类 MCP（http / remote / SSE）的远端连接同样受域名规则管控�
 
 除了规则类的确定性拦截，安全中心还提供基于 AI 判断的**安全防护**，位于安全中心的「AI 安全防护」分组，包含三个开关，**默认全部关闭**。开启任一开关时会有确认弹窗说明其作用。
 
-![安全中心「AI 安全防护」分组](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/permission-ai-security.B6eOQJ1R.png)
+![安全中心「AI 安全防护」分组](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/permission-ai-security.B6eOQJ1R.png)
 
 | 开关 | 作用 |
 | --- | --- |
@@ -301,7 +301,7 @@ TIP
 
 敏感保护**默认开启**，开启后使用敏感信息识别库自动识别并保护你的敏感信息（如密钥、凭证等）。点击**敏感保护**右侧的设置入口，可进入独立配置页，包含两个页签：
 
-![敏感保护设置入口](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/permission-sensitive-entry.5ibYcD1-.png)
+![敏感保护设置入口](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/permission-sensitive-entry.5ibYcD1-.png)
 
 **自动检测规则**
 
@@ -310,7 +310,7 @@ TIP
 - 支持按来源、状态筛选，及按名称 / 规则内容搜索；
 - 点击**添加检测规则**可自定义规则，保存时会自动校验规则正确性。
 
-![敏感保护自动检测规则](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/permission-sensitive.qr2AlxeJ.png)
+![敏感保护自动检测规则](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/permission-sensitive.qr2AlxeJ.png)
 
 **敏感数据管理**
 

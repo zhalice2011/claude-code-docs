@@ -18,7 +18,7 @@
 - 你配置的 MCP、Skill、Subagent 没有按预期使用
 - 最关键的是，它漏掉了优惠券功能
 
-![AI开发痛点场景图](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/AI%E5%BC%80%E5%8F%91%E7%97%9B%E7%82%B9%E5%9C%BA%E6%99%AF%E5%9B%BE.B2vs2hm8.png)
+![AI开发痛点场景图](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/AI%E5%BC%80%E5%8F%91%E7%97%9B%E7%82%B9%E5%9C%BA%E6%99%AF%E5%9B%BE.B2vs2hm8.png)
 
 **问题的根源**：AI 收到指令就立即动手，缺少对齐需求、拆解任务、确认方向的**规划**环节。
 
@@ -45,7 +45,7 @@
 
 计划模式下 AI 只调研、不修改项目代码。为此，权限档会固定为「默认权限」，退出计划模式后恢复你原来的选择。
 
-![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/plan-mode-1.DCmAEOul.png)
+![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/plan-mode-1.DCmAEOul.png)
 
 ### 2\. 调研与澄清
 
@@ -56,7 +56,7 @@ AI 会先阅读相关代码、文档和配置，必要时把调研工作交给�
 - 每个问题提供候选选项，也可以自己输入答案。
 - 多个问题可以逐题作答后统一提交，也可以跳过。
 
-![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/plan-mode-2.CXYUwQtP.png)
+![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/plan-mode-2.CXYUwQtP.png)
 
 **小贴士**：澄清问题的回答质量直接影响计划的准确性，尽量给出明确的取舍。
 
@@ -64,7 +64,7 @@ AI 会先阅读相关代码、文档和配置，必要时把调研工作交给�
 
 调研完成后，AI 会把实施计划写成 Markdown 文件，对话中会出现计划卡片。点击卡片右下角的「查看计划」可以在编辑器中打开计划，以预览或源码方式阅读，也可以直接修改计划内容。
 
-![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/plan-mode-4.BydQSUt-.png)
+![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/plan-mode-4.BydQSUt-.png)
 
 计划通常包括：
 
@@ -97,13 +97,13 @@ AI 会先阅读相关代码、文档和配置，必要时把调研工作交给�
 
 确认计划无误后，点击**开始执行**，会话自动切回「标准模式」开始实施，并沿用你进入计划模式前选择的权限。执行进度以任务列表的形式显示在对话中，完成的步骤会被勾选。执行过程中仍可以随时补充要求或纠正方向，见 [对话协作](./../User-guide/Collaboration)。
 
-![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/plan-mode-6.BQY9Mwwb.png)
+![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/plan-mode-6.BQY9Mwwb.png)
 
 ### 6\. 查看结果
 
 执行完成后，可以在输入框上方的文件变更列表中逐个查看改动，保留或撤销。
 
-![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/plan-mode-7.BCYxgl8R.png)
+![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/plan-mode-7.BCYxgl8R.png)
 
 ## 计划文件保存在哪里
 

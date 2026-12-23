@@ -6,11 +6,11 @@
 
 - 打开 WorkBuddy Code IDE，右上角图标分别对应终端和右侧对话窗口打开与关闭。
 
-![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/quickstart-5.BOpL_0MO.png)
+![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/quickstart-5.BOpL_0MO.png)
 
 - 根据实际情况选择创建一个新的项目，或打开已存在的项目。
 
-![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/quickstart-4.DW8a6zqw.png)
+![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/quickstart-4.DW8a6zqw.png)
 
 - 创建新项目：点击**新建文件夹** ,支持在系统用户目录中创建一个新项目。
 - 打开已存在的项目：点击**打开文件夹**，将会在本地打开一个已存在的项目。
@@ -30,6 +30,6 @@
 	```
 	3. 点击**克隆 Git 仓库**，输入 URL，然后选择克隆项目存放的目录即可。
 	
-	![图片说明](https://download.codebuddy.cn/web/docs/73283db1cf31c98ed11eb528c5bf329f7bacb42b/docs/static/quickstart-6.CByverGD.png)
+	![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/quickstart-6.CByverGD.png)
 
 至此，您就可以开启编码之旅。
