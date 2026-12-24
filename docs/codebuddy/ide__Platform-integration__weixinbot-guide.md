@@ -19,15 +19,15 @@
 
 1. 点击**WorkBuddy Code IDE**右上角的**工作台**，进入 WorkBuddy Code 工作台界面。
 
-![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/weixinbot-guide-1.DZxTrf7M.png)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/weixinbot-guide-1.DZxTrf7M.png)
 
 2. 在左侧 Buddy 栏点击齿轮图标，进入设置页面。
 
-![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/weixinbot-guide-3.CDhLH7PG.png)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/weixinbot-guide-3.CDhLH7PG.png)
 
 3. 在列表中找到「微信机器人」，点击右侧的「配置」按钮。
 
-![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/weixinbot-guide-4.fA13Jw9m.png)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/weixinbot-guide-4.fA13Jw9m.png)
 
 ### 等待二维码生成
 
@@ -37,7 +37,7 @@
 
 二维码生成后会直接显示在卡片下方。打开手机微信，扫描该二维码即可完成绑定。
 
-![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/weixinbot-guide-5.gkmbvBWm.png)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/weixinbot-guide-5.gkmbvBWm.png)
 
 注意
 
@@ -47,7 +47,7 @@
 
 扫码完成后，卡片状态会变为「已连接」。如果后续需要更换账号，可以点击「断开」后重新绑定。
 
-![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/weixinbot-guide-6.CT31bUTq.png)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/weixinbot-guide-6.CT31bUTq.png)
 
 ## 开始使用
 

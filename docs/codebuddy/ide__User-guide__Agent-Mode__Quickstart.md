@@ -10,13 +10,13 @@
 
 ② 在 IDE 首页底部点击**进入工作台**。无需先打开项目，新建任务时再选择工作空间即可。
 
-![IDE 首页的两个入口，① 右上角的工作台，② 底部的进入工作台](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/quickstart-2.DhzVI-hX.png)
+![IDE 首页的两个入口，① 右上角的工作台，② 底部的进入工作台](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/quickstart-2.DhzVI-hX.png)
 
 如果你的 IDE 首页是双栏布局，点击右侧「工作台」下方的**开始工作**。
 
 如果出现登录页，点击**登录**并按提示完成登录。使用 AI 模型时请保持网络连接。
 
-![工作台登录页中的登录按钮](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/quickstart-3.BdvIt7GL.png)
+![工作台登录页中的登录按钮](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/quickstart-3.BdvIt7GL.png)
 
 ## 发起第一个任务
 
@@ -25,7 +25,7 @@
 3. 在输入框中说明要改什么、修改范围和验收标准。输入 `@` 可以引用项目文件。
 4. 按 `Enter` 或点击发送按钮。智能体开始执行后，你可以在会话区查看进度、确认操作或补充要求。
 
-![工作台新建任务页，输入框下方可选择工作空间](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/quickstart-4.BdPDIHg9.png)
+![工作台新建任务页，输入框下方可选择工作空间](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/quickstart-4.BdPDIHg9.png)
 
 ## 跟进任务并验证结果
 

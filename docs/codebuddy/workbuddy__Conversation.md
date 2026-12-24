@@ -2,20 +2,19 @@
 
 任务创建后，您可以在对话区域与 WorkBuddy 持续交流，通过发送需求、补充要求和追问结果，逐步推进任务。您还可以上传文件、引用表格、组件为任务补充上下文，并随时查看任务的执行过程。
 
-![任务对话界面](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/conversation-1.DdhvFsEB.png)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/conversation-3.D5ibCbKC.png)
 
 ## 认识任务对话界面
 
 对话区顶部除了显示当前任务标题，还提供一些常用操作。
 
-![对话区顶部操作入口](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/conversation-2.SDHNv_03.png)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/conversation-6.DFW29Ov3.png)
 
 从左到右依次是：
 
-1. **在 WorkBuddy Code 打开**：用 WorkBuddy Code 打开当前任务的工作空间，继续代码开发（本地已安装 WorkBuddy Code 且任务为代码开发模式时显示）。
-2. **对话内搜索**：输入关键词快速查找目标对话内容。
-3. **分享任务**：自动生成公开链接，分享到任意渠道。
-4. **显示详情面板**：打开右侧边栏，支持查看产物、全部文件、对话过程中的文件变更和内置浏览器。
+1. **对话内搜索**：输入关键词快速查找目标对话内容。
+2. **分享任务**：自动生成公开链接，分享到任意渠道。
+3. **打开右侧面板**：打开右侧边栏，支持查看产物、全部文件、对话过程中的文件变更和内置浏览器。
 
 ## 继续推进当前任务
 
@@ -33,7 +32,7 @@
 
 模型正在执行任务时，您可以继续发送消息，无需等待上一轮回复结束。新消息会进入输入框上方的**队列**，等待当前一轮输出结束后依次处理。
 
-![执行中继续发送：消息进入输入框上方的队列](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/conversation-queue.B_XM2oXw.png)
+![执行中继续发送：消息进入输入框上方的队列](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/conversation-queue.B_XM2oXw.png)
 
 队列中的消息支持**编辑**、**删除**和拖动排序。点击发送按钮可立即发送消息，引导当前会话，但不会打断正在进行的模型输出。
 
@@ -61,7 +60,7 @@
 
 鼠标悬停在你发送的某条消息上，消息下方会出现**复制**、**回退**、**编辑**三个按钮。点击**回退**（悬停提示「将对话及产物回退到此消息前」），对话内容和产物会一起回到这条消息之前的状态，这条消息及之后的内容都会从对话中移除。
 
-![悬停在你发送的消息上，出现复制、回退、编辑按钮](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/conversation-rewind-entry.DqdLV2UA.png)
+![悬停在你发送的消息上，出现复制、回退、编辑按钮](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/conversation-rewind-entry.DqdLV2UA.png)
 
 回退不会让 WorkBuddy 重新生成内容，只是退回去。如果需要在退回后改写这条消息，请使用下面的「编辑」。
 
@@ -77,7 +76,7 @@
 | 整个对话没有产物版本 | 当前对话无产物版本，回退将仅回退对话内容 | 只回退对话内容，产物保持不变 |
 | 其他情况 | 将对话回退到此消息前？ | 回退对话内容 |
 
-![回退确认框：将对话回退到此消息前](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/conversation-rewind-confirm.BsbFF0eD.png)
+![回退确认框：将对话回退到此消息前](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/conversation-rewind-confirm.BsbFF0eD.png)
 
 确认框列出产物时，每个产物后面会标明处理方式：
 
@@ -101,11 +100,11 @@
 
 点击消息下方的**编辑**，消息会变成可编辑状态，输入框下方提示「编辑后将从此处重新开始对话，产物也将回退至此信息前版本」。修改内容后点击**发送**，WorkBuddy 会从这条消息开始重新处理。
 
-![悬停在消息上，点击编辑按钮](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/conversation-edit-entry.QhPkjapU.png)
+![悬停在消息上，点击编辑按钮](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/conversation-edit-entry.QhPkjapU.png)
 
 点击**取消**则放弃修改。
 
-![编辑状态：输入框下方提示，修改后点击发送](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/conversation-edit-box.DAgv-Qih.png)
+![编辑状态：输入框下方提示，修改后点击发送](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/conversation-edit-box.DAgv-Qih.png)
 
 编辑框下方的提示是通用说明，点击**发送**之前不会弹出任何确认框。点击发送后，WorkBuddy 会先检查这条消息之后是否改动过产物：只有改动过，才会弹出「是否回退产物历史版本？」，说明为「选择回退产物，将基于本条消息前的版本进行修改；不选择回退，则从最新版开始编辑」。确认框里会列出受影响的产物及状态，状态含义同上表。你可以选择：
 
@@ -123,7 +122,7 @@
 
 对最后一条回复不满意时，可以让 WorkBuddy 重新生成。鼠标悬停在最后一条回复下方，点击**刷新**（悬停提示「点击将重新生成会话和产物，请谨慎操作」）。
 
-![最后一条回复下方的刷新按钮](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/conversation-regenerate.CakXph0P.png)
+![最后一条回复下方的刷新按钮](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/conversation-regenerate.CakXph0P.png)
 
 - 只有**最后一条**回复有这个按钮，之前的回复和执行过程中的内容没有；
 - 刷新会重新生成这条回复及其产物；如果这一轮改动过产物，同样会弹出「是否回退产物历史版本？」，可选择**取消**、**不回退** 或**回退**，含义同「编辑」；没有改动过产物时直接重新生成；
@@ -159,18 +158,18 @@ WorkBuddy 会基于之前的对话上下文继续处理，无需重复描述背�
 
 1. 在模型回复中**选中要引用的文本**，选区上方会出现操作栏；
 
-![选中文本后，选区上方出现操作栏，提供「复制」与「添加到对话」](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/conversation-quote-actionbar.Df5p9YNH.png)
+![选中文本后，选区上方出现操作栏，提供「复制」与「添加到对话」](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/conversation-quote-actionbar.Df5p9YNH.png)
 2. 点击**添加到对话**，选中的内容会作为一条**引用**加入输入框；
 3. 此时选中内容旁会出现**批注输入框**（选填），可以写下想让 WorkBuddy 怎么改，也可以不写、直接在输入框里继续补充；
 
-![点击后可在选区旁填写批注（选填），确认即加入输入框](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/conversation-quote-annotation.tjsvmGP9.png)
+![点击后可在选区旁填写批注（选填），确认即加入输入框](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/conversation-quote-annotation.tjsvmGP9.png)
 4. 鼠标悬停在引用上，可以查看被引用的**完整原文**（有批注时一并显示）。
 
 #### 引用表格
 
 在 WorkBuddy 对话中，将鼠标悬停在 Markdown 表格上，右上角会显示操作图标。点击「添加到对话」，即可将当前表格添加到输入框作为引用，方便基于表格内容继续提问或分析。
 
-![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/conversation-4.CLjCiFH6.png)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/conversation-4.CLjCiFH6.png)
 
 此外，生成的表格还支持以下操作：
 
@@ -182,7 +181,7 @@ WorkBuddy 会基于之前的对话上下文继续处理，无需重复描述背�
 
 在 WorkBuddy 对话中展示图表、数据可视化或其他组件时，可以点击组件顶部的**添加到对话**图标，将当前组件添加到输入框作为引用，方便基于组件内容继续提问或分析。添加成功后，组件原位置会显示**已添加到对话**。
 
-![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/conversation-5.BeyCTVM4.png)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/conversation-5.BeyCTVM4.png)
 
 此外，组件还支持以下操作：
 
@@ -202,6 +201,65 @@ TIP
 - 可以连续添加多个引用，文本、表格和组件可以混合添加到同一条消息中。
 - 每条引用都提供独立的删除入口，删除后，输入框中对应的引用标识也会同步移除。
 - 可以只发送引用，不补充文字。发送后，引用的原文及批注会一并提供给模型。
+## 从某条回复创建新对话
+
+在 WorkBuddy 中，您可以根据不同的使用场景，从当前对话延伸出新的对话。提供两种方式：
+
+- **开始新对话**：从指定回复处创建新的对话分支，适合希望沿着不同方向继续探索、保留原对话记录，或对同一问题尝试不同方案的场景。新对话会出现在任务列表中，与原对话相互独立。
+- **临时对话**：在当前任务中打开一个临时对话标签，适合针对某段内容或某个问题快速提问，不打断主对话。临时对话不会出现在任务列表中，关闭标签后即删除。
+
+两者都会继承创建时主对话已有的上下文，并与主对话共用工作空间，但对话记录的管理方式和使用场景有所不同。
+
+### 开始新对话
+
+在本地任务中，您可以从某条回答创建新的对话分支。新对话保留分叉位置之前的问答和产物，原对话保持不变。
+
+- **从回答创建**：点击回答下方的**从此处开始新对话**按钮。
+
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/conversation-10.g_OZPuH6.png)
+
+- **通过命令创建**：在输入框中输入 `/`，选择 **`/fork`** 创建分支。该指令不会作为消息发送，且以当前对话的完整问答和产物为分叉依据。
+
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/conversation-11.afDkRhwG.png)
+
+创建成功后，任务列表会新增一条对话，按「(1\) 原任务名」命名，后续分支依次编号。新对话会显示原会话入口，点击即可返回原对话；若原任务属于某个空间，新对话也会归入该空间。
+
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/conversation-12.Cs-Lp3IY.png)
+
+注意
+
+- 首次创建时会弹出确认框，说明新对话会保留截至分叉时点的问答、并与原对话共用工作区；「不再提示」默认勾选，确认后再次创建不再弹窗，取消或关闭不会创建新对话。
+- 新旧对话共用同一工作空间，不会新建独立工作空间，也不会复制产物文件。在任一对话中修改、覆盖或删除共享文件，另一对话看到的也会是变更后的文件；两条对话的记录本身相互独立。
+- 仅本地任务提供该能力，云端任务和项目任务不显示入口。
+### 临时对话
+
+临时对话显示在当前任务右侧栏，继承创建时的对话历史，并与主对话共用工作空间和产物。双方的对话记录相互独立，但文件和产物修改会实时共享，在任一对话中新建、修改或删除文件，另一对话也会同步体现。
+
+您可以通过以下方式打开临时对话：
+
+- **划选文字**：选中对话中的文字，在操作栏中点击**临时对话**，划选内容会作为引用添加到临时对话的输入框中，不会自动发送；可在引用后继续输入内容，点击发送后一并发出。
+
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/conversation-7.mcW0UgQe.png)
+
+- **输入框命令**：在输入框中输入 `/`，在命令列表中选择 **/临时对话**。
+
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/conversation-8.Ddlobjej.png)
+
+- **新标签页**：打开右侧结果区的空白标签页，点击**新建临时对话**，当前标签页原位变为临时对话，不另开标签。
+
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/conversation-9.VV6VtqLX.png)
+
+同一主对话同时只保留一个临时对话标签。再次通过以上入口触发时，会复用已打开的临时对话，不会重复创建；通过划选再次触发时，新划选的内容会追加为输入框中的引用。
+
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/conversation-13.7IcO7cHW.png)
+
+此外，临时对话在使用和管理上还有一些限制：
+
+- 其对话能力与主对话一致，但不支持再次创建临时对话，也不提供**查看所有产物**入口。
+- 临时对话不会显示在任务列表中，只要未关闭对应标签，即使切换任务或重新打开 WorkBuddy，对话内容也会保留。
+- 关闭标签后，对话记录将被删除且无法恢复。
+- 仅 WorkBuddy 客户端中基于本地工作空间的会话支持临时对话。
+
 ## 查看执行进度与控制任务
 
 ### 查看执行过程
@@ -217,7 +275,7 @@ WorkBuddy 在执行任务时，会把关键步骤和结果展示在对话区中�
 
 这样做的好处是，您不需要离开当前任务，就能在同一处持续查看输入、过程和输出。
 
-![执行过程中的阶段说明与消耗展示](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/conversation-exec-progress.DHoekDQp.png)
+![执行过程中的阶段说明与消耗展示](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/conversation-exec-progress.DHoekDQp.png)
 
 ### 查看工具截图与读图过程
 
@@ -237,7 +295,7 @@ WorkBuddy 在执行任务时，会把关键步骤和结果展示在对话区中�
 
 对话较长时，对话区右侧会出现一条竖向的刻度导航，每一条刻度对应你发出的一条提问，当前所在的提问刻度更长、颜色更深。它和顶部的**历史提问**作用相同，但不用点按钮，更容易在长对话中定位：
 
-![鼠标移到对话右侧的刻度导航上，展开提问列表](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/conversation-question-nav.Bx46-ugK.png)
+![鼠标移到对话右侧的刻度导航上，展开提问列表](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/conversation-question-nav.Bx46-ugK.png)
 
 - 鼠标移到刻度条上，会展开你发过的所有提问列表，只显示你的提问，不显示 WorkBuddy 的回复，过长的提问会被截断；
 - 点击列表中的任意一条提问（或直接点击刻度），对话区会定位到这一条；
@@ -257,7 +315,7 @@ WorkBuddy 在执行任务时，会把关键步骤和结果展示在对话区中�
 - 全部连接完成后，展示「所有 MCP 服务已就绪」；
 - 这段进度只在加载阶段临时出现，加载完成后就会从对话流中消失，不作为历史消息保留。
 
-![MCP 服务连接进度，显示已连接数与服务总数](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/conversation-mcp-loading.Bmrz04gS.png)
+![MCP 服务连接进度，显示已连接数与服务总数](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/conversation-mcp-loading.Bmrz04gS.png)
 
 并非所有 MCP 服务都提供交互界面，仅返回文字或文件结果的服务仍按原方式使用。
 

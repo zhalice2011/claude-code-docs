@@ -145,7 +145,7 @@ json
 
 点击右上方头像图标，选择 **WorkBuddy Code 设置** \> **编辑器与代码** \> **编辑与补全**面板配置代码补全。
 
-![图片说明](https://download.codebuddy.cn/web/docs/0c51fc12d075f6f1a097c6b451339dc4e9d2d46f/docs/static/code-completion-1.BIUkF-67.png)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/code-completion-1.BIUkF-67.png)
 
 Tab 补全设置页面提供：
 

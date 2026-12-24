@@ -35,20 +35,65 @@
 - 自动生成的交付文件
 - 引用来源
 
+### 查看所有产物
+
 点击**查看所有产物**，会在右侧打开新的空白标签页进行查看。
 
-![](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/results-1.DuIDw619.png)在标签页中，还可以切换视图或打开工具：
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/results-11.Bvdr6-ZI.png)
+
+在标签页中，还可以切换视图或打开工具：
 
 - **打开浏览器**：在内置浏览器中打开网页产物或网页链接。
 - **查看文件夹**：查看当前工作空间中的文件，详见[文件夹](#文件夹)。
 - **查看变更**：查看本次任务带来的文件修改，详见[变更](#变更)。
 - **打开终端**：打开终端标签页，执行命令行操作。
+- **新建临时会话**：在不打断主任务的情况下，就某段内容或某个问题快速提问，详见[临时对话](./Conversation#临时对话)。
+
+### AI 回复快捷操作区
+
+AI 回答下方提供操作栏，您可以对回答进行复制、评价、朗读、分享，也可以从当前回答创建新的对话分支。部分操作收纳在「···」更多菜单中。
+
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/results-12.RUM1sqDB.png)
+
+#### 快捷操作
+
+将鼠标悬停在 AI 回答下方的操作栏，可以使用以下功能：
+
+| 操作 | 说明 |
+| --- | --- |
+| 复制 | 复制当前 AI 回答内容。 |
+| 点赞 | 对回答表示认可，提供正向反馈。 |
+| 点踩 | 对回答表示不满意，需选择至少一个反馈原因；问题详情与图片为选填，可补充说明。 |
+| 朗读 | 语音播放当前回答内容。 |
+| 开始新对话 | 从当前回答创建新的对话分支，保留分叉前的问答与产物，原对话保持不变。详见[开始新对话](./Conversation#开始新对话) |
+| 分享 | 分享当前回答。 |
+
+**点踩反馈**
+
+点击「点踩」后会打开反馈弹窗，您可以选择不满意的原因（支持多选，至少选择一项），并补充问题详情或上传图片。
+
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/results-13.Dm8vlMMQ.png)
+
+- **问题详情**：选填，可直接输入文字，也可以粘贴图片（Ctrl/Cmd \+ V）、拖入图片或点击「上传图片」选择文件。
+- **图片限制**：最多上传 6 张图片，图片上传中或上传失败时无法提交，失败后可重试或删除。
+- **提交反馈**：点击**提交**完成反馈，提交成功后弹窗关闭并给出提示表示反馈成功。
+
+#### 更多操作
+
+点击操作栏中的「···」按钮，可以查看其他操作：
+
+| 操作 | 说明 |
+| --- | --- |
+| 复制消息 | 复制当前回答内容。 |
+| 重新生成 | 重新生成当前回答。 |
+| 提交反馈 | 对当前回答提交反馈。 |
+| 复制请求 ID | 复制当前请求的 ID，便于问题排查与反馈。 |
 
 ### 操作文件与链接
 
 查看结果中的文件、链接等内容时，可单击产物卡片右边的「⋯」按钮进行操作；也可以直接点击链接，自动在结果区展示内容。
 
-![结果内容操作菜单](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/conversation-link-context-menu.Bi45owNT.png)
+![结果内容操作菜单](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/conversation-link-context-menu.Bi45owNT.png)
 
 菜单项包括：
 
@@ -67,17 +112,17 @@
 - **智能打开**：本地预览在 WorkBuddy 内打开，其他在系统浏览器打开；
 - **外部打开**：所有链接在系统默认浏览器打开。
 
-![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/results-10.DSOZooYI.png)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/results-10.DSOZooYI.png)
 
 ### 播放视频号内容
 
 在输入框粘贴视频号链接后，链接会识别为「视频号图标 \+ 标题」的结构化卡片。
 
-![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/results-7.7xfZWBr7.png)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/results-7.7xfZWBr7.png)
 
 点击该卡片，视频号内容会在右侧结果区按网页形式展示，可直接点击播放，无需跳转到其他应用。
 
-![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/results-8.hFMFu8wA.webp)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/results-8.hFMFu8wA.webp)
 
 ### 查看图片
 
@@ -85,7 +130,7 @@
 
 点击对话中的图片，右侧会打开画布面板，方便集中查看和管理生成产物。
 
-![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/results-9.7Tg_LTxB.webp)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/results-9.7Tg_LTxB.webp)
 
 - **切换产物**：画布内单次展示一张产物。点击不同的图片或视频，可分别打开对应的画布页签，点击页签即可切换查看。
 - **画布操作**：画布顶部提供以下操作入口：
@@ -109,7 +154,7 @@
 
 发送文件到微信和企业微信需要当前设备已安装并登录对应的微信和企业微信客户端。
 
-![](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/results-2.nA1WpxNo.png)### 上传产物到云端
+![](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/results-2.nA1WpxNo.png)### 上传产物到云端
 
 支持上传到以下位置，上传后在其他端的应用内也可以查看：
 
@@ -122,7 +167,7 @@
 
 腾讯文档、ima 知识库与乐享知识库需完成授权后才能上传。尚未授权时，点击对应选项会引导你完成授权。
 
-![](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/results-3.CQtJWsUl.png)## 网页
+![](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/results-3.CQtJWsUl.png)## 网页
 
 如果任务生成的是网页、页面原型或本地启动的 Web 应用，您可以在内置浏览器中直接查看效果。
 
@@ -134,13 +179,13 @@
 
 这适合用于确认页面结构、样式和交互结果是否符合预期。
 
-![](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/results-4.CpC09pe6.png)产物栏支持同时打开**多个网页页签**：
+![](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/results-4.CpC09pe6.png)产物栏支持同时打开**多个网页页签**：
 
 - 网页产物打开时，导航栏右侧展示 **\+ 号按钮**，点击即可新建页签（默认为新标签页，可搜索或输入网址）；
 - 页签可点击切换、可单独关闭，每个页签保持**独立的浏览状态**（当前网址、前进 / 后退历史）；
 - 关闭当前页签后自动选中相邻页签；关闭全部页签后产物栏恢复默认状态。
 
-![多个网页页签](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/results-multi-browser.Csb5NPOL.png)
+![多个网页页签](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/results-multi-browser.Csb5NPOL.png)
 
 ## 文件夹
 
@@ -158,7 +203,7 @@
 - 对照不同文件之间的关系
 - 检查任务是否写入了正确的位置
 
-![](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/results-5.Bw1wefig.png)## 变更
+![](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/results-5.Bw1wefig.png)## 变更
 
 **变更**视图用于查看当前任务带来的文件修改，方便您在接受结果前先做一轮检查。
 
@@ -170,6 +215,6 @@
 
 如果任务涉及代码开发、脚本生成或配置调整，建议优先在这里确认改动是否符合预期。
 
-![](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/results-6.DeLbcRT6.png)## 声明
+![](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/results-6.DeLbcRT6.png)## 声明
 
 本节说明，构成[服务协议](https://rule.tencent.com/rule/202603180001)和[隐私保护](https://privacy.qq.com/document/preview/771d9a58551449e9a7e7445ebfe04966)指引的组成部分，具有同等法律效力。 如有不一致之处，以前述协议原文为准。

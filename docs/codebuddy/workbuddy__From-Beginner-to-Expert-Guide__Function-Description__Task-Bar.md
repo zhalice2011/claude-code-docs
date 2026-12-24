@@ -2,7 +2,7 @@
 
 新建任务栏是 WorkBuddy 创建和执行本地任务的工作入口，支持任务创建、任务配置和多种输入方式。
 
-![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/task-bar-3.hMpA-QqV.png)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-3.hMpA-QqV.png)
 
 ## 新建任务
 
@@ -10,12 +10,12 @@
 
 每个对话对应一个**独立任务**，任务之间互不影响，各自维护独立的工作空间与上下文。
 
-1. 在主界面点击**新建任务**（若未提前指定目录，系统自动创建独立工作目录）；
+1. 在主界面点击**新建任务**（若未提前指定目录，系统自动创建独立工作目录）。
 2. 输入任务内容、选择工作目录与模型后发送，即可开始执行。
 
 ### 执行任务
 
-发送任务后，WorkBuddy 会**直接进入对话页面**（没有「正在准备执行…」之类的 loading 过渡页），Agent 的接手与执行过程会在对话界面中实时呈现。
+发送任务后，WorkBuddy 会**直接进入对话页面**，Agent 的接手与执行过程会在对话界面中实时呈现。
 
 对话过程中，每条模型回复区域会显示**运行时间**：从你发出消息起计时，模型开始响应时即实时展示耗时，输出完成后定格为最终耗时，让你直观感知每轮对话的执行时长。
 
@@ -34,43 +34,18 @@
 
 ### 工作模式
 
-WorkBuddy 提供三种工作模式，可根据任务复杂程度和是否需要实际执行操作进行选择。
+WorkBuddy 提供两种工作模式，可根据是否需要实际执行操作进行选择。
 
-![工作模式菜单](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/task-mode-menu.C-D1U6_A.png)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-1.DUaf-Nxd.png)
 
 | 模式 | 说明 | 适用场景 |
 | --- | --- | --- |
 | **默认（Agent）** | 高效执行并完成你的任务指令，可修改文件 | 文档生成、表格处理、文件整理 |
-| **计划（Plan）** | 先规划任务，等你确认后再执行 | 多步骤任务、需审阅改动范围 |
 | **仅问答（Ask）** | 适合问问题、找思路，不做执行 | 了解内容、确认需求 |
 
 #### 默认（Agent）模式
 
-默认即为 **Agent** 模式。任务目标明确，希望直接得到结果时使用。在输入框左侧 **\+** 菜单中可开启「计划」或「仅问答」，两者互斥，关闭后自动回到默认模式；处于非默认模式时，输入框下方会显示对应的模式标识，点击标识上的 × 即可退出。
-
-#### 计划（Plan）模式
-
-Plan 模式的核心是「先出方案，再动手执行」。开启后，模型不会立刻产出最终结果，而是先补齐信息、给出一份可审阅的完整方案，等你确认后才开始执行——这样可以在几十秒内纠正方向，而不是等结果跑完才发现思路错了。
-
-**什么时候开 Plan：**
-
-| 建议开启 Plan | 用默认模式更快 |
-| --- | --- |
-| 任务要拆成多个步骤才能完成 | 单点问答：查数字、问概念、翻译 |
-| 需求比较模糊、有多种解法 | 明确的小改动 |
-| 关键前提条件尚未确定 | 已完全知道要什么，一句话可执行 |
-| 产出成本高，不想白跑 | 会话里的连续轻量追问 |
-
-一句话判断：如果「怎么做」比「做出来」更值得先讨论，就开 Plan 模式；只要一个答案，就用默认模式。
-
-**使用流程：**
-
-1. **开启 Plan**：在输入框 **\+** 菜单的「模式」中打开「计划 Plan」开关；
-2. **补充信息**：模型会围绕关键变量向你提问（如时间、预算、偏好），建议逐项回答而非跳过——信息越足，方案越贴合实际；全部跳过时模型会自行假设并在方案中标注；
-3. **审阅方案**：方案生成后，右侧面板可查看完整 Plan 内容；
-4. **确认执行**：
-	- **开始执行** — 按已确认方案生成对应计划或文件，执行阶段严格以方案为依据；
-	- **调整计划** — 直接说出修改点（删减 / 收窄 / 新增 / 调序 / 重来），模型重新输出，可反复迭代，确认前不会开始执行。
+默认即为 **Agent** 模式。任务目标明确，希望直接得到结果时使用。在输入框左侧 **\+** 菜单中可开启「仅问答」，关闭后自动回到默认模式；处于非默认模式时，输入框下方会显示对应的模式标识，点击标识上的 × 即可退出。
 
 #### 仅问答（Ask）模式
 
@@ -78,7 +53,58 @@ Plan 模式的核心是「先出方案，再动手执行」。开启后，模型
 
 建议
 
-日常任务直接使用默认（Agent）模式即可；需要先把控方案时开启「计划」，只咨询不执行时开启「仅问答」。处理重要文件前请先备份。
+日常任务直接使用默认（Agent）模式即可；只咨询不执行时开启「仅问答」。处理重要文件前请先备份。
+
+### 目标模式（/goal）
+
+目标模式适合项目开发、问题排查、批量文件整理等需要分步骤完成的任务。与默认模式（Agent）需要用户根据执行情况逐步提出指令不同，目标模式允许您预先设定一个明确的完成目标，由 WorkBuddy 围绕目标持续执行、评估进展并调整后续操作，直到目标达成或任务停止。
+
+#### 适用场景
+
+- **项目开发**：从项目初始化、功能实现到测试验证，按照预期目标逐步完成开发任务。
+- **问题排查**：分析问题原因、检查关联代码、修复问题并验证结果。
+- **批量文件整理**：按照指定规则批量检查、调整文件内容或目录结构，并验证处理结果。
+
+目标模式需要在默认（Agent）模式下使用，目前仅支持本地任务。
+
+#### 设置目标
+
+1. 在输入框中输入 `/`，在「指令」分组中选择**目标模式**，也可以直接输入 `/goal`。
+
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-12.Bb3tSddW.png)
+
+2. 输入具体、明确且可衡量的目标，避免使用「优化一下」「完善功能」等模糊表述。例如：
+
+bash
+```
+从空目录创建一个可运行的 Node.js CLI：完成初始化、实现 add/list 命令、补充测试和 README，并确保 npm test 通过
+```
+3. 发送后，目标即应用于当前会话，WorkBuddy 会立即开始执行，无需额外发送任务指令。
+
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-15.D9hNe01U.png)
+
+#### 管理目标
+
+目标设置后，您可以通过目标状态条跟踪执行进展。
+
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-22.CexX-luu.png)
+
+点击状态条可查看目标内容、当前状态和评估轮次，也可以通过状态条上的操作栏管理目标，根据任务进展暂停、恢复或修改目标。
+
+- **暂停 / 恢复目标**：任务暂时不需要继续执行时，点击暂停按钮；需要继续时，点击恢复按钮。
+
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-16.DRAwNpj5.png)
+
+- **编辑目标**：任务执行过程中，如果需要调整目标内容，可以点击编辑按钮修改目标，无需重新开始任务，已完成的工作和会话记录会保留。
+- **清除目标**：如果不再需要当前目标，点击清除按钮并确认，即可停止任务并删除目标。已完成内容和会话记录会保留。
+
+每个会话同时只能设置一个目标，设置与当前目标相同的条件时，不会重复创建目标。可以发送不带参数的 `/goal` 查看目标详情。
+
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-19.COo7zkbI.png)
+
+目标达成后，WorkBuddy 会提示「目标已达成。」并自动结束任务；经过多轮评估确认目标无法达成时，也会提示相应结果并停止执行。
+
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-23.C641-zZH.png)
 
 ### 切换模型
 
@@ -96,9 +122,9 @@ Plan 模式的核心是「先出方案，再动手执行」。开启后，模型
 
 ### 设置分组
 
-**使用前建议先设置分组。** WorkBuddy 将在同组中读取和保存文件。
+分组用于划分不同任务的文件工作空间，WorkBuddy 会在当前分组内读取和保存文件。建议按任务类型分别建立分组，例如 `发票整理`、`周报`、`待处理照片` 等，便于管理并降低误操作风险。
 
-![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/task-bar-4.CJ-QsUSW.png)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-4.CJ-QsUSW.png)
 
 什么是文件路径？
 
@@ -109,17 +135,13 @@ Plan 模式的核心是「先出方案，再动手执行」。开启后，模型
 
 无需手动输入——设置时直接在文件选择器中定位并选中目标文件夹即可。若未提前指定，WorkBuddy 会在新建任务时自动创建独立分组。
 
-如何选择合适的分组？
-
-建议按任务类型分别建立分组，例如 `发票整理`、`周报`、`待处理照片` 等，便于管理并降低误操作风险。
-
 ### 选择技能
 
 **技能（Skills）** 用于扩展 WorkBuddy 的任务能力。启用对应技能后，系统可完成更多特定类型的工作。
 
 ![](https://download.codebuddy.cn/web/docs/71c8722a08165ddedf566c5f1711bb0ec8ea991b/docs/static/image-7.C15-_p58.png)在对话框中选择已安装技能，WorkBuddy 执行任务时将自动调用对应能力：
 
-![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/task-bar-5.TZSG76dK.png)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-5.TZSG76dK.png)
 
 | 技能示例 | 效果 |
 | --- | --- |
@@ -135,7 +157,7 @@ WorkBuddy 内置 **20\+** 技能包，覆盖文档处理、数据报表、海报
 
 快捷管理连接器，连接外部服务，扩展 AI 能力。当任务需要使用外部服务中的数据或能力时，可以通过连接器将第三方应用接入任务。连接后，可直接在任务中通过自然语言调用对应服务。实际可使用的能力和数据范围取决于服务本身提供的能力及你的授权范围。
 
-![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/task-bar-6.D_XsOLl1.png)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-6.D_XsOLl1.png)
 
 ### 权限管理
 
@@ -144,7 +166,7 @@ WorkBuddy 内置 **20\+** 技能包，覆盖文档处理、数据报表、海报
 - **默认权限：** 涉及敏感操作，如文件修改或工作空间外执行时，需要用户确认执行或由用户自行完成操作。
 - **完全访问权限：** 开启后**当前客户端内所有任务统一生效**：减少确认步骤，允许**WorkBuddy**直接执行更多操作，可能涉及敏感操作、文件修改或外部执行；关闭后所有任务恢复默认确认流程。仅建议在用户信任当前任务时使用。
 
-![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/task-bar-7.CC_wpPro.png)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-7.CC_wpPro.png)
 
 ## 任务输入与引导
 
@@ -154,7 +176,7 @@ WorkBuddy 内置 **20\+** 技能包，覆盖文档处理、数据报表、海报
 
 预览内容以灰色文字显示，仅供参考，不会覆盖输入框中已有的内容，也不会作为任务消息发送。移开鼠标后，预览会自动消失；悬停其他模板时，预览内容会相应更新。
 
-![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/task-bar-9.DYAy1pe2.png)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-9.DYAy1pe2.png)
 
 找到合适的提示词后，点击对应模板，即可将完整提示词填入输入框。您可以根据实际任务需求调整内容，再发送任务。开始手动输入任务内容后，输入框下方的提示词推荐会自动隐藏。如需撤销手动输入并恢复之前的内容，可按`Ctrl+Z`（Windows）/`Command+Z`（macOS） 撤销。
 
@@ -163,7 +185,7 @@ WorkBuddy 内置 **20\+** 技能包，覆盖文档处理、数据报表、海报
 - **首页任务推荐**：首页输入框下方展示的任务示例。
 - **对话后续推荐**：回答内容下方结合对话上下文推荐的可继续执行的任务。
 
-![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/task-bar-2.eQVWIhlP.png)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-2.eQVWIhlP.png)
 
 注意
 
@@ -173,7 +195,7 @@ WorkBuddy 内置 **20\+** 技能包，覆盖文档处理、数据报表、海报
 
 需要通过截图补充对话信息，例如反馈报错弹窗、说明页面效果或标注文档内容时，可点击输入框「\+」\> **截图提问**。
 
-![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/task-bar-8.Ao55qzOE.png)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-8.Ao55qzOE.png)
 
 拖拽框选截图区域后，可使用框选标注、箭头、画笔、文字、马赛克等工具编辑，也可以取消截图或逐步回退。
 
@@ -190,7 +212,21 @@ WorkBuddy 内置 **20\+** 技能包，覆盖文档处理、数据报表、海报
 - **结束录音**：再次点击语音按钮，或松开长按的快捷键，即可结束录音。
 - **继续编辑**：语音输入结束后，输入框会保持聚焦，您可以直接修改识别结果、补充文字，或再次使用语音输入。
 
-![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/task-bar-10.DZJBL2tt.png)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-10.DZJBL2tt.png)
+
+**语音输入异常提示说明**
+
+使用语音输入时，如果遇到以下情况，系统会给出相应提示。
+
+| 情况 | 提示与说明 | 解决办法 |
+| --- | --- | --- |
+| 麦克风断开 | {设备名称}已断开，请重新连接或切换麦克风。 | 重新连接麦克风，或切换其他麦克风后重新录音。 |
+| 麦克风无法使用 | 无法使用{设备名称}录音，请重试或切换麦克风。 | 检查麦克风是否正常，或切换其他麦克风后重试。 |
+| 麦克风已静音 | 麦克风已静音，请取消静音。 | 取消麦克风静音，无需重新录音。 |
+| 未检测到声音 | 未检测到声音，请检查麦克风或切换输入设备。 | 检查麦克风是否开启、输入设备是否正常，然后继续说话。 |
+| 未识别到语音内容 | 未检测到语音内容，请重试。 | 检查麦克风是否正常，重新录音并清晰地说出内容。 |
+
+如果麦克风使用权限被拒绝、未检测到可用的麦克风，或麦克风正被其他应用占用，请根据页面提示检查权限或设备状态，处理后重新尝试录音。
 
 ### 音频转文字
 
@@ -232,7 +268,7 @@ WorkBuddy 会根据您的需求处理音频，并返回带时间范围的转写�
 - 最多支持上传 **50 个文件**，单个文件大小不限，格式规则与附件按钮上传一致；不合规文件会在页面顶部给出具体错误提示（如不支持的文件类型）；
 - 拖出页面或按 ESC 可取消，输入框内容不受影响。
 
-![拖拽添加文件](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/drag-upload.ZJh9WiEf.png)
+![拖拽添加文件](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/drag-upload.ZJh9WiEf.png)
 
 ### 超长粘贴自动收起
 
@@ -241,7 +277,7 @@ WorkBuddy 会根据您的需求处理音频，并返回带时间范围的转写�
 - 鼠标悬停在条目上可预览原文，并看到「点击胶囊可展开内容进行编辑」提示；点击后原文完整展开到输入框中，可继续编辑，条目自动移除；
 - 不超过 3000 字符的粘贴保持原样，不触发收起。
 
-![图片说明](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/task-bar-11.BCaIgb5J.png)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-11.BCaIgb5J.png)
 
 ### 召回历史输入
 
@@ -253,11 +289,11 @@ WorkBuddy 会根据您的需求处理音频，并返回带时间范围的转写�
 
 **转发入口：** 在微信的转发窗口中点击**转发到其他应用**，在弹出的列表中选择**腾讯WorkBuddy**。
 
-![在微信的「转发到其他应用」列表中选择「腾讯WorkBuddy」](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/wechat-forward-entry.BBdlLbSl.png)
+![在微信的「转发到其他应用」列表中选择「腾讯WorkBuddy」](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/wechat-forward-entry.BBdlLbSl.png)
 
 转发成功后，输入框里会出现下面这样的卡片：
 
-![输入框中的「转发内容」卡片，显示消息预览和「2 条消息」](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/wechat-forward-card.DW7Fysbx.png)
+![输入框中的「转发内容」卡片，显示消息预览和「2 条消息」](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/wechat-forward-card.DW7Fysbx.png)
 
 - 卡片标题为「转发内容」，下方显示前几条消息的预览（格式为「发送者：内容」，图片、视频等显示为 \[图片]、\[视频]），底部显示「N 条消息」；
 - 卡片单独占一行，位于输入框内文字的上方，继续输入的文字从卡片下方的下一行开始；点击卡片上的移除按钮可以删除；
@@ -270,7 +306,7 @@ WorkBuddy 会根据您的需求处理音频，并返回带时间范围的转写�
 
 点击卡片（输入框中和已发送的消息里都可以），会在桌面客户端打开一个独立的「转发内容」窗口，按原有顺序逐条显示聊天记录：
 
-![「转发内容」窗口：逐条显示发送者、时间和内容，图片以缩略图展示](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/wechat-forward-detail.CM7fdA9C.png)
+![「转发内容」窗口：逐条显示发送者、时间和内容，图片以缩略图展示](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/wechat-forward-detail.CM7fdA9C.png)
 
 - 每条消息显示发送者、时间和内容；
 - 图片显示为缩略图，点击可放大查看；视频可以直接播放；文件显示为文件名，点击即可下载；
@@ -288,18 +324,32 @@ WorkBuddy 会根据您的需求处理音频，并返回带时间范围的转写�
 - **项目级命令**：项目工作目录 `.codebuddy/commands/` 中定义的命令，会话创建后即可在输入框补全，无需先发送一条消息；
 - **筛选与提示**：继续输入命令名称可过滤列表，并展示命令描述与参数提示；支持嵌套目录（如 `team:review`）；
 - **优先级合并**：项目级、用户级与内置命令按统一优先级合并，同名命令的覆盖行为与 WorkBuddy Code CLI 一致；
-- **不串项目**：切换项目或新建会话后，补全列表只包含当前项目可用的命令；
-- 命令文件新增、修改或删除后，补全列表会自动刷新。
+- **跟随分组**：切换项目或新建会话后，补全列表只包含当前项目可用的命令；
+- **自动更新**：命令文件新增、修改或删除后，补全列表会自动刷新。
 
-### @ 浏览器操作
+### @ 插件能力
 
-进入**设置** \> **智能体** \> **浏览器操控**，点击**安装**，开启状态开关。
+在输入框中输入 `@`，候选面板会按来源分组展示可使用的能力与资料，例如**浏览器**、当前分组中的文件、**资料库文件**、应用等；可用分组会随当前环境与权限有所不同。
 
-![设置 > 智能体 > 浏览器操控中开启 Browser Use](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/browser-use-setting.BZDp4qDu.png)
+![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-13.D_XRkRsq.png)
 
-在输入框中输入 `@`，候选列表会显示**浏览器操作**。选择该选项即可自动启用浏览器操作能力，在当前任务中使用浏览器执行网页操作，无需手动描述具体的浏览步骤。
+#### @ 浏览器操作
 
-![输入 @ 后候选列表中显示「浏览器操作」](https://download.codebuddy.cn/web/docs/4081c702331f29124b2c8a91208bdec2c47d0fd8/docs/static/browser-use-at-mention.BGMwIQW5.png)
+使用该插件之前，需进入**设置** \> **智能体** \> **浏览器操控**，点击**安装**，开启状态开关。然后在输入框中输入 `@`，候选列表会显示**浏览器**选项。
+
+![设置 > 智能体 > 浏览器操控中开启 Browser Use](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/browser-use-setting.BZDp4qDu.png)
+
+选择该选项即可在当前任务中启用浏览器操作能力，使用浏览器执行网页操作，无需手动描述具体的浏览步骤。
+
+#### @ 资料库文件
+
+为了减少在工作空间与资料库之间来回切换、下载和重新上传文件的操作成本，支持在新任务中直接引用资料库已有文件，方便复用已有资料，提升连续协作效率。
+
+在输入框中输入 `@`，即可在候选列表的「资料库文件」分组中查找资料库文件，并将其作为引用添加到当前任务。
+
+- **浏览文件**：仅展示当前账号有权限访问的资料库文件，包含文件类型图标和文件名。候选列表默认展示 5 条文件，点击分组右侧的「\>」可浏览全部文件。
+- **搜索文件**：在 `@` 后输入文件名关键词，即可实时搜索全部有权限访问的资料库文件；清空关键词后恢复默认列表。
+- **异常提示**：资料库暂无文件、未找到匹配文件或文件加载失败时，页面会显示相应提示。
 
 ## 声明
 
