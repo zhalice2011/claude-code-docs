@@ -4,7 +4,7 @@
 
 在 [工作台](./Agent-Mode/Overview) 侧栏点击 **自动化**。在 **定时任务** 中创建和管理任务，在 **运行记录** 中查看每次执行的结果。
 
-![工作台侧栏中的自动化入口、定时任务与运行记录标签，以及添加自动化按钮](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/automation-overview.m3vVlppZ.png)
+![工作台侧栏中的自动化入口、定时任务与运行记录标签，以及添加自动化按钮](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/automation-overview.m3vVlppZ.png)
 
 ## 运行前的准备
 
@@ -26,7 +26,7 @@
 5. 点击 **执行频率**，选择 **周期任务 → 按周**，勾选周五，将时间设为 17:00。需要限定执行日期时，再设置 **生效日期区间**。
 6. 核对任务内容和执行计划，点击 **添加**。如果出现风险提示，请仔细阅读后再确认。
 
-![在添加自动化任务窗口中选择工作空间，设置执行频率和生效日期区间](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/automation-create.CqCDj-im.png)
+![在添加自动化任务窗口中选择工作空间，设置执行频率和生效日期区间](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/automation-create.CqCDj-im.png)
 
 #### 选择权限档
 
@@ -39,7 +39,7 @@
 
 如需修改已有任务的权限档，打开编辑弹窗，选择权限档后点击 **保存**。
 
-![权限菜单中的默认权限和允许完全访问，以及默认权限的悬浮说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/automation-permissions.BrLhXzsQ.png)
+![权限菜单中的默认权限和允许完全访问，以及默认权限的悬浮说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/automation-permissions.BrLhXzsQ.png)
 
 #### 设置执行频率
 
@@ -52,9 +52,9 @@
 | **周期任务 → 单次** | 选择晚于当前时间的日期和时间。 | 在发布前检查一次准备情况 |
 | **按间隔** | 设置间隔小时数，最短为 1 小时。默认每天生效，也可勾选星期。 | 周一至周五每隔 2 小时检查构建结果 |
 
-![按周设置定时任务，每周五 17:00 执行](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/automation-weekly.KFv6Mume.png)
+![按周设置定时任务，每周五 17:00 执行](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/automation-weekly.KFv6Mume.png)
 
-![按间隔设置任务，周一至周五每隔 2 小时执行](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/automation-interval.xqOBeVN3.png)
+![按间隔设置任务，周一至周五每隔 2 小时执行](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/automation-interval.xqOBeVN3.png)
 
 暂不支持每两周、每月或每年执行一次。
 
@@ -64,7 +64,7 @@
 
 不限制生效日期时，留空即可。单次任务只按指定时间运行，无需设置日期区间。
 
-![日历中选中的开始日期、结束日期和清除按钮](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/automation-date-range.B8Fwvleg.png)
+![日历中选中的开始日期、结束日期和清除按钮](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/automation-date-range.B8Fwvleg.png)
 
 ### 从模板创建
 
@@ -72,7 +72,7 @@
 
 选择模板后，按需修改预填的名称、提示词和执行计划。核对工作空间和权限档后，点击 **添加**。
 
-![从模板列表中选择每周工作周报](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/automation-templates.CwFkd8He.png)
+![从模板列表中选择每周工作周报](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/automation-templates.CwFkd8He.png)
 
 ### 在对话中创建
 
@@ -86,7 +86,7 @@ text
 ```
 AI 会请您确认创建任务。确认后，进入 **自动化 → 定时任务**，即可查看和修改任务。
 
-![在对话中创建每周项目周报时核对任务名称并确认](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/automation-chat-confirmation.Cn9BG2uz.png)
+![在对话中创建每周项目周报时核对任务名称并确认](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/automation-chat-confirmation.Cn9BG2uz.png)
 
 AI 无法替您选择权限档。通过对话创建任务后，请在首次运行前进入 **自动化 → 定时任务**，检查任务的权限档。如需调整，编辑任务并保存。
 
@@ -100,7 +100,7 @@ AI 无法替您选择权限档。通过对话创建任务后，请在首次运�
 
 将鼠标悬停在要修改的任务上，点击右侧的 **编辑** 图标。
 
-![将鼠标悬停在每周项目周报上时显示的编辑图标](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/automation-edit.D-zdq-VJ.png)
+![将鼠标悬停在每周项目周报上时显示的编辑图标](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/automation-edit.D-zdq-VJ.png)
 
 在编辑弹窗中，可以修改名称、提示词、工作空间、模型、权限档和执行计划。修改后点击 **保存**。
 
@@ -111,7 +111,7 @@ AI 无法替您选择权限档。通过对话创建任务后，请在首次运�
 | **恢复** | 保存当前修改，重新按计划执行。 |
 | **删除** | 确认后永久删除该定时任务，停止后续执行。 |
 
-![编辑任务时的测试运行、暂停、删除按钮和测试运行说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/automation-test-run.BTureRQk.png)
+![编辑任务时的测试运行、暂停、删除按钮和测试运行说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/automation-test-run.BTureRQk.png)
 
 ### 批量删除任务
 
@@ -127,7 +127,7 @@ AI 无法替您选择权限档。通过对话创建任务后，请在首次运�
 
 要整理记录，点击 **归档**。如果需要删除记录，在 **已归档** 中找到该记录，再点击 **删除**。删除运行记录不会删除对应会话。
 
-![运行记录中的任务名称、状态、执行时间、归档按钮和已归档记录](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/automation-run-records.Bfpbf2Ma.png)
+![运行记录中的任务名称、状态、执行时间、归档按钮和已归档记录](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/automation-run-records.Bfpbf2Ma.png)
 
 ### 查看同一任务的历次执行
 

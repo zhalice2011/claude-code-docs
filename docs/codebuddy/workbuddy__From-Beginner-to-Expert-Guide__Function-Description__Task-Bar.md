@@ -2,7 +2,7 @@
 
 新建任务栏是 WorkBuddy 创建和执行本地任务的工作入口，支持任务创建、任务配置和多种输入方式。
 
-![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-3.hMpA-QqV.png)
+![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/task-bar-3.hMpA-QqV.png)
 
 ## 新建任务
 
@@ -36,7 +36,7 @@
 
 WorkBuddy 提供两种工作模式，可根据是否需要实际执行操作进行选择。
 
-![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-1.DUaf-Nxd.png)
+![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/task-bar-1.DUaf-Nxd.png)
 
 | 模式 | 说明 | 适用场景 |
 | --- | --- | --- |
@@ -71,7 +71,7 @@ WorkBuddy 提供两种工作模式，可根据是否需要实际执行操作进�
 
 1. 在输入框中输入 `/`，在「指令」分组中选择**目标模式**，也可以直接输入 `/goal`。
 
-![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-12.Bb3tSddW.png)
+![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/task-bar-12.Bb3tSddW.png)
 
 2. 输入具体、明确且可衡量的目标，避免使用「优化一下」「完善功能」等模糊表述。例如：
 
@@ -81,30 +81,30 @@ bash
 ```
 3. 发送后，目标即应用于当前会话，WorkBuddy 会立即开始执行，无需额外发送任务指令。
 
-![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-15.D9hNe01U.png)
+![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/task-bar-15.D9hNe01U.png)
 
 #### 管理目标
 
 目标设置后，您可以通过目标状态条跟踪执行进展。
 
-![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-22.CexX-luu.png)
+![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/task-bar-22.CexX-luu.png)
 
 点击状态条可查看目标内容、当前状态和评估轮次，也可以通过状态条上的操作栏管理目标，根据任务进展暂停、恢复或修改目标。
 
 - **暂停 / 恢复目标**：任务暂时不需要继续执行时，点击暂停按钮；需要继续时，点击恢复按钮。
 
-![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-16.DRAwNpj5.png)
+![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/task-bar-16.DRAwNpj5.png)
 
 - **编辑目标**：任务执行过程中，如果需要调整目标内容，可以点击编辑按钮修改目标，无需重新开始任务，已完成的工作和会话记录会保留。
 - **清除目标**：如果不再需要当前目标，点击清除按钮并确认，即可停止任务并删除目标。已完成内容和会话记录会保留。
 
 每个会话同时只能设置一个目标，设置与当前目标相同的条件时，不会重复创建目标。可以发送不带参数的 `/goal` 查看目标详情。
 
-![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-19.COo7zkbI.png)
+![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/task-bar-19.COo7zkbI.png)
 
 目标达成后，WorkBuddy 会提示「目标已达成。」并自动结束任务；经过多轮评估确认目标无法达成时，也会提示相应结果并停止执行。
 
-![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-23.C641-zZH.png)
+![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/task-bar-23.C641-zZH.png)
 
 ### 切换模型
 
@@ -124,7 +124,7 @@ bash
 
 分组用于划分不同任务的文件工作空间，WorkBuddy 会在当前分组内读取和保存文件。建议按任务类型分别建立分组，例如 `发票整理`、`周报`、`待处理照片` 等，便于管理并降低误操作风险。
 
-![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-4.CJ-QsUSW.png)
+![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/task-bar-4.CJ-QsUSW.png)
 
 什么是文件路径？
 
@@ -141,7 +141,7 @@ bash
 
 ![](https://download.codebuddy.cn/web/docs/71c8722a08165ddedf566c5f1711bb0ec8ea991b/docs/static/image-7.C15-_p58.png)在对话框中选择已安装技能，WorkBuddy 执行任务时将自动调用对应能力：
 
-![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-5.TZSG76dK.png)
+![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/task-bar-5.TZSG76dK.png)
 
 | 技能示例 | 效果 |
 | --- | --- |
@@ -157,7 +157,7 @@ WorkBuddy 内置 **20\+** 技能包，覆盖文档处理、数据报表、海报
 
 快捷管理连接器，连接外部服务，扩展 AI 能力。当任务需要使用外部服务中的数据或能力时，可以通过连接器将第三方应用接入任务。连接后，可直接在任务中通过自然语言调用对应服务。实际可使用的能力和数据范围取决于服务本身提供的能力及你的授权范围。
 
-![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-6.D_XsOLl1.png)
+![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/task-bar-6.D_XsOLl1.png)
 
 ### 权限管理
 
@@ -166,7 +166,7 @@ WorkBuddy 内置 **20\+** 技能包，覆盖文档处理、数据报表、海报
 - **默认权限：** 涉及敏感操作，如文件修改或工作空间外执行时，需要用户确认执行或由用户自行完成操作。
 - **完全访问权限：** 开启后**当前客户端内所有任务统一生效**：减少确认步骤，允许**WorkBuddy**直接执行更多操作，可能涉及敏感操作、文件修改或外部执行；关闭后所有任务恢复默认确认流程。仅建议在用户信任当前任务时使用。
 
-![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-7.CC_wpPro.png)
+![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/task-bar-7.CC_wpPro.png)
 
 ## 任务输入与引导
 
@@ -176,7 +176,7 @@ WorkBuddy 内置 **20\+** 技能包，覆盖文档处理、数据报表、海报
 
 预览内容以灰色文字显示，仅供参考，不会覆盖输入框中已有的内容，也不会作为任务消息发送。移开鼠标后，预览会自动消失；悬停其他模板时，预览内容会相应更新。
 
-![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-9.DYAy1pe2.png)
+![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/task-bar-9.DYAy1pe2.png)
 
 找到合适的提示词后，点击对应模板，即可将完整提示词填入输入框。您可以根据实际任务需求调整内容，再发送任务。开始手动输入任务内容后，输入框下方的提示词推荐会自动隐藏。如需撤销手动输入并恢复之前的内容，可按`Ctrl+Z`（Windows）/`Command+Z`（macOS） 撤销。
 
@@ -185,7 +185,7 @@ WorkBuddy 内置 **20\+** 技能包，覆盖文档处理、数据报表、海报
 - **首页任务推荐**：首页输入框下方展示的任务示例。
 - **对话后续推荐**：回答内容下方结合对话上下文推荐的可继续执行的任务。
 
-![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-2.eQVWIhlP.png)
+![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/task-bar-2.eQVWIhlP.png)
 
 注意
 
@@ -195,7 +195,7 @@ WorkBuddy 内置 **20\+** 技能包，覆盖文档处理、数据报表、海报
 
 需要通过截图补充对话信息，例如反馈报错弹窗、说明页面效果或标注文档内容时，可点击输入框「\+」\> **截图提问**。
 
-![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-8.Ao55qzOE.png)
+![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/task-bar-8.Ao55qzOE.png)
 
 拖拽框选截图区域后，可使用框选标注、箭头、画笔、文字、马赛克等工具编辑，也可以取消截图或逐步回退。
 
@@ -212,7 +212,7 @@ WorkBuddy 内置 **20\+** 技能包，覆盖文档处理、数据报表、海报
 - **结束录音**：再次点击语音按钮，或松开长按的快捷键，即可结束录音。
 - **继续编辑**：语音输入结束后，输入框会保持聚焦，您可以直接修改识别结果、补充文字，或再次使用语音输入。
 
-![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-10.DZJBL2tt.png)
+![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/task-bar-10.DZJBL2tt.png)
 
 **语音输入异常提示说明**
 
@@ -268,7 +268,7 @@ WorkBuddy 会根据您的需求处理音频，并返回带时间范围的转写�
 - 最多支持上传 **50 个文件**，单个文件大小不限，格式规则与附件按钮上传一致；不合规文件会在页面顶部给出具体错误提示（如不支持的文件类型）；
 - 拖出页面或按 ESC 可取消，输入框内容不受影响。
 
-![拖拽添加文件](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/drag-upload.ZJh9WiEf.png)
+![拖拽添加文件](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/drag-upload.ZJh9WiEf.png)
 
 ### 超长粘贴自动收起
 
@@ -277,7 +277,7 @@ WorkBuddy 会根据您的需求处理音频，并返回带时间范围的转写�
 - 鼠标悬停在条目上可预览原文，并看到「点击胶囊可展开内容进行编辑」提示；点击后原文完整展开到输入框中，可继续编辑，条目自动移除；
 - 不超过 3000 字符的粘贴保持原样，不触发收起。
 
-![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-11.BCaIgb5J.png)
+![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/task-bar-11.BCaIgb5J.png)
 
 ### 召回历史输入
 
@@ -289,11 +289,11 @@ WorkBuddy 会根据您的需求处理音频，并返回带时间范围的转写�
 
 **转发入口：** 在微信的转发窗口中点击**转发到其他应用**，在弹出的列表中选择**腾讯WorkBuddy**。
 
-![在微信的「转发到其他应用」列表中选择「腾讯WorkBuddy」](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/wechat-forward-entry.BBdlLbSl.png)
+![在微信的「转发到其他应用」列表中选择「腾讯WorkBuddy」](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/wechat-forward-entry.BBdlLbSl.png)
 
 转发成功后，输入框里会出现下面这样的卡片：
 
-![输入框中的「转发内容」卡片，显示消息预览和「2 条消息」](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/wechat-forward-card.DW7Fysbx.png)
+![输入框中的「转发内容」卡片，显示消息预览和「2 条消息」](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/wechat-forward-card.DW7Fysbx.png)
 
 - 卡片标题为「转发内容」，下方显示前几条消息的预览（格式为「发送者：内容」，图片、视频等显示为 \[图片]、\[视频]），底部显示「N 条消息」；
 - 卡片单独占一行，位于输入框内文字的上方，继续输入的文字从卡片下方的下一行开始；点击卡片上的移除按钮可以删除；
@@ -306,7 +306,7 @@ WorkBuddy 会根据您的需求处理音频，并返回带时间范围的转写�
 
 点击卡片（输入框中和已发送的消息里都可以），会在桌面客户端打开一个独立的「转发内容」窗口，按原有顺序逐条显示聊天记录：
 
-![「转发内容」窗口：逐条显示发送者、时间和内容，图片以缩略图展示](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/wechat-forward-detail.CM7fdA9C.png)
+![「转发内容」窗口：逐条显示发送者、时间和内容，图片以缩略图展示](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/wechat-forward-detail.CM7fdA9C.png)
 
 - 每条消息显示发送者、时间和内容；
 - 图片显示为缩略图，点击可放大查看；视频可以直接播放；文件显示为文件名，点击即可下载；
@@ -331,13 +331,13 @@ WorkBuddy 会根据您的需求处理音频，并返回带时间范围的转写�
 
 在输入框中输入 `@`，候选面板会按来源分组展示可使用的能力与资料，例如**浏览器**、当前分组中的文件、**资料库文件**、应用等；可用分组会随当前环境与权限有所不同。
 
-![图片说明](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/task-bar-13.D_XRkRsq.png)
+![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/task-bar-13.D_XRkRsq.png)
 
 #### @ 浏览器操作
 
 使用该插件之前，需进入**设置** \> **智能体** \> **浏览器操控**，点击**安装**，开启状态开关。然后在输入框中输入 `@`，候选列表会显示**浏览器**选项。
 
-![设置 > 智能体 > 浏览器操控中开启 Browser Use](https://download.codebuddy.cn/web/docs/50cc4c2b1bf8a0e6edcdedaa0c585ddd775a96c5/docs/static/browser-use-setting.BZDp4qDu.png)
+![设置 > 智能体 > 浏览器操控中开启 Browser Use](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/browser-use-setting.BZDp4qDu.png)
 
 选择该选项即可在当前任务中启用浏览器操作能力，使用浏览器执行网页操作，无需手动描述具体的浏览步骤。
 
