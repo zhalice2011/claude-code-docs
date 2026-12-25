@@ -1284,8 +1284,8 @@
     "remote-control.md": {
       "original_url": "https://code.claude.com/docs/en/remote-control",
       "original_md_url": "https://code.claude.com/docs/en/remote-control.md",
-      "hash": "644da9a8bdc86123489ee121fb406e952f2c596355455f9e4fb7dc6f2c1a56f3",
-      "last_updated": "2026-12-23T18:26:50.363785",
+      "hash": "94c130bf641aefdb86e8bbce341f754c5ceefb293a675406bd931678749ffc4e",
+      "last_updated": "2026-12-25T00:59:26.930946",
       "source": "claude-code"
     },
     "routines.md": {
@@ -1655,7 +1655,7 @@
   },
   "fetch_metadata": {
     "source_name": "claude-code",
-    "last_fetch_completed": "2026-12-24T18:06:17.716555",
+    "last_fetch_completed": "2026-12-25T00:59:55.543030",
     "sitemap_url": "https://code.claude.com/docs/sitemap.xml",
     "base_url": "https://code.claude.com",
     "pages_discovered": 236,
@@ -1665,7 +1665,7 @@
     "total_files": 236,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-24T18:06:17.716575",
+  "last_updated": "2026-12-25T00:59:55.543067",
   "base_url": "https://raw.githubusercontent.com/zhalice2011/claude-code-docs/main/docs/",
   "github_repository": "zhalice2011/claude-code-docs",
   "github_ref": "main",
