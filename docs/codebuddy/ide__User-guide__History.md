@@ -6,7 +6,7 @@
 
 在对话面板右上方点击**历史**按钮，展开历史列表：
 
-![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/history-1.DoDQFyuW.png)
+![图片说明](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/history-1.DoDQFyuW.png)
 
 - 选择任一对话即可切换过去，基于之前的上下文继续任务。
 - 面板宽度够时，历史列表作为侧边栏与对话并排，方便来回切换；面板变窄放不下时，列表会自动铺满整个面板，暂时让出对话区。
@@ -19,7 +19,7 @@
 
 在历史列表顶部的搜索框中输入关键词，可以同时搜索**提问**与**AI 回复**：
 
-![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/history-2.C_qnMoCv.png)
+![图片说明](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/history-2.C_qnMoCv.png)
 
 - 结果按相关性排序，支持多个关键词，拼写有误时也能纠正。
 - 点击结果会跳转到对应对话中命中的那条消息。
@@ -43,7 +43,7 @@
 
 在一个长对话中想快速回到之前的某个问题，点击消息区右下角的「提问历史」按钮，列表会列出本对话中的所有提问，点击即可跳转。按钮可以上下拖动调整位置。
 
-![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/history-3.v-jD8rsM.png)
+![图片说明](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/history-3.v-jD8rsM.png)
 
 浏览较早的内容时，当前正在阅读的回复所对应的提问会固定在消息区顶部，方便确认「这段回复在答哪个问题」。
 
@@ -54,11 +54,11 @@
 - **重命名**、**置顶**、**删除**（删除前会二次确认）。
 - **批量操作**：选择多个对话后批量导出或批量删除。
 
-![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/history-4.BqaQtmS7.png)
+![图片说明](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/history-4.BqaQtmS7.png)
 
 - **在新窗格打开**：按住 `Alt`／`Option` 点击对话，会在右侧新窗格中打开，与当前对话并排查看。
 
-![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/history-5.Bn-XEjhn.png)
+![图片说明](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/history-5.Bn-XEjhn.png)
 
 ## 导入与导出
 

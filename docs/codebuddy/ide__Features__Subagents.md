@@ -36,11 +36,11 @@ IDE 的 Agent 管理中提供 `agentic` 和 `manual` 两种模式，但它们解
 
 1. 打开 WorkBuddy Code 设置中的「智能体」页，进入 Agent 管理，点击「创建 Agent」。
 
-![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/subagents-2.tLguEQqv.png)
+![图片说明](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/subagents-2.tLguEQqv.png)
 
 2. 选择作用范围：团队共同使用的项目规范选「项目 Agent」；个人在多个项目中复用的助手选「用户 Agent」。
 
-![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/subagents-3.Bx3Gamy_.png)
+![图片说明](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/subagents-3.Bx3Gamy_.png)
 
 3. 将 Agent 模式设为「自动调用」，填写名称和描述，例如 `code-reviewer`，描述写明它负责什么、何时使用。
 4. 在系统提示词中写清审查步骤、边界和输出格式，工具先只选择 `Read`。
@@ -59,13 +59,13 @@ text
 
 子代理通常不会拿到主对话的完整历史，不要只说“按刚才的要求处理”，应把关键要求一并写明。
 
-![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/subagents-4.Aw2cX7_S.png)
+![图片说明](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/subagents-4.Aw2cX7_S.png)
 
 ### 如果想直接与专业助手对话
 
 创建时 Agent 模式选择「手动指定」，在系统提示词中定义角色和工作方式。保存后，在输入框的模式选择器中找到「自定义智能体」并选中，再发送消息。
 
-![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/subagents-5.me5bQhJ_.png)
+![图片说明](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/subagents-5.me5bQhJ_.png)
 
 例如，创建一个需求分析助手，与它持续讨论用户场景、边界条件和验收标准，而不是让主 Agent 委派一次分析任务。
 
@@ -218,7 +218,7 @@ text
 ```
 保存后选中这个智能体，再告诉它：“我想做一个待办清单，先帮我把需求澄清清楚。”你可以持续回答问题、调整范围，这与子代理完成一次任务后返回结果的方式不同。
 
-![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/subagents-6.hgCH1sYN.png)
+![图片说明](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/subagents-6.hgCH1sYN.png)
 
 ## 常见问题
 

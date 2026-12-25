@@ -11,7 +11,7 @@
 
 1. 访问 [WorkBuddy Code CN](https://copilot.tencent.com/ide/) 官网，根据您电脑的处理器选择对应的版本进行下载。
 
-![alt text](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/1%E4%B8%8B%E8%BD%BD.C46BmLke.png)
+![alt text](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/1%E4%B8%8B%E8%BD%BD.C46BmLke.png)
 2. 如需下载历史版本，可访问 [Release Notes](https://copilot.tencent.com/docs/ide/release-notes/release-notes)，找到所需版本，在该版本的「安装包下载」中选择对应操作系统和处理器架构的安装包。部分较早版本未提供下载链接。
 
 ### **安装和登录**
@@ -20,42 +20,42 @@
 
 1. 将左侧安装包拖拽到右侧 Applications 中进行安装。
 
-![2安装](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/2%E5%AE%89%E8%A3%85.BU814Edu.png)
+![2安装](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/2%E5%AE%89%E8%A3%85.BU814Edu.png)
 2. 安装完成后，打开 WorkBuddy Code IDE，点击 **登录** 使用已注册的账号进行登录即可。
 
-![3登录](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/3%E7%99%BB%E5%BD%95.DceArChJ.png)
+![3登录](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/3%E7%99%BB%E5%BD%95.DceArChJ.png)
 3. 跳转至登录页面，选择个人微信或手机号登录。
 
-![4登录账号](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/4%E7%99%BB%E5%BD%95%E8%B4%A6%E5%8F%B7.BVFyQZ8R.png)
+![4登录账号](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/4%E7%99%BB%E5%BD%95%E8%B4%A6%E5%8F%B7.BVFyQZ8R.png)
 4. 登录成功并返回 WorkBuddy Code IDE 中开始使用。
 
-![5登录成功](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/5%E7%99%BB%E5%BD%95%E6%88%90%E5%8A%9F.iIm7TVBG.png)![6登录成功IDE](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/6%E7%99%BB%E5%BD%95%E6%88%90%E5%8A%9FIDE.CkUBOXxy.png)
+![5登录成功](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/5%E7%99%BB%E5%BD%95%E6%88%90%E5%8A%9F.iIm7TVBG.png)![6登录成功IDE](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/6%E7%99%BB%E5%BD%95%E6%88%90%E5%8A%9FIDE.CkUBOXxy.png)
 
 **Windows**
 
 1. 双击下载好的安装包进行安装。如果出现下方安装提示，选择**确定**即可，表示只为当前用户安装 WorkBuddy Code IDE。
 
-![安装1-win](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/%E5%AE%89%E8%A3%851-win.BriTt2Rh.png)
+![安装1-win](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/%E5%AE%89%E8%A3%851-win.BriTt2Rh.png)
 
 2. 接着选择**我同意此协议**。
 
-![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/installation-1.C0HPlWvL.png)
+![图片说明](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/installation-1.C0HPlWvL.png)
 
 3. 选择需要的附加任务，然后一直选择**下一步**，知道点击**安装**即可。
 
-![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/installation-2.B4ACzask.png)
+![图片说明](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/installation-2.B4ACzask.png)
 
 4. 安装完成如下图所示。
 
-![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/installation-3.CsQJqUA9.png)
+![图片说明](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/installation-3.CsQJqUA9.png)
 
 5. 安装完成后，打开 WorkBuddy Code IDE，点击**登录**，浏览器自动打开登录页面。
 
-![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/installation-4.WTqh7hz0.png)
+![图片说明](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/installation-4.WTqh7hz0.png)
 
 6. 使用微信扫码完成登录；也支持手机号、邮箱、SSO 等登录方式，登录全程在当前页面完成，无需跳转。
 
-![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/installation-5.DYe_rAxK.png)
+![图片说明](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/installation-5.DYe_rAxK.png)
 
 7. 页面显示登录成功后，返回客户端即可开始使用。
 
@@ -63,7 +63,7 @@
 
 1. 点击右上方的**账户**，在菜单选项中选择**检查更新**。
 
-![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/installation-6.C1LAfgj7.png)
+![图片说明](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/installation-6.C1LAfgj7.png)
 
 2. 如果有新版本，左下方会有新版本的推送，点击**立即安装**按钮进行更新即可。
 
@@ -75,25 +75,25 @@
 
 点击右上角的账户头像，在菜单中选择**WorkBuddy Code 设置**，即可在编辑器标签页中打开设置中心。
 
-![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/installation-8.DQHLV5tn.png)
+![图片说明](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/installation-8.DQHLV5tn.png)
 
 也可以通过以下入口打开：
 
 - 菜单栏的**帮助** \> **打开 WorkBuddy Code 设置**。
 
-![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/installation-9.Dv--2fAm.png)
+![图片说明](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/installation-9.Dv--2fAm.png)
 
 - 按 `⌘ + Shift + P`（macOS）或 `Ctrl + Shift + P`（Windows / Linux）打开命令面板，搜索并执行「WorkBuddy Code: 打开设置」。
 
-![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/installation-10.CvBbJaBA.png)
+![图片说明](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/installation-10.CvBbJaBA.png)
 
 在[工作台](./../User-guide/Agent-Mode/Overview)中，点击窗口**左下角**账号名右侧的设置图标（提示为「系统设置」），即可在工作台内打开设置中心。
 
-![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/installation-11.BK_UCxci.png)
+![图片说明](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/installation-11.BK_UCxci.png)
 
 点击左上角「返回应用」回到任务列表。
 
-![图片说明](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/installation-12.Bt_4nVvh.png)
+![图片说明](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/installation-12.Bt_4nVvh.png)
 
 ### 设置分类
 

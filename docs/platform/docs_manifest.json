@@ -9425,7 +9425,7 @@
   },
   "fetch_metadata": {
     "source_name": "platform",
-    "last_fetch_completed": "2026-12-25T01:14:31.611909",
+    "last_fetch_completed": "2026-12-25T09:55:58.405670",
     "sitemap_url": "https://platform.claude.com/sitemap.xml",
     "base_url": "https://platform.claude.com",
     "pages_discovered": 1353,
@@ -9443,7 +9443,7 @@
     "total_files": 1346,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-25T01:14:31.611933",
+  "last_updated": "2026-12-25T09:55:58.405694",
   "base_url": "https://raw.githubusercontent.com/zhalice2011/claude-code-docs/main/docs/platform/",
   "github_repository": "zhalice2011/claude-code-docs",
   "github_ref": "main",

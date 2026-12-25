@@ -2,7 +2,7 @@
 
 在工作台打开一个任务，点击右上角的 **显示详情面板**，即可在对话右侧查看结果。例如，智能体改好了阅读清单，您可以在 **变更** 中检查代码，在 **终端** 中运行测试，再到 **浏览器** 验证页面效果。
 
-![工作台右上角的「显示详情面板」按钮及快捷键](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/results-open.CShhxawJ.png)
+![工作台右上角的「显示详情面板」按钮及快捷键](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/results-open.CShhxawJ.png)
 
 ## 选择标签页
 
@@ -20,7 +20,7 @@
 
 在同一个任务中，**文件**、**产物**、**变更** 和 **会话轨迹** 各自只能打开一个标签页。打开后，对应选项会从 **\+** 菜单中隐藏。即使分了栏，您也可以直接点击已有标签切换。**浏览器** 和 **终端** 则可以同时打开多个标签页。
 
-![已打开的「变更」「文件」和 books.js 标签页，以及「+」菜单中的其他选项](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/results-tabs.CCh5xObF.png)
+![已打开的「变更」「文件」和 books.js 标签页，以及「+」菜单中的其他选项](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/results-tabs.CCh5xObF.png)
 
 ### 分栏、全屏和关闭
 
@@ -30,7 +30,7 @@
 2. 按住 **浏览器** 标签，拖到 **变更** 内容区的右边缘。
 3. 看到右侧的分栏预览后，松开鼠标。这时，您就可以在左侧查看代码差异，在右侧预览网页。拖动中间的分隔线，可以调整两栏的宽度。
 
-![将「浏览器」标签拖到「变更」内容区右侧，松开后拖动分隔线调整两栏宽度](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/results-split-panes.Ckr0AmNs.gif)
+![将「浏览器」标签拖到「变更」内容区右侧，松开后拖动分隔线调整两栏宽度](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/results-split-panes.Ckr0AmNs.gif)
 
 拖到左边缘可以把新的一栏放在左侧。如果您更习惯上下对照，可以把标签拖到内容区的上边缘或下边缘。如果没有看到分栏预览，可以先拉宽结果区，再试一次。
 
@@ -49,7 +49,7 @@
 
 标签旁的圆点表示还有未保存的修改。点击 **保存** 或按 `⌘S`（Windows 和 Linux 使用 `Ctrl+S`）。保存成功后，圆点消失。
 
-![编辑 books.js 后，标签上出现未保存圆点，工具栏中的「保存」按钮可用](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/results-save.CEcUWKgO.png)
+![编辑 books.js 后，标签上出现未保存圆点，工具栏中的「保存」按钮可用](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/results-save.CEcUWKgO.png)
 
 ### 本地打开和远程下载
 
@@ -58,15 +58,15 @@
 
 工具栏还会根据文件类型提供 **分享**、**在浏览器中打开** 等操作。窗口较窄时，可在 **更多操作** 中查找。
 
-![本地任务的「打开」菜单中可选择「打开所在文件夹」或「在 IDE 中打开」](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/results-toolbar.GsAq8yX-.png)
+![本地任务的「打开」菜单中可选择「打开所在文件夹」或「在 IDE 中打开」](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/results-toolbar.GsAq8yX-.png)
 
-![Remote-SSH 任务标题旁的远程主机标识和文件工具栏中的「下载」按钮](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/results-remote-download.CsYN2aTN.png)
+![Remote-SSH 任务标题旁的远程主机标识和文件工具栏中的「下载」按钮](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/results-remote-download.CsYN2aTN.png)
 
 ## 产物
 
 在 **产物** 中，您可以查看智能体为当前任务生成的文件。例如，收到一份阅读统计表后，可以直接预览表格，核对列名、数据和排版。要查找生成表格所用的脚本，请切换到 **文件** 浏览工作空间。
 
-![在「产物」中选择阅读统计表，预览书名、作者和阅读进度](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/results-report.Ca71kUcU.png)
+![在「产物」中选择阅读统计表，预览书名、作者和阅读进度](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/results-report.Ca71kUcU.png)
 
 ## 变更
 
@@ -97,7 +97,7 @@
 
 请在确认框中核对影响范围，确认不再需要这些修改后，再点击 **回退**。
 
-![「全部未提交」视图中的单个文件回退按钮和「全部回退」按钮](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/results-revert.DOYKrs78.png)
+![「全部未提交」视图中的单个文件回退按钮和「全部回退」按钮](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/results-revert.DOYKrs78.png)
 
 ## 终端
 
@@ -109,7 +109,7 @@
 2. 再点击 **\+ → 终端**，在第二个终端执行项目的测试命令。右键点击终端标签，选择 **重命名**，将两个终端分别命名为“开发服务”和“测试”。
 3. 将“测试”标签拖到终端内容区的右边缘，看到分栏预览后松开鼠标。这样就可以同时查看服务日志和测试结果。
 
-![两个终端并排显示开发服务地址和测试结果](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/results-terminals.XF91m9IV.png)
+![两个终端并排显示开发服务地址和测试结果](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/results-terminals.XF91m9IV.png)
 
 ## 浏览器
 
@@ -117,7 +117,7 @@
 
 需要在页面上标注修改位置、查看控制台或把报错发给智能体时，请参阅[内置浏览器](./../preview)。
 
-![「变更」旁的「浏览器」标签页和地址栏，右侧显示阅读清单网页](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/results-browser.VQThhg7g.png)
+![「变更」旁的「浏览器」标签页和地址栏，右侧显示阅读清单网页](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/results-browser.VQThhg7g.png)
 
 ## 会话轨迹
 
@@ -132,7 +132,7 @@
 
 例如，智能体运行测试失败时，可在 **时间线** 搜索测试命令或报错关键词，点击匹配的调用，核对实际命令和输出。更多指标说明见[会话轨迹](./../Session-Trace)。
 
-![在「会话轨迹」的时间线中选中测试命令，查看输入和输出](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/results-session-trace.5K_CZICi.png)
+![在「会话轨迹」的时间线中选中测试命令，查看输入和输出](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/results-session-trace.5K_CZICi.png)
 
 ## 旁路问答
 
@@ -144,7 +144,7 @@
 
 例如，选中“只显示未读书目”，追问“如果所有书都读完了，首页会显示什么？”如果您希望智能体在列表为空时显示提示，可以回到主对话提出修改要求。
 
-![在主对话中选中文字，右键选择「旁路问答」，在右侧输入框中查看引用](https://download.codebuddy.cn/web/docs/61dfbbd5917c435f14ebcd4c368cffc33cdadb27/docs/static/results-side-chat.FywJVV9w.gif)
+![在主对话中选中文字，右键选择「旁路问答」，在右侧输入框中查看引用](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/results-side-chat.FywJVV9w.gif)
 
 ## 从对话打开其他内容
 
