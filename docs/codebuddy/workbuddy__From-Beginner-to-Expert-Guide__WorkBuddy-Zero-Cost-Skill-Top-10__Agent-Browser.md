@@ -28,11 +28,11 @@
 
 可以看到，`WorkBuddy` 会模拟真实浏览行为，按步骤读取页面内容。
 
-![浏览器自动化效果示意](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/image.B5Jk5J9x.png)
+![浏览器自动化效果示意](https://download.codebuddy.cn/web/docs/c7963699f7c50ec6a7f14d8e57f66675e623dcde/docs/static/image.B5Jk5J9x.png)
 
 最终可输出结构化总结或整理后的文档结果。
 
-![浏览器自动化效果示意](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/image-1.P1Bj-DqB.png)
+![浏览器自动化效果示意](https://download.codebuddy.cn/web/docs/c7963699f7c50ec6a7f14d8e57f66675e623dcde/docs/static/image-1.P1Bj-DqB.png)
 
 ## 六、使用建议
 

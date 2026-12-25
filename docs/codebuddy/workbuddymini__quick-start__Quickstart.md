@@ -20,14 +20,14 @@
 	- "帮我生成一份 PPT"
 3. 点击**发送按钮**，WorkBuddy 即开始自主执行任务
 
-![直接输入](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/image18.7GFrVnrO.png)## 三、查看执行过程
+![直接输入](https://download.codebuddy.cn/web/docs/c7963699f7c50ec6a7f14d8e57f66675e623dcde/docs/static/image18.7GFrVnrO.png)## 三、查看执行过程
 
 任务发送后，WorkBuddy 会自动拆解为多个步骤并逐步执行：
 
 - 每个步骤以卡片形式展示，点击 **\>** 可展开查看详情
 - 完成的步骤会标记为 **「已完成」** （绿色标签）
 
-![任务执行](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/image28.C6FRYO4b.png)## 四、继续追问或下达新任务
+![任务执行](https://download.codebuddy.cn/web/docs/c7963699f7c50ec6a7f14d8e57f66675e623dcde/docs/static/image28.C6FRYO4b.png)## 四、继续追问或下达新任务
 
 - 在同一任务中继续输入，即可追问或调整需求，WorkBuddy 会保持上下文
 - 打开侧边栏点击 **\+ 新建任务**，可发起新的独立任务

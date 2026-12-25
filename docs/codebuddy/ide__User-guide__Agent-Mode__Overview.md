@@ -14,7 +14,7 @@
 
 在 5\.0 工作台，你可以接续 IDE 中的会话，**同时推进多个项目的 AI 编程任务**。从选择分支、修改代码到运行测试、提交改动，整个开发过程都能在工作台内完成。
 
-![工作台左侧按工作空间列出任务，中间显示会话，右侧并排展示代码差异和网页预览](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/overview-code-preview.B2Rq9cJB.png)
+![工作台左侧按工作空间列出任务，中间显示会话，右侧并排展示代码差异和网页预览](https://download.codebuddy.cn/web/docs/c7963699f7c50ec6a7f14d8e57f66675e623dcde/docs/static/overview-code-preview.B2Rq9cJB.png)
 
 *本节截图来自 5\.1\.0 版本。*
 
@@ -41,7 +41,7 @@
 
 内置**终端**支持多标签和分栏，方便你在开发服务运行的同时执行测试，并排查看服务日志和测试结果。
 
-![工作台内置终端分栏显示开发服务日志和测试结果](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/results-terminals.XF91m9IV.png)
+![工作台内置终端分栏显示开发服务日志和测试结果](https://download.codebuddy.cn/web/docs/c7963699f7c50ec6a7f14d8e57f66675e623dcde/docs/static/results-terminals.XF91m9IV.png)
 
 发现问题时，可以把预览截图或测试报错发回当前会话，让智能体继续修改，也可以直接编辑并保存文件。验证通过后，在**变更**中暂存选定的文件，再通过内置终端执行 Git 提交。
 

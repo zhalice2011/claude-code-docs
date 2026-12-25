@@ -14,7 +14,7 @@ WorkBuddy Code 提供免费**体验版**及付费订阅套餐，付费套餐支�
 
 登录 [WorkBuddy Code 官网](https://www.codebuddy.cn/home/) ，单击右上角头像，选择**个人主页**，在左侧导航栏选择**套餐与积分**，在订阅计划中点击**升级套餐**按钮。
 
-![升级套餐入口](https://download.codebuddy.cn/web/docs/d1d91845dde4d21e022865af318f60402b1b135b/docs/static/plan-1.Bl9YvyU0.png)
+![升级套餐入口](https://download.codebuddy.cn/web/docs/c7963699f7c50ec6a7f14d8e57f66675e623dcde/docs/static/plan-1.Bl9YvyU0.png)
 
 ## 升级后的计费方式
 
