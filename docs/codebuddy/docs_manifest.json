@@ -1623,7 +1623,7 @@
   },
   "fetch_metadata": {
     "source_name": "codebuddy",
-    "last_fetch_completed": "2026-12-27T12:43:40.499139",
+    "last_fetch_completed": "2026-12-27T19:39:35.680981",
     "docs_root_url": "https://www.codebuddy.cn/docs",
     "pages_discovered": 295,
     "pages_fetched_successfully": 270,
@@ -1658,7 +1658,7 @@
     "total_files": 270,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-27T12:43:40.499160",
+  "last_updated": "2026-12-27T19:39:35.681003",
   "base_url": "https://raw.githubusercontent.com/zhalice2011/claude-code-docs/main/docs/codebuddy/",
   "github_repository": "zhalice2011/claude-code-docs",
   "github_ref": "main",
