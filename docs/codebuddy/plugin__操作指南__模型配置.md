@@ -8,10 +8,10 @@
 
 ### Ask 模式
 
-![](https://download.codebuddy.cn/web/docs/82036e5b781a0eaf658b4d54536e5bd103e0e98d/docs/static/model-ask.CTwKoVm-.png)### Craft 模式
+![](https://download.codebuddy.cn/web/docs/5342167e6acd6fa49380a765a6b34b3878af45f4/docs/static/model-ask.CTwKoVm-.png)### Craft 模式
 
-![](https://download.codebuddy.cn/web/docs/82036e5b781a0eaf658b4d54536e5bd103e0e98d/docs/static/model-craft.CILLp5LJ.png)## 模型切换
+![](https://download.codebuddy.cn/web/docs/5342167e6acd6fa49380a765a6b34b3878af45f4/docs/static/model-craft.CILLp5LJ.png)## 模型切换
 
 点击腾讯云代码助手对话框底部的模型选择，下拉框中包含了内置的官方大模型，支持对话模型的自由切换，帮助提升您的编码体验。
 
-![](https://download.codebuddy.cn/web/docs/82036e5b781a0eaf658b4d54536e5bd103e0e98d/docs/static/model-1.BkIJsEYm.png)
+![](https://download.codebuddy.cn/web/docs/5342167e6acd6fa49380a765a6b34b3878af45f4/docs/static/model-1.BkIJsEYm.png)

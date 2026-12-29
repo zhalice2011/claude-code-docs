@@ -13,7 +13,7 @@
 
 你可以从列表中选择所需的指令，然后根据提示输入相关参数。
 
-![alt text](https://download.codebuddy.cn/web/docs/82036e5b781a0eaf658b4d54536e5bd103e0e98d/docs/static/image.C9MejaBb.png)
+![alt text](https://download.codebuddy.cn/web/docs/5342167e6acd6fa49380a765a6b34b3878af45f4/docs/static/image.C9MejaBb.png)
 
 注意：
 

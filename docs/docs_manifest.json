@@ -255,8 +255,8 @@
     "agent-view.md": {
       "original_url": "https://code.claude.com/docs/en/agent-view",
       "original_md_url": "https://code.claude.com/docs/en/agent-view.md",
-      "hash": "e07c42de341171fa3fd66d19910b10ccba7e07338ed277dd70bb5648bda8d206",
-      "last_updated": "2026-12-22T02:28:52.468894",
+      "hash": "f80f192a1519793ec8813f59976c85608fffc35351966c9ff02c4fa4a503258d",
+      "last_updated": "2026-12-29T14:13:30.530495",
       "source": "claude-code"
     },
     "agents.md": {
@@ -500,8 +500,8 @@
     "cloud-environments.md": {
       "original_url": "https://code.claude.com/docs/en/cloud-environments",
       "original_md_url": "https://code.claude.com/docs/en/cloud-environments.md",
-      "hash": "0e42ec98a41cda4fc22bf53d01a5e83dd9c9604bd3b9d7ad1064596381adbeed",
-      "last_updated": "2026-12-27T19:18:32.688554",
+      "hash": "a6ab91914b537bad84793eebe81eece01cb07581c3c5cd077fdece9c9916a213",
+      "last_updated": "2026-12-29T14:13:49.542092",
       "source": "claude-code"
     },
     "code-mode.md": {
@@ -997,8 +997,8 @@
     "permissions.md": {
       "original_url": "https://code.claude.com/docs/en/permissions",
       "original_md_url": "https://code.claude.com/docs/en/permissions.md",
-      "hash": "b7b9c9948bfa01fe4ebbd6262d33702f0e6f6835311ba49206c7416773acda3e",
-      "last_updated": "2026-12-28T21:50:00.350427",
+      "hash": "ca1ee8630f2753d4ac1e8e1f649c5e0d262f234428111e7a7024cb5af0ecfc3c",
+      "last_updated": "2026-12-29T14:14:27.787875",
       "source": "claude-code"
     },
     "platforms.md": {
@@ -1319,8 +1319,8 @@
     "sandbox-setup.md": {
       "original_url": "https://code.claude.com/docs/en/sandbox-setup",
       "original_md_url": "https://code.claude.com/docs/en/sandbox-setup.md",
-      "hash": "1fa602c5228597cb78f5baf0ec75b73f3776d1b443ce86d29912b3b24fe27762",
-      "last_updated": "2026-12-28T21:50:25.048364",
+      "hash": "893902c3ec27dd64d06b22a23701e3252d9456ba47ee8148b50b523d03c71743",
+      "last_updated": "2026-12-29T14:14:52.577933",
       "source": "claude-code"
     },
     "sandbox-troubleshooting.md": {
@@ -1592,22 +1592,22 @@
     "voice-dictation.md": {
       "original_url": "https://code.claude.com/docs/en/voice-dictation",
       "original_md_url": "https://code.claude.com/docs/en/voice-dictation.md",
-      "hash": "f8ab9676fc3524a3524ef883c8ae253fa137f97796a87e9783f961798b67a2e8",
-      "last_updated": "2026-12-11T05:00:41.720366",
+      "hash": "a91029f6aa5f64c176d3ccb12e102c7aaa6345ec68cbb341ac7f9605e83fb697",
+      "last_updated": "2026-12-29T14:15:13.682610",
       "source": "claude-code"
     },
     "vs-code.md": {
       "original_url": "https://code.claude.com/docs/en/vs-code",
       "original_md_url": "https://code.claude.com/docs/en/vs-code.md",
-      "hash": "e10cac656ac7292452849f98753d3004e833c13a5b9e265e1022e7674511e704",
-      "last_updated": "2026-12-11T05:00:42.270947",
+      "hash": "571f24d3ba2d5125799e646419e2568cdc8bd1fc7e7f32e478c7049f20fe52b1",
+      "last_updated": "2026-12-29T14:15:14.218709",
       "source": "claude-code"
     },
     "vs-code-guide.md": {
       "original_url": "https://code.claude.com/docs/en/vs-code-guide",
       "original_md_url": "https://code.claude.com/docs/en/vs-code-guide.md",
-      "hash": "3ef355423b00d10a90ab5ca7344ba7f01e522bf4d9ec95524abaf8717de7647f",
-      "last_updated": "2026-12-16T16:30:56.219456",
+      "hash": "7f0ac4b8730e7c8d419857b4fbf72b1c860c8b077bd298c4d8def1d367d36805",
+      "last_updated": "2026-12-29T14:15:14.756209",
       "source": "claude-code"
     },
     "vs-code-settings.md": {
@@ -1655,7 +1655,7 @@
   },
   "fetch_metadata": {
     "source_name": "claude-code",
-    "last_fetch_completed": "2026-12-29T05:19:21.376216",
+    "last_fetch_completed": "2026-12-29T14:15:18.029966",
     "sitemap_url": "https://code.claude.com/docs/sitemap.xml",
     "base_url": "https://code.claude.com",
     "pages_discovered": 236,
@@ -1665,7 +1665,7 @@
     "total_files": 236,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-29T05:19:21.376238",
+  "last_updated": "2026-12-29T14:15:18.029996",
   "base_url": "https://raw.githubusercontent.com/zhalice2011/claude-code-docs/main/docs/",
   "github_repository": "zhalice2011/claude-code-docs",
   "github_ref": "main",

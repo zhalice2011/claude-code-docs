@@ -6,25 +6,25 @@
 
 1. 在左侧边栏点击**资料库** \> **连接更多**，打开连接你的资料库面板。
 
-![图片说明](https://download.codebuddy.cn/web/docs/82036e5b781a0eaf658b4d54536e5bd103e0e98d/docs/static/tencent-doc-1.I4WsE9FK.png)
+![图片说明](https://download.codebuddy.cn/web/docs/5342167e6acd6fa49380a765a6b34b3878af45f4/docs/static/tencent-doc-1.I4WsE9FK.png)
 
 2. 选择**腾讯文档**，点击**连接**，在授权页面点击**通过连接器授权**。如已加入 BuddyOne，也可以点击 **通过 BuddyOne 绑定**。
 
-![图片说明](https://download.codebuddy.cn/web/docs/82036e5b781a0eaf658b4d54536e5bd103e0e98d/docs/static/tencent-doc-2.CZ1TKl8i.png)
+![图片说明](https://download.codebuddy.cn/web/docs/5342167e6acd6fa49380a765a6b34b3878af45f4/docs/static/tencent-doc-2.CZ1TKl8i.png)
 
 3. 页面打开浏览器，支持使用微信 / QQ 登录腾讯文档。
 
-![图片说明](https://download.codebuddy.cn/web/docs/82036e5b781a0eaf658b4d54536e5bd103e0e98d/docs/static/tencent-doc-4.DBLbYTj4.png)
+![图片说明](https://download.codebuddy.cn/web/docs/5342167e6acd6fa49380a765a6b34b3878af45f4/docs/static/tencent-doc-4.DBLbYTj4.png)
 
 4. 扫码成功后，勾选同意协议，点击**同意**完成授权，WorkBuddy 将获得以下权限:
 - 读取文档内容：读取您的各类型文件、文件夹及具体内容
 - 编辑与管理文件：代表您进行查看、编辑、创建及管理操作
 
-![图片说明](https://download.codebuddy.cn/web/docs/82036e5b781a0eaf658b4d54536e5bd103e0e98d/docs/static/tencent-doc-5.DpcE2dCs.png)
+![图片说明](https://download.codebuddy.cn/web/docs/5342167e6acd6fa49380a765a6b34b3878af45f4/docs/static/tencent-doc-5.DpcE2dCs.png)
 
 5. 连接成功后，**连接你的资料库**面板中的腾讯文档卡片会显示开关。关闭开关即可暂停连接，需要使用时可重新开启。
 
-![图片说明](https://download.codebuddy.cn/web/docs/82036e5b781a0eaf658b4d54536e5bd103e0e98d/docs/static/tencent-doc-7.D6W48HuZ.png)
+![图片说明](https://download.codebuddy.cn/web/docs/5342167e6acd6fa49380a765a6b34b3878af45f4/docs/static/tencent-doc-7.D6W48HuZ.png)
 
 TIP
 
@@ -36,7 +36,7 @@ WorkBuddy 连接资料库的腾讯文档后将获得**登录用户**的腾讯文
 
 进入**资料库** \> **腾讯文档**页面，点击右上角的**导入**可以把外部内容放进腾讯文档。
 
-![图片说明](https://download.codebuddy.cn/web/docs/82036e5b781a0eaf658b4d54536e5bd103e0e98d/docs/static/tencent-doc-6.CzJMrZ77.png)
+![图片说明](https://download.codebuddy.cn/web/docs/5342167e6acd6fa49380a765a6b34b3878af45f4/docs/static/tencent-doc-6.CzJMrZ77.png)
 
 | 导入方式 | 说明 |
 | --- | --- |
@@ -64,7 +64,7 @@ WorkBuddy 连接资料库的腾讯文档后将获得**登录用户**的腾讯文
 
 1. **添加到任务**：在资料库中选中对应文件，点击**添加到任务**；或鼠标悬停对应文件点击**添加到任务**图标，添加成功后在输入框中描述任务操作。
 
-![图片说明](https://download.codebuddy.cn/web/docs/82036e5b781a0eaf658b4d54536e5bd103e0e98d/docs/static/tencent-doc-11.CKFjxKMk.png)
+![图片说明](https://download.codebuddy.cn/web/docs/5342167e6acd6fa49380a765a6b34b3878af45f4/docs/static/tencent-doc-11.CKFjxKMk.png)
 
 TIP
 
@@ -72,13 +72,13 @@ TIP
 
 2. **在对话框添加**：在新建任务的输入框处，点击「\+」图标 \> **添加文件** \> **腾讯文档**。
 
-![图片说明](https://download.codebuddy.cn/web/docs/82036e5b781a0eaf658b4d54536e5bd103e0e98d/docs/static/tencent-doc-3.DuGhGmdk.png)
+![图片说明](https://download.codebuddy.cn/web/docs/5342167e6acd6fa49380a765a6b34b3878af45f4/docs/static/tencent-doc-3.DuGhGmdk.png)
 
 ### 产物存回腾讯文档
 
 在右侧产物中找到需要的文件，点击上传到云端，选择**腾讯文档**储存。
 
-![图片说明](https://download.codebuddy.cn/web/docs/82036e5b781a0eaf658b4d54536e5bd103e0e98d/docs/static/tencent-doc-8.B4ulzXVV.png)
+![图片说明](https://download.codebuddy.cn/web/docs/5342167e6acd6fa49380a765a6b34b3878af45f4/docs/static/tencent-doc-8.B4ulzXVV.png)
 
 TIP
 
@@ -88,7 +88,7 @@ TIP
 
 如需解绑账号，进入**资料库** \> **腾讯文档**页面，在右上角点击更多（⋯）\> **解除绑定**。解除绑定后，WorkBuddy 将无法继续访问和使用已连接的腾讯文档，但不会删除腾讯文档平台中的原始知识内容。如需再次使用，需要重新绑定账号。
 
-![图片说明](https://download.codebuddy.cn/web/docs/82036e5b781a0eaf658b4d54536e5bd103e0e98d/docs/static/tencent-doc-9.BlTfU2HG.png)
+![图片说明](https://download.codebuddy.cn/web/docs/5342167e6acd6fa49380a765a6b34b3878af45f4/docs/static/tencent-doc-9.BlTfU2HG.png)
 
 说明
 
