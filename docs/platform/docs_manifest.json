@@ -4210,22 +4210,22 @@
     "api__compliance.md": {
       "original_url": "https://platform.claude.com/docs/en/api/compliance",
       "original_md_url": "https://platform.claude.com/docs/en/api/compliance.md",
-      "hash": "38be76e0eddbdea5d91312d4976edaae41ad91963a8ff0ee0fda854f972f44b5",
-      "last_updated": "2026-12-25T01:06:22.992526",
+      "hash": "be11e3eff007755acd576f790df99b62189dfd919532aa7e97074d3823aefbd0",
+      "last_updated": "2026-12-31T19:23:14.087187",
       "source": "platform"
     },
     "api__compliance__activities.md": {
       "original_url": "https://platform.claude.com/docs/en/api/compliance/activities",
       "original_md_url": "https://platform.claude.com/docs/en/api/compliance/activities.md",
-      "hash": "63bfea9d93183e2cdf1ce11ea29aca3faccd67728c2b451570e7097c4528e036",
-      "last_updated": "2026-12-24T01:08:51.031342",
+      "hash": "d04addef62af8766700ef81c04dc9a7370256eeb1028c41962c387e9036a2ef7",
+      "last_updated": "2026-12-31T19:23:14.901996",
       "source": "platform"
     },
     "api__compliance__activities__list.md": {
       "original_url": "https://platform.claude.com/docs/en/api/compliance/activities/list",
       "original_md_url": "https://platform.claude.com/docs/en/api/compliance/activities/list.md",
-      "hash": "bfed5748e6fe1db8703fc13335df74b949557a2240874d4165407f365a0fa110",
-      "last_updated": "2026-12-24T01:08:51.767231",
+      "hash": "40b95a0ac3e928302fee1908e3ec137fee2d5e42e4b830ae35c2b987bc764a0b",
+      "last_updated": "2026-12-31T19:23:15.622675",
       "source": "platform"
     },
     "api__compliance__apps.md": {
@@ -9425,7 +9425,7 @@
   },
   "fetch_metadata": {
     "source_name": "platform",
-    "last_fetch_completed": "2026-12-31T10:13:00.810562",
+    "last_fetch_completed": "2026-12-31T19:31:20.561920",
     "sitemap_url": "https://platform.claude.com/sitemap.xml",
     "base_url": "https://platform.claude.com",
     "pages_discovered": 1353,
@@ -9443,7 +9443,7 @@
     "total_files": 1346,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-31T10:13:00.810591",
+  "last_updated": "2026-12-31T19:31:20.561948",
   "base_url": "https://raw.githubusercontent.com/zhalice2011/claude-code-docs/main/docs/platform/",
   "github_repository": "zhalice2011/claude-code-docs",
   "github_ref": "main",
