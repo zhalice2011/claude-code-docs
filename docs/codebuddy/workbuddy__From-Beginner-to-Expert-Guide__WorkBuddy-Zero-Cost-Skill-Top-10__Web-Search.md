@@ -28,7 +28,7 @@
 
 下面是 `WorkBuddy` 实际执行搜索后的界面示意：
 
-![网页搜索效果示意](https://download.codebuddy.cn/web/docs/5342167e6acd6fa49380a765a6b34b3878af45f4/docs/static/image-5.DXPrbrPT.png)
+![网页搜索效果示意](https://download.codebuddy.cn/web/docs/13a1ad93d3e7644b166e81fcef321a19f63d7a0f/docs/static/image-5.DXPrbrPT.png)
 
 ## 六、使用建议
 
