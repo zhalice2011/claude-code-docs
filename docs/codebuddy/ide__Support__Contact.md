@@ -8,14 +8,14 @@
 
 在IDE内点击右上角的头像图标，选择**帮助与反馈**：
 
-![图片说明](https://download.codebuddy.cn/web/docs/13a1ad93d3e7644b166e81fcef321a19f63d7a0f/docs/static/contact-1.BaKDAD1y.png)
+![图片说明](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/contact-1.BaKDAD1y.png)
 
 在**意见反馈**处描述您的需求，建议上传图片并勾选上传日志，以便团队更准确地理解您的需求和问题:
 
-![图片说明](https://download.codebuddy.cn/web/docs/13a1ad93d3e7644b166e81fcef321a19f63d7a0f/docs/static/contact-2.CIiLY7rt.png)
+![图片说明](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/contact-2.CIiLY7rt.png)
 
 ## 售前咨询
 
 当您需要购买咨询时可以扫描下方二维码，会有专属客户经理在线为您解答。
 
-![售前咨询二维码](https://download.codebuddy.cn/web/docs/13a1ad93d3e7644b166e81fcef321a19f63d7a0f/docs/static/sales-qrcode.BNy2Grnu.png)
+![售前咨询二维码](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/sales-qrcode.BNy2Grnu.png)

@@ -64,7 +64,7 @@ TIP
 
 1. 打开 WorkBuddy，点击左下角头像，打开**设置** \> **助理**；
 
-![图片说明](https://download.codebuddy.cn/web/docs/13a1ad93d3e7644b166e81fcef321a19f63d7a0f/docs/static/assistant-4.ZF8sUBEt.png)
+![图片说明](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/assistant-4.ZF8sUBEt.png)
 
 2. 在列表中找到需要接入的平台,点击卡片右边的**连接**按钮。
 3. 根据页面要求完成扫码绑定、机器人配置或凭证填写，详细操作参考[支持的平台和接入指南](#支持的平台和接入指南)。

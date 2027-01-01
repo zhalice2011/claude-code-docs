@@ -13,7 +13,7 @@
 
 您也可以使用 `↑`、`↓` 选择结果，按回车键打开。按 `Esc` 可退出搜索。
 
-![从搜索任务打开空间列表，定位工作空间，再切换到会话并打开任务](https://download.codebuddy.cn/web/docs/13a1ad93d3e7644b166e81fcef321a19f63d7a0f/docs/static/task-search.BdZZs4jd.gif)
+![从搜索任务打开空间列表，定位工作空间，再切换到会话并打开任务](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/task-search.BdZZs4jd.gif)
 
 只记得讨论内容，如何查找对应的任务？您可以点击搜索框中的 AI 图标，切换到 **Agent 搜索**，输入描述后按回车键开始搜索。
 
@@ -25,7 +25,7 @@
 
 如需[新建任务](./Create-Task)，您可以点击侧栏的 **新建任务**。[按工作空间分组](#空间别名与归档)时，您也可以将鼠标悬停在空间名称上，点击 `+` 在该空间新建任务。当前会话已关联工作空间时，也可以按 `Ctrl+N`（macOS 为 `⌘N`）。
 
-![悬停在工作空间名称上时显示的新建任务按钮](https://download.codebuddy.cn/web/docs/13a1ad93d3e7644b166e81fcef321a19f63d7a0f/docs/static/workspace-new-task.BL7eDU2V.png)
+![悬停在工作空间名称上时显示的新建任务按钮](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/workspace-new-task.BL7eDU2V.png)
 
 为什么有些会话无法打开？会话已删除、历史记录损坏、访问权限不足或远程主机未连接时，消息区会显示具体原因。如果是连接或权限问题，您可以在恢复连接或取得访问权限后点击 **重试**。
 
@@ -33,7 +33,7 @@
 
 点击侧栏顶部、搜索图标左侧的 **待处理** 按钮，可以集中查看近 14 天内仍在运行、等待您回应或有未读消息的任务。您也可以按 `Alt+Ctrl+U`（macOS 为 `Alt+⌘+U`）打开列表。
 
-![侧栏顶部的待处理按钮、快捷键提示和按时间分组的待处理任务](https://download.codebuddy.cn/web/docs/13a1ad93d3e7644b166e81fcef321a19f63d7a0f/docs/static/task-pending.CK513Amf.png)
+![侧栏顶部的待处理按钮、快捷键提示和按时间分组的待处理任务](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/task-pending.CK513Amf.png)
 
 列表按今天、昨天、最近 7 天和最近 14 天分组。查看期间，任务和排列顺序会保持不变。按 `Esc` 可返回侧栏，重新打开 **待处理** 即可查看最新列表。
 
@@ -53,7 +53,7 @@
 
 将鼠标悬停在任务上，点击任务行末的 **置顶** 按钮。您也可以右键点击任务，或打开任务行末的 **更多** 菜单，选择 **置顶**。
 
-![任务行上的置顶按钮和侧栏上方的置顶任务区域](https://download.codebuddy.cn/web/docs/13a1ad93d3e7644b166e81fcef321a19f63d7a0f/docs/static/task-pin.BwX63LJT.png)
+![任务行上的置顶按钮和侧栏上方的置顶任务区域](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/task-pin.BwX63LJT.png)
 
 置顶后，任务会显示在侧栏上方的 **置顶任务** 中，不受筛选条件影响。选择 **取消置顶** 后，任务会按当前分组和筛选条件显示。
 
@@ -69,7 +69,7 @@
 
 打开 **分组**，选择您希望的排列方式。例如，选择 **状态** 后，您可以在 **待确认** 组中集中查看需要您回应的任务。切换分组不会改变任务所属的工作空间。单独置顶的任务始终显示在 **置顶任务** 中。
 
-![侧栏的任务筛选入口和分组菜单中的五种分组方式](https://download.codebuddy.cn/web/docs/13a1ad93d3e7644b166e81fcef321a19f63d7a0f/docs/static/task-group.B2ODKCcx.png)
+![侧栏的任务筛选入口和分组菜单中的五种分组方式](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/task-group.B2ODKCcx.png)
 
 | 分组方式 | 列表中的任务如何排列 |
 | --- | --- |
@@ -95,7 +95,7 @@
 
 如果希望暂时隐藏已完成的任务，您可以在 **过滤** 下打开 **状态**，取消勾选 **已完成**。再次勾选即可恢复显示。
 
-![在过滤条件中打开状态并取消勾选已完成](https://download.codebuddy.cn/web/docs/13a1ad93d3e7644b166e81fcef321a19f63d7a0f/docs/static/task-status-filter.Ca73S8ir.png)
+![在过滤条件中打开状态并取消勾选已完成](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/task-status-filter.Ca73S8ir.png)
 
 **状态、运行环境、标记** 均支持多选，每类至少保留一项。同一类中符合任一选项的任务都会显示。如果同时设置了多类条件，任务需要符合每一类条件。
 
@@ -112,7 +112,7 @@
 - **组内排序**　在 **排序 → 组内排序** 中选择 **更新时间** 或 **状态**。按状态排序时，状态相同的任务按更新时间排列。
 - **组间排序**　按工作空间或运行环境分组时，可在 **排序 → 组间排序** 中选择 **更新时间** 或 **手动排序**。选择手动排序后，您可以拖动分组标题，或按 `Alt` \+ `↑`／`↓` 调整组间顺序。
 
-![在排序菜单的组间排序下选择手动排序](https://download.codebuddy.cn/web/docs/13a1ad93d3e7644b166e81fcef321a19f63d7a0f/docs/static/task-sort.qI7MyvlP.png)
+![在排序菜单的组间排序下选择手动排序](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/task-sort.qI7MyvlP.png)
 
 - **手动调整任务顺序**　按工作空间分组时，您可以拖动任务行，或按 `Alt` \+ `↑`／`↓` 调整同一空间内的任务顺序。重新选择 **组内排序** 会清除手动顺序。
 - **查看更多任务**　每组默认显示 5 条任务，每次点击 **查看更多** 可再显示 10 条。收起后重新展开，默认显示前 5 条。通过任务菜单设置的 **收起下方** 或 **收起其他** 范围会保留。
@@ -127,7 +127,7 @@
 2. 在工作空间下右键点击任务，或打开任务行末的菜单，选择所需的颜色。默认情况下，任务左侧会显示相应颜色的竖线。
 3. 如需更改颜色，您可以重新打开菜单，选择另一种颜色。选择色板末尾的 **无标记** 可移除标记。
 
-![任务菜单中的颜色选择区、无标记选项和任务左侧的颜色竖线](https://download.codebuddy.cn/web/docs/13a1ad93d3e7644b166e81fcef321a19f63d7a0f/docs/static/task-color-menu.C5QLazd_.png)
+![任务菜单中的颜色选择区、无标记选项和任务左侧的颜色竖线](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/task-color-menu.C5QLazd_.png)
 
 添加标记后，您可以在 **任务筛选** 中选择适合的查看方式。
 
@@ -138,7 +138,7 @@
 | 保留当前分组，优先查看有标记的任务 | 开启 **排序 → 标记置顶**。有标记的任务在各组内按色板顺序排在前面，同色任务保持原有顺序。任务仍留在原组。按标记分组时，此选项不显示 |
 | 隐藏或恢复颜色竖线 | 在 **显示** 中取消勾选或勾选 **标记**。隐藏竖线后，已有标记仍可用于分组、过滤和排序 |
 
-![按标记分组后，同色任务显示在一起，筛选菜单中可按颜色过滤](https://download.codebuddy.cn/web/docs/13a1ad93d3e7644b166e81fcef321a19f63d7a0f/docs/static/task-mark-filter.C-CdF7OV.png)
+![按标记分组后，同色任务显示在一起，筛选菜单中可按颜色过滤](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/task-mark-filter.C-CdF7OV.png)
 
 为什么任务菜单中没有显示色板？色板仅在工作空间分组下的任务菜单中显示。如果任务已单独置顶，您可以先取消置顶，在对应空间中调整颜色，再按需置顶。
 
