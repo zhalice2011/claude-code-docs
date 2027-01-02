@@ -6,7 +6,7 @@
 
 进入资料库后，可以根据需要选择不同的页签和分类，查看近期访问的资料、任务生成的内容、个人及团队资料，也可以连接和使用外部知识服务。点击 WorkBuddy 左侧边栏的**资料库**，即可进入资料库页面。
 
-![图片说明](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/library-1.BQVKtzxz.png)
+![图片说明](https://download.codebuddy.cn/web/docs/962f550af6fae31f3630e8beef922c64e26a65b3/docs/static/library-1.BQVKtzxz.png)
 
 ### 最近
 
@@ -47,7 +47,7 @@
 
 如果已有资料存储在其他知识平台，可以在资料库中点击**连接更多**，根据页面提示完成授权或连接后，选择对应的知识服务。
 
-![图片说明](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/library-8.B6DcusjT.png)
+![图片说明](https://download.codebuddy.cn/web/docs/962f550af6fae31f3630e8beef922c64e26a65b3/docs/static/library-8.B6DcusjT.png)
 
 连接后，可以根据需要浏览、搜索和引用相应的知识内容。
 
@@ -134,15 +134,15 @@ CSV 作为唯一数据源，由 WorkBuddy 在线表格承载，多人可同时�
 
 - **查看容量**：资料库侧边栏底部展示**容量条**，可随时查看存储空间的**已用容量和总容量**；
 
-![图片说明](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/library-7.Bcmjxc8h.png)
+![图片说明](https://download.codebuddy.cn/web/docs/962f550af6fae31f3630e8beef922c64e26a65b3/docs/static/library-7.Bcmjxc8h.png)
 
 - **容量不足提示**：上传前会先校验剩余空间，容量已满时会弹窗提示当前版本上限，可清理文件释放空间，或点击**去升级**扩容；
 
-![存储空间已满提示](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/library-storage-full.DzJCCEXR.png)
+![存储空间已满提示](https://download.codebuddy.cn/web/docs/962f550af6fae31f3630e8beef922c64e26a65b3/docs/static/library-storage-full.DzJCCEXR.png)
 
 - **升级扩容**：点击容量条旁的**升级**按钮，可直接唤起会员升级面板，选择版本与付费方式完成升级；
 
-![图片说明](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/library-3.DECtpAD6.png)
+![图片说明](https://download.codebuddy.cn/web/docs/962f550af6fae31f3630e8beef922c64e26a65b3/docs/static/library-3.DECtpAD6.png)
 
 - **配额随会员版本关联**：不同会员版本对应不同的存储配额（体验版 5GB、标准版 10GB、高级版 20GB、旗舰版 50GB），升级后配额实时生效；会员到期或降级时的存量数据处理策略，以产品内提示为准（会员权益详见[定价](./../../Pricing)）。
 

@@ -31,7 +31,7 @@
 
 **开票渠道取决于您购买时的支付方式，而非使用的设备。** 不同支付方式对应的开票渠道如下图所示。
 
-![图片说明](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/invoice-1.DNDbrVyB.png)
+![图片说明](https://download.codebuddy.cn/web/docs/962f550af6fae31f3630e8beef922c64e26a65b3/docs/static/invoice-1.DNDbrVyB.png)
 
 列表里找不到订单？
 
@@ -44,31 +44,31 @@
 
 1. 登录 [WorkBuddy 官网](https://www.workbuddy.cn/)，单击右上角头像，选择**个人中心**。
 
-![图片说明](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/invoice-2.xK1zIreK.png)
+![图片说明](https://download.codebuddy.cn/web/docs/962f550af6fae31f3630e8beef922c64e26a65b3/docs/static/invoice-2.xK1zIreK.png)
 
 2. 在左侧导航栏选择**支付账单**（部分版本显示为**账单与发票**），可查看相关消费记录及费用信息。
 
-![图片说明](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/invoice-3.B8H30p6M.png)
+![图片说明](https://download.codebuddy.cn/web/docs/962f550af6fae31f3630e8beef922c64e26a65b3/docs/static/invoice-3.B8H30p6M.png)
 
 3. 如需开具发票，单击**开票管理**，在**可申请**页签中勾选需要开票的订单，单击**去开票**。
 
-![图片说明](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/invoice-5.4ONKQoXe.png)
+![图片说明](https://download.codebuddy.cn/web/docs/962f550af6fae31f3630e8beef922c64e26a65b3/docs/static/invoice-5.4ONKQoXe.png)
 
 4. 选择开票类型（企业 / 非企业组织 / 个人）。
 
-![图片说明](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/invoice-16.mAIn3VXN.png)
+![图片说明](https://download.codebuddy.cn/web/docs/962f550af6fae31f3630e8beef922c64e26a65b3/docs/static/invoice-16.mAIn3VXN.png)
 
 5. 填写开票信息（抬头、纳税人识别号、接收邮箱等），单击**提交**。
 
-![图片说明](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/invoice-17.CkiW42FW.png)
+![图片说明](https://download.codebuddy.cn/web/docs/962f550af6fae31f3630e8beef922c64e26a65b3/docs/static/invoice-17.CkiW42FW.png)
 
 6. 页面提示提交成功后，单击**确定**；发票预计 **24 小时内**发送至填写的邮箱。
 
-![图片说明](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/invoice-6.D3cggz26.png)
+![图片说明](https://download.codebuddy.cn/web/docs/962f550af6fae31f3630e8beef922c64e26a65b3/docs/static/invoice-6.D3cggz26.png)
 
 7. 如需查看开票状态，可在**已开票**页签查看，并执行下载、发送到邮箱、查看详情、申请退票等操作。
 
-![图片说明](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/invoice-8.C04NjcLy.png)
+![图片说明](https://download.codebuddy.cn/web/docs/962f550af6fae31f3630e8beef922c64e26a65b3/docs/static/invoice-8.C04NjcLy.png)
 
 8. 如需下载发票与消费明细，在**已开票**页签单击**下载**，可选择 **PDF / XML / OFD** 三种格式；同页可**下载盖章消费明细**（具体步骤请看[消费明细下载](#消费明细下载)），用于财务报销。
 
@@ -77,7 +77,7 @@
 1. 登录 [WorkBuddy 企业管理](https://www.codebuddy.cn/admin/)后台，单击页面右上角**订单管理**。
 2. 点击**发票管理**，前往腾讯云控制台查看或开具发票，注意请使用企业绑定的腾讯云 uin 登录腾讯云控制台。
 
-![企业管理后台订单列表，点击发票管理](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/invoice-manage-enterprise.C74agYGQ.png)
+![企业管理后台订单列表，点击发票管理](https://download.codebuddy.cn/web/docs/962f550af6fae31f3630e8beef922c64e26a65b3/docs/static/invoice-manage-enterprise.C74agYGQ.png)
 
 TIP
 
@@ -93,11 +93,11 @@ TIP
 
 1. 进入**个人中心 \> 支付账单 \> 开票管理**，切换到**已开票**页签，找到需退票的订单，单击**更多 \> 退票**。
 
-![图片说明](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/invoice-11.Oth5MPw_.png)
+![图片说明](https://download.codebuddy.cn/web/docs/962f550af6fae31f3630e8beef922c64e26a65b3/docs/static/invoice-11.Oth5MPw_.png)
 
 2. 按提示提交退票申请。
 
-![图片说明](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/invoice-12.CaaYIjha.png)
+![图片说明](https://download.codebuddy.cn/web/docs/962f550af6fae31f3630e8beef922c64e26a65b3/docs/static/invoice-12.CaaYIjha.png)
 
 3. 退票成功后，对应金额释放回可开票余额，可在**可申请**页签重新开票。
 
@@ -126,15 +126,15 @@ TIP
 
 1. 进入**个人中心 \> 支付账单 \> 开票管理**，在**已开票**页签找到对应发票。点击**下载 \> 关联的消费明细**。
 
-![图片说明](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/invoice-13.SP9V6xdi.png)
+![图片说明](https://download.codebuddy.cn/web/docs/962f550af6fae31f3630e8beef922c64e26a65b3/docs/static/invoice-13.SP9V6xdi.png)
 
 2. 页面提示消费明细已生成，则可点击下载。
 
-![图片说明](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/invoice-14.Dpk6h89b.png)
+![图片说明](https://download.codebuddy.cn/web/docs/962f550af6fae31f3630e8beef922c64e26a65b3/docs/static/invoice-14.Dpk6h89b.png)
 
 3. 成功**下载盖章消费明细**（带发票专用章），可用于财务报销。
 
-![图片说明](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/invoice-15.DFpaQxQQ.png)
+![图片说明](https://download.codebuddy.cn/web/docs/962f550af6fae31f3630e8beef922c64e26a65b3/docs/static/invoice-15.DFpaQxQQ.png)
 
 注意事项
 
@@ -146,11 +146,11 @@ TIP
 
 开票申请提交后如发现邮箱填错，可在**已开票**页签选择对应订单，单击**更多 \> 发送到邮箱**。
 
-![图片说明](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/invoice-9.XPX2v1AQ.png)
+![图片说明](https://download.codebuddy.cn/web/docs/962f550af6fae31f3630e8beef922c64e26a65b3/docs/static/invoice-9.XPX2v1AQ.png)
 
 重新填写正确邮箱并提交，预计 24 小时内发送至新邮箱。
 
-![图片说明](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/invoice-10.DjUJXLxC.png)
+![图片说明](https://download.codebuddy.cn/web/docs/962f550af6fae31f3630e8beef922c64e26a65b3/docs/static/invoice-10.DjUJXLxC.png)
 
 重新提交后，你可以通过以下方式查看发票接收情况：
 

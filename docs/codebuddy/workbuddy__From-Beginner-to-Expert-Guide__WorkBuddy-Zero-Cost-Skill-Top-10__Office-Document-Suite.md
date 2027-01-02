@@ -102,7 +102,7 @@ text
 ```
 请制作一份泡泡玛特品牌介绍汇报 PPT。
 ```
-![办公文档套件效果示意](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/pptskill-1.Df_mo19q.png)
+![办公文档套件效果示意](https://download.codebuddy.cn/web/docs/962f550af6fae31f3630e8beef922c64e26a65b3/docs/static/pptskill-1.Df_mo19q.png)
 
 ### XLSX：表格处理与数据分析
 
@@ -127,7 +127,7 @@ text
 ```
 请分析我上传的 Excel 文件，将品牌类别按分类给我一个饼图，插入到sheet1。
 ```
-![图片说明](https://download.codebuddy.cn/web/docs/b814a1999aad294bc5a4c408c9493d935722d629/docs/static/office-document-suite-2.BtJvC-n3.png)
+![图片说明](https://download.codebuddy.cn/web/docs/962f550af6fae31f3630e8beef922c64e26a65b3/docs/static/office-document-suite-2.BtJvC-n3.png)
 
 ## 使用注意事项
 
